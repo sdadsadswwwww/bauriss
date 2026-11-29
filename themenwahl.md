@@ -39,13 +39,14 @@ Stand 29.11.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook 
 Ist die Reihe abgearbeitet, gilt wieder die Themenliste.
 <!-- ideen-pool ende -->
 
-Stand: 22.11.2026 (Wochenbericht)
+Stand: 29.11.2026 (Wochenbericht)
 
 Noch keine belastbaren Hinweise für die Themenwahl.
 
-- Grundlage: 9 Bauwerke (001 bis 009) seit dem Neustart am 16.11.2026, 7 Reels und 9 Karussells, 6 Follower. Reichweite je Reel 53 bis 146, je Karussell 2 bis 10; gespeichert 0, geteilt zusammen 5.
-- Der große Unterschied liegt beim Format (Reel gegen Karussell), nicht beim Thema. Das Format ist nicht Teil der Themenwahl.
-- Beobachten, noch nicht danach richten: Tunnel, Brücke, Turm und Schwebebahn erreichten 102 bis 138 je Reel, Kölner Dom und Elbphilharmonie nur 53 bis 55, wurden aber am häufigsten geteilt (4 von 5). Je Gruppe 1 bis 4 Beiträge, ein einzelner Ausreißer kehrt das um.
-- Aufmacher Geld (Kosten, wer zahlt) gegen Maß (Meter, Kilometer, Ziegel): bisher kein klarer Unterschied; ab 011 sind fast alle Aufmacher Geld, der Vergleich folgt in den nächsten Wochen.
-- Themen mit festem Tag gab es noch keine; Vergleich aktuell gegen zeitlos noch nicht möglich.
-- Bis auf Weiteres: Themenliste abarbeiten, Bauwerksarten mischen, Bauwerke mit Ortsbezug in Deutschland und bekannte Bauwerke im Ausland abwechseln, Themen mit festem Tag auf ihren Tag legen.
+- Grundlage: 16 Bauwerke (001 bis 016), 14 Reels und 16 Karussells, 7 Follower. Reichweite je Reel meist 92 bis 146 (Ausreißer 012 Sagrada Família: 14), je Karussell 2 bis 11.
+- Die Beobachtung vom 22.11.2026 (bekannte Wahrzeichen weniger Reichweite als Ingenieurbauten) hält nicht: 010 Neuschwanstein erreichte 126, 014 Olympiastadion 103. Nicht danach richten.
+- Deutschland gegen Ausland: kein Unterschied (Reels 010 bis 016 im Schnitt 110 gegen 105, ohne den Ausreißer 012).
+- Aufmacher Geld (ab 011 fast überall): Reichweite je Reel wie vorher (rund 105 gegen 108). Likes je Reel fielen von etwa 2 auf 0 bis 1; das fällt mit dem neuen Reel-Format ab 011 zusammen und lässt sich nicht dem Thema zuschreiben.
+- Geteilt wurden vor allem 005 Kölner Dom und 006 Elbphilharmonie (je 3), sonst höchstens 1; zu wenig für einen Hinweis.
+- Themen mit festem Tag: noch keines erschienen; das erste ist 07.12.2026 (Notre-Dame), Vergleich aktuell gegen zeitlos danach.
+- Bis auf Weiteres: Reihenfolge aus dem Ideen-Pool, danach die Themenliste; Bauwerksarten mischen.
