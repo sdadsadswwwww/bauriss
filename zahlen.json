@@ -1,8 +1,8 @@
 {
-  "stand": "2026-11-28T06:21",
+  "stand": "2026-11-29T06:25",
   "konto": {
     "follower": 7,
-    "beitraege": 30
+    "beitraege": 33
   },
   "medien": [
     {
@@ -203,10 +203,10 @@
       "datum": "2026-11-22",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 125,
+      "reichweite": 126,
       "gespeichert": 0,
       "geteilt": 1,
-      "aufrufe": 142,
+      "aufrufe": 143,
       "interaktionen": 2
     },
     {
@@ -323,10 +323,10 @@
       "datum": "2026-11-27",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 64,
+      "reichweite": 117,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 91,
+      "aufrufe": 139,
       "interaktionen": 0
     },
     {
@@ -339,6 +339,30 @@
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 3,
+      "interaktionen": 0
+    },
+    {
+      "post": "016-muengstener-bruecke",
+      "art": "reel",
+      "datum": "2026-11-28",
+      "likes": 1,
+      "kommentare": 0,
+      "reichweite": 106,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 126,
+      "interaktionen": 1
+    },
+    {
+      "post": "016-muengstener-bruecke",
+      "art": "carousel",
+      "datum": "2026-11-28",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 3,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 5,
       "interaktionen": 0
     }
   ]
