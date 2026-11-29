@@ -17,7 +17,7 @@
   {"name": "Müngstener Brücke", "art": "Brücke", "region": "DACH", "post": "016-muengstener-bruecke"},
   {"name": "Burj Khalifa", "art": "Hochhaus", "region": "Welt", "post": "017-burj-khalifa"},
   {"name": "Ulmer Münster", "art": "Kirche", "region": "DACH", "post": "018-ulmer-muenster"},
-  {"name": "Speicherstadt Hamburg", "art": "Industriebau", "region": "DACH"},
+  {"name": "Speicherstadt Hamburg", "art": "Industriebau", "region": "DACH", "post": "024-speicherstadt-hamburg"},
   {"name": "Kolosseum", "art": "Antike", "region": "Europa"},
   {"name": "Panamakanal", "art": "Kanal", "region": "Welt"},
   {"name": "Reichstagsgebäude mit Kuppel", "art": "Regierungsbau", "region": "DACH", "post": "021-reichstagsgebaeude"},

@@ -1,0 +1,120 @@
+{
+  "nr": "024",
+  "titel": "Speicherstadt Hamburg",
+  "zeichnungen": "speicherstadt",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Lagerhäuser im Hamburger Hafen",
+      "zahl": "40",
+      "headline": "Millionen Mark",
+      "aufhaenger": "So viel gibt das Reich <em>als Zuschuss</em>.",
+      "figur": { "fn": "ssAnsicht", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1881 · Der Kompromiss",
+      "headline": "Zollfrei lagern wie bisher",
+      "text": ["Hamburg soll dem Zollgebiet des Reiches beitreten. Die Kaufleute wollen Waren aber weiter zollfrei lagern. Dafür entsteht ein <em>Freihafen</em> mit eigenen Speichern."],
+      "figur": { "fn": "ssKarte", "modus": "speicher" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1883 · Der Abriss",
+      "headline": "Ein Viertel muss weichen",
+      "text": ["Auf Kehrwieder und Wandrahm stehen etwa 1100 Häuser. Sie werden abgerissen, <em>rund 20.000 Menschen</em> müssen fort, viele nach Barmbek und Hammerbrook."],
+      "figur": { "fn": "ssKarte", "modus": "abriss" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Grund",
+      "headline": "3,5 Millionen Holzpfähle",
+      "text": ["Die Speicher stehen auf Pfählen aus Holz, jeder <em>bis zu 12&nbsp;Meter</em> lang. Sie tragen die Häuser auf dem Grund der früheren Elbinseln."],
+      "figur": { "fn": "ssSchnitt", "beschriftung": "pfaehle" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Speicher",
+      "headline": "Vorne Fleet, hinten Straße",
+      "text": ["Jeder Speicher hat eine Seite am Wasser und eine an der Straße. Winden am Giebel heben Kaffee, Tee und Gewürze auf <em>fünf Böden</em>."],
+      "figur": { "fn": "ssSchnitt", "beschriftung": "winde" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1881–1927 · Die Zeit",
+      "headline": "Drei Bauabschnitte",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1879,
+        "bis": 1930,
+        "phasen": [
+          { "von": 1885, "bis": 1889, "art": "bau" },
+          { "von": 1891, "bis": 1896, "art": "bau" },
+          { "von": 1899, "bis": 1927, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1881.4, "label": "1881", "text": "Vertrag mit dem Reich" },
+          { "jahr": 1885.2, "label": "1885", "text": "Gesellschaft gegründet" },
+          { "jahr": 1888.8, "label": "1888", "text": "Kaiser weiht ein" },
+          { "jahr": 1927, "label": "1927", "text": "letzter Abschnitt fertig" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Hamburg leiht sich Geld",
+      "text": ["Den Umbau für den Freihafen zahlt Hamburg mit Anleihen, das Reich gibt <em>einen Zuschuss</em>."],
+      "punkte": [
+        { "wert": "über 100", "name": "Mio. Mark Kosten", "zusatz": "" },
+        { "wert": "40 Mio.", "name": "Mark vom Reich", "zusatz": "als Zuschuss" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1885–1927 · Die Firma",
+      "headline": "Ab 1927 gehört sie der Stadt",
+      "text": ["Die Speicher baut eine Aktiengesellschaft. Das Kapital gibt die Norddeutsche Bank, später kauft Hamburg ihre Anteile. Heute heißt die Firma <em>HHLA</em>."],
+      "figur": { "fn": "ssAnsicht", "beschriftung": "keine" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Speicher auf Pfählen im Hamburger Hafen.", "frage": "Wer hat sie bezahlt?", "figur": { "fn": "ssAnsicht" } },
+    "zeichnung": { "zahl": "3,5", "aussage": "Millionen Holzpfähle im Grund", "figur": { "fn": "ssSchnitt" } },
+    "antwort": { "zahl": "40", "einheit": "Millionen Mark", "antwort": "Ein Zuschuss <em>vom Reich</em>.", "zusatz": "Den Rest leiht Hamburg, die Speicher baut eine Firma." }
+  },
+  "quellen": [
+    "Wikipedia: Speicherstadt",
+    "hamburg.de: Fakten über die Speicherstadt",
+    "Peter Borowsky: Hamburg und der Freihafen (Hamburg University Press)",
+    "Deutsche Städtebilder: Hamburg (Wikisource)",
+    "HHLA-Magazin: Speicherstadt",
+    "Abruf 11/2026"
+  ],
+  "caption": [
+    "Für den Freihafen ließ Hamburg ab 1883 ein ganzes Viertel abreißen. Rund 20.000 Menschen mussten fort, an ihre Stelle kamen Speicher auf 3,5 Millionen Holzpfählen.",
+    "Das Reich gab 40 Millionen Mark dazu, den Rest lieh sich Hamburg. Seit 2015 ist die Speicherstadt Welterbe.",
+    "Kennst du jemanden, der in Hamburg wohnt?"
+  ],
+  "hashtags": ["speicherstadt", "speicherstadthamburg", "hamburg", "lagerhaus", "baugeschichte", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Zuschuss des Reiches 40 Millionen Mark zu den Kosten des Zollanschlusses und Freihafens (Vereinbarung vom 25. Mai 1881, in zehn gleichen Raten)", "quellen": ["https://hup.sub.uni-hamburg.de/oa-pub/catalog/download/208/chapter-05/1183?inline=1", "https://de.wikisource.org/wiki/Deutsche_St%C3%A4dtebilder/Hamburg", "https://www.watson.ch/digital/interview/588622586-in-anno-1800-kannst-du-jetzt-die-hamburger-speicherstadt-nachbauen", "https://hamburgische-geschichten.de/2016/04/16/bismarcks-biss-in-hamburgs-mark/"], "hinweis": "Borowsky: Baukostenzuschuss 40 Mio. in zehn Raten; Städtebilder: Hälfte der Kosten, höchstens 40 Mio.; watson: 40 Mio. für den Lagerhauskomplex" },
+    { "angabe": "Kosten des Umbaus für den Freihafen über 100 Millionen Mark", "quellen": ["https://hup.sub.uni-hamburg.de/oa-pub/catalog/download/208/chapter-05/1183?inline=1", "https://www.watson.ch/digital/interview/588622586-in-anno-1800-kannst-du-jetzt-die-hamburger-speicherstadt-nachbauen", "https://de.wikisource.org/wiki/Deutsche_St%C3%A4dtebilder/Hamburg"], "hinweis": "Borowsky 106 Mio. (Freihafenausbau), watson 113 Mio., Städtebilder rund 120 Mio. für Abriss, Straßen, Brücken, Kais ohne die Speicher; deshalb nur „über 100“" },
+    { "angabe": "Hamburg finanziert seinen Teil über staatliche Anleihen", "quellen": ["https://hup.sub.uni-hamburg.de/oa-pub/catalog/download/208/chapter-05/1183?inline=1", "https://de.wikisource.org/wiki/Deutsche_St%C3%A4dtebilder/Hamburg"] },
+    { "angabe": "Zollanschlussabkommen 25. Mai 1881: Hamburg tritt dem Zollgebiet bei, behält einen Freihafen zur zollfreien Lagerung; Anschluss am 15. Oktober 1888", "quellen": ["https://de.wikipedia.org/wiki/Speicherstadt", "https://hup.sub.uni-hamburg.de/oa-pub/catalog/download/208/chapter-05/1183?inline=1", "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/stadtentwicklung/denkmalschutz-und-stadtgestalt/speicherstadt-189046"] },
+    { "angabe": "Abriss ab 1883 auf Kehrwieder und Wandrahm, etwa 1100 Häuser, rund 20.000 Menschen umgesiedelt, viele nach Barmbek und Hammerbrook", "quellen": ["https://de.wikipedia.org/wiki/Speicherstadt", "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/stadtentwicklung/denkmalschutz-und-stadtgestalt/speicherstadt-189046", "https://www.magazin-hhla.de/ausgabe-2026/speicherstadt"], "hinweis": "Zahl der Menschen je nach Quelle 17.500 (HHLA-Magazin), 19.000 (Städtebilder), über 20.000 (hamburg.de), 24.000 (Borowsky); Blatt rundet auf rund 20.000. Häuser: 1100 (Wikipedia, HHLA-Magazin), ca. 1000 (hamburg.de). Barmbek und Hammerbrook nur Wikipedia" },
+    { "angabe": "Rund 3,5 Millionen Holzpfähle, bis zu 12 Meter lang bzw. tief", "quellen": ["https://de.wikipedia.org/wiki/Speicherstadt", "https://www.hamburg.de/resource/blob/106176/1586be653232a038684be8646884702d/unesco-faktenblatt-data.pdf"], "hinweis": "Holzart uneinheitlich (Wikipedia: Nadelholz, andere Seiten: Eiche), deshalb nur „Holz“" },
+    { "angabe": "Speicher mit einer Seite am Fleet und einer an der Straße; Winden am Giebel; Kaffee, Tee und Gewürze auf fünf Böden", "quellen": ["https://de.wikipedia.org/wiki/Speicherstadt", "https://www.hamburg.de/resource/blob/106176/1586be653232a038684be8646884702d/unesco-faktenblatt-data.pdf"], "hinweis": "fünf Böden und Waren nur Wikipedia; Erschließung zu Wasser und Land und Winden auch hamburg.de" },
+    { "angabe": "Bauabschnitte 1885–1889, 1891–1896, 1899–1927; Einweihung 29. Oktober 1888 durch Kaiser Wilhelm II.", "quellen": ["https://www.hamburg.de/resource/blob/106176/1586be653232a038684be8646884702d/unesco-faktenblatt-data.pdf", "https://de.wikipedia.org/wiki/Speicherstadt", "https://hup.sub.uni-hamburg.de/oa-pub/catalog/download/208/chapter-05/1183?inline=1"], "hinweis": "Abschnitte nur hamburg.de; Wikipedia nennt Bauzeit 1883–1927 und Einweihung 1888" },
+    { "angabe": "Hamburger Freihafen-Lagerhaus-Gesellschaft gegründet am 7. März 1885 als Aktiengesellschaft, Bauherr der Speicher; heute HHLA", "quellen": ["https://hup.sub.uni-hamburg.de/oa-pub/catalog/download/208/chapter-05/1183?inline=1", "https://de.wikipedia.org/wiki/Speicherstadt", "https://www.hamburg.de/resource/blob/106176/1586be653232a038684be8646884702d/unesco-faktenblatt-data.pdf"] },
+    { "angabe": "Kapital von der Norddeutschen Bank, Stadt gibt den Grund; die Stadt kauft die Anteile der Bank mit einem Fonds aus der Dividende, ab 1927 Alleinaktionär", "quellen": ["https://de.wikipedia.org/wiki/Speicherstadt"], "hinweis": "nur eine Quelle (Nebenangabe, kein Geldbetrag genannt)" },
+    { "angabe": "UNESCO-Welterbe seit 5. Juli 2015", "quellen": ["https://de.wikipedia.org/wiki/Speicherstadt", "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/themen/stadtentwicklung/denkmalschutz-und-stadtgestalt/speicherstadt-189046"] },
+    { "angabe": "Lage: frühere Elbinseln Kehrwieder (Westen) und Wandrahm (Osten), etwa 1,5 km lang, 150 bis 250 m breit, im Norden Zollkanal und Altstadt", "quellen": ["https://de.wikipedia.org/wiki/Speicherstadt", "https://www.hamburg.de/resource/blob/106176/1586be653232a038684be8646884702d/unesco-faktenblatt-data.pdf"], "hinweis": "nur in der Zeichnung, schematisch" }
+  ]
+}
