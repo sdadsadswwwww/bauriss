@@ -1,0 +1,319 @@
+{
+  "nr": "025",
+  "titel": "Notre-Dame de Paris",
+  "zeichnungen": "notredame",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Kathedrale in Paris, gebaut 1163–1345",
+      "zahl": "846",
+      "headline": "Millionen Euro",
+      "aufhaenger": "Spenden für den <em>Wiederaufbau</em>.",
+      "figur": {
+        "fn": "ndAnsicht",
+        "hoehe": 520
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "15. April 2019 · Der Brand",
+      "headline": "Das Dach brennt nieder",
+      "text": [
+        "Am Abend verbrennt der Dachstuhl aus Eichenholz. Der Vierungsturm stürzt ein und durchschlägt das Gewölbe. Die beiden <em>Westtürme</em> bleiben stehen."
+      ],
+      "figur": {
+        "fn": "ndAnsicht",
+        "stand": "2019",
+        "beschriftung": "brand",
+        "hoehe": 680
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2019 · Das Versprechen",
+      "headline": "Fünf Jahre für den Wiederaufbau",
+      "text": [
+        "Präsident Emmanuel Macron kündigt noch am selben Abend den Wiederaufbau an. Das Parlament beschließt: so <em>originalgetreu</em> wie möglich."
+      ],
+      "figur": {
+        "fn": "ndSchnitt",
+        "hoehe": 600
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2019–2024 · Der Bau",
+      "headline": "Eiche wie im Mittelalter",
+      "text": [
+        "Rund 2000 Menschen arbeiten am Wiederaufbau. Zimmerleute behauen die Balken mit Werkzeugen nach mittelalterlichem Vorbild. Allein der Vierungsturm braucht <em>400&nbsp;Kubikmeter</em> Eiche."
+      ],
+      "figur": {
+        "fn": "ndAnsicht",
+        "akzent": "turm",
+        "beschriftung": "turm",
+        "hoehe": 540
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Zeit",
+      "headline": "Fünfeinhalb Jahre",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 2018.6,
+        "bis": 2025.4,
+        "phasen": [
+          {
+            "von": 2019.29,
+            "bis": 2024.93,
+            "art": "bau",
+            "text": "Wiederaufbau"
+          }
+        ],
+        "marken": [
+          {
+            "jahr": 2019.29,
+            "label": "2019",
+            "text": "Brand am 15. April"
+          },
+          {
+            "jahr": 2024.03,
+            "label": "2024",
+            "text": "Januar: Dachstuhl fertig"
+          },
+          {
+            "jahr": 2024.93,
+            "label": "2024",
+            "text": "7. Dezember: wieder offen"
+          }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Spenden aus 150 Ländern",
+      "text": [
+        "Die Kathedrale gehört seit 1905 dem Staat. Bezahlt wird der Wiederaufbau aus <em>Spenden</em>."
+      ],
+      "punkte": [
+        {
+          "wert": "846 Mio.",
+          "name": "Euro Spenden",
+          "zusatz": ""
+        },
+        {
+          "wert": "340.000",
+          "name": "Spender",
+          "zusatz": "rund, aus aller Welt"
+        }
+      ]
+    },
+    {
+      "typ": "balken",
+      "kicker": "Die Pointe",
+      "headline": "Am Ende bleibt Geld übrig",
+      "text": [
+        "Der Wiederaufbau kostet rund 700 Millionen Euro. Der Rest geht an die <em>Strebebögen</em> und Fassaden."
+      ],
+      "balken": [
+        {
+          "wert": 846,
+          "anzeige": "846 Mio. €",
+          "name": "Spenden",
+          "zusatz": ""
+        },
+        {
+          "wert": 700,
+          "anzeige": "700 Mio. €",
+          "name": "Kosten",
+          "zusatz": "rund"
+        },
+        {
+          "wert": 150,
+          "anzeige": "150 Mio. €",
+          "name": "Rest",
+          "zusatz": "rund",
+          "akzent": true
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "2019 brennt das Dach der Kathedrale in Paris.",
+      "frage": "Wer hat sie bezahlt?",
+      "figur": {
+        "fn": "ndAnsicht"
+      }
+    },
+    "zeichnung": {
+      "zahl": "2000",
+      "aussage": "Menschen bauen sie wieder auf",
+      "figur": {
+        "fn": "ndAnsicht"
+      }
+    },
+    "antwort": {
+      "zahl": "846",
+      "einheit": "Millionen Euro",
+      "antwort": "Rund 340.000 <em>Spender</em>.",
+      "zusatz": "Der Wiederaufbau kostet rund 700 Millionen Euro."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Notre-Dame de Paris",
+    "Schwäbische Zeitung",
+    "L'Avenir",
+    "ORF",
+    "Spektrum der Wissenschaft",
+    "Deutsche Handwerks Zeitung",
+    "Abruf 11/2026"
+  ],
+  "caption": [
+    "Am 15. April 2019 brannte der Dachstuhl von Notre-Dame nieder, der Vierungsturm stürzte ein. Am 7. Dezember 2024 wurde die Kathedrale wiedereröffnet.",
+    "Rund 340.000 Spender gaben 846 Millionen Euro, mehr als der Wiederaufbau kostete.",
+    "Kennst du jemanden, der sie seitdem besucht hat?"
+  ],
+  "hashtags": [
+    "notredame",
+    "notredamedeparis",
+    "paris",
+    "kathedrale",
+    "baugeschichte",
+    "architektur",
+    "geschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "846 Millionen Euro Spenden für den Wiederaufbau",
+      "quellen": [
+        "https://www.schwaebische.de/panorama/fuenf-jahre-nach-dem-feuer-notre-dame-vor-wiedereroeffnung-2426127",
+        "https://www.lavenir.net/actu/monde/2024/12/06/notre-dame-de-paris-un-tresor-sauve-par-une-generosite-mondiale-entre-fierte-nationale-et-controverses-INQEVAD5IBFUNIPP7BBCGDQ53Y/",
+        "https://orf.at/stories/3413516/"
+      ],
+      "hinweis": "ORF (Angabe der Behörde, 12/2025): mehr als 840 Millionen; Deutsche Handwerks Zeitung: etwa 850 Millionen"
+    },
+    {
+      "angabe": "rund 340.000 Spender",
+      "quellen": [
+        "https://www.lavenir.net/actu/monde/2024/12/06/notre-dame-de-paris-un-tresor-sauve-par-une-generosite-mondiale-entre-fierte-nationale-et-controverses-INQEVAD5IBFUNIPP7BBCGDQ53Y/",
+        "https://orf.at/stories/3413516/"
+      ]
+    },
+    {
+      "angabe": "Spenden aus 150 Ländern",
+      "quellen": [
+        "https://www.lavenir.net/actu/monde/2024/12/06/notre-dame-de-paris-un-tresor-sauve-par-une-generosite-mondiale-entre-fierte-nationale-et-controverses-INQEVAD5IBFUNIPP7BBCGDQ53Y/"
+      ],
+      "hinweis": "nur eine Quelle"
+    },
+    {
+      "angabe": "Wiederaufbau aus Spenden bezahlt",
+      "quellen": [
+        "https://www.lavenir.net/actu/monde/2024/12/06/notre-dame-de-paris-un-tresor-sauve-par-une-generosite-mondiale-entre-fierte-nationale-et-controverses-INQEVAD5IBFUNIPP7BBCGDQ53Y/",
+        "https://www.schwaebische.de/panorama/fuenf-jahre-nach-dem-feuer-notre-dame-vor-wiedereroeffnung-2426127"
+      ],
+      "hinweis": "L'Avenir: „entièrement financé par des dons“; Schwäbische: Spenden höher als die Kosten, der Rest geht in die Fassade"
+    },
+    {
+      "angabe": "Kosten rund 700 Millionen Euro (Wiederaufbau mit Trümmerbeseitigung und Sicherung)",
+      "quellen": [
+        "https://www.lavenir.net/actu/monde/2024/12/06/notre-dame-de-paris-un-tresor-sauve-par-une-generosite-mondiale-entre-fierte-nationale-et-controverses-INQEVAD5IBFUNIPP7BBCGDQ53Y/",
+        "https://www.schwaebische.de/panorama/fuenf-jahre-nach-dem-feuer-notre-dame-vor-wiedereroeffnung-2426127"
+      ],
+      "hinweis": "L'Avenir: geschätzt 700 Millionen; Schwäbische: 552 Millionen Wiederaufbau plus 150 Millionen für Trümmer und Sicherung = 702 Millionen, gerundet"
+    },
+    {
+      "angabe": "Rest der Spenden rund 150 Millionen Euro für die Außenseite, etwa die Strebebögen",
+      "quellen": [
+        "https://www.lavenir.net/actu/monde/2024/12/06/notre-dame-de-paris-un-tresor-sauve-par-une-generosite-mondiale-entre-fierte-nationale-et-controverses-INQEVAD5IBFUNIPP7BBCGDQ53Y/",
+        "https://www.schwaebische.de/panorama/fuenf-jahre-nach-dem-feuer-notre-dame-vor-wiedereroeffnung-2426127"
+      ],
+      "hinweis": "L'Avenir: Überschuss von etwa 150 Millionen für Außenbereiche, darunter Strebebögen; Schwäbische: Rest für die Fassadenrenovierung; nachgerechnet 846 − 700 = 146, gerundet"
+    },
+    {
+      "angabe": "Brand am Abend des 15. April 2019: Dachstuhl aus Eichenholz verbrannt, Vierungsturm eingestürzt, Gewölbe durchbrochen",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "https://www.spektrum.de/news/wiedereroeffnung-von-notre-dame-noch-schoener-als-zuvor/2231541"
+      ]
+    },
+    {
+      "angabe": "Westtürme blieben stehen",
+      "quellen": [
+        "https://www.schwaebische.de/panorama/fuenf-jahre-nach-dem-feuer-notre-dame-vor-wiedereroeffnung-2426127"
+      ],
+      "hinweis": "Feuerwehr stoppte die Flammen, bevor sie die Türme erfassten; Wikipedia nennt nur Dach, Vierungsturm und Gewölbe als zerstört"
+    },
+    {
+      "angabe": "Macron kündigt am selben Abend den Wiederaufbau an; Parlament beschließt möglichst originalgetreue Rekonstruktion; Ziel fünf Jahre",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "https://www.lavenir.net/actu/monde/2024/12/06/notre-dame-de-paris-un-tresor-sauve-par-une-generosite-mondiale-entre-fierte-nationale-et-controverses-INQEVAD5IBFUNIPP7BBCGDQ53Y/",
+        "https://www.spektrum.de/news/wiedereroeffnung-von-notre-dame-noch-schoener-als-zuvor/2231541"
+      ]
+    },
+    {
+      "angabe": "Staatseigentum seit dem Gesetz von 1905",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Notre-Dame_de_Paris"
+      ],
+      "hinweis": "nur eine Quelle"
+    },
+    {
+      "angabe": "rund 2000 Menschen am Wiederaufbau beteiligt",
+      "quellen": [
+        "https://www.schwaebische.de/panorama/fuenf-jahre-nach-dem-feuer-notre-dame-vor-wiedereroeffnung-2426127",
+        "https://www.spektrum.de/news/wiedereroeffnung-von-notre-dame-noch-schoener-als-zuvor/2231541",
+        "https://www.deutsche-handwerks-zeitung.de/?p=355494"
+      ]
+    },
+    {
+      "angabe": "Zimmerleute bearbeiten die Eichenbalken mit Werkzeugtypen aus dem Mittelalter",
+      "quellen": [
+        "https://www.spektrum.de/news/wiedereroeffnung-von-notre-dame-noch-schoener-als-zuvor/2231541"
+      ],
+      "hinweis": "nur eine Quelle"
+    },
+    {
+      "angabe": "Vierungsturm aus 400 Kubikmetern Eichenholz",
+      "quellen": [
+        "https://www.deutsche-handwerks-zeitung.de/?p=355494"
+      ],
+      "hinweis": "nur eine Quelle (Fachzeitschrift)"
+    },
+    {
+      "angabe": "Dachstuhl fertig am 12. Januar 2024; Wiedereröffnung am 7. Dezember 2024, nach fünfeinhalb Jahren",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "https://www.spektrum.de/news/wiedereroeffnung-von-notre-dame-noch-schoener-als-zuvor/2231541"
+      ],
+      "hinweis": "Spektrum: Wiederaufbau am 29. November 2024 offiziell beendet, Wiedereröffnung im Dezember; Datum des Dachstuhls nur Wikipedia"
+    },
+    {
+      "angabe": "gebaut 1163 bis 1345",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Notre-Dame_de_Paris"
+      ],
+      "hinweis": "nur eine Quelle"
+    },
+    {
+      "angabe": "Maße der Zeichnung: Westtürme 69 m, Kirchenschiff innen 130 m lang, 48 m breit; Vierungsturm 93 m (neu) bzw. 96 m (alt)",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "https://orf.at/stories/3201703/"
+      ],
+      "hinweis": "Turmhöhe weicht ab und steht deshalb nicht auf den Blättern"
+    }
+  ]
+}
