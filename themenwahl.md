@@ -3,7 +3,7 @@
 <!-- ideen-pool anfang: wird von ideen.py geschrieben, nicht von Hand ändern -->
 ## Reihenfolge aus dem Ideen-Pool
 
-Stand 29.11.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
+Stand 30.11.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
 
 **Feste Tage** (an diesem Tag dieses Thema):
 
@@ -15,14 +15,14 @@ Stand 29.11.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook 
 
 **Als Nächstes, in dieser Reihenfolge** (für freie Tage ohne festes Thema):
 
-1. **Speicherstadt Hamburg**: Ein Stadtviertel auf Eichenpfählen
-2. **Hoover-Staumauer**: Vor dem Termin fertig und im Budget: Wie die Staumauer am Colorado gebaut und bezahlt wurde
-3. **Empire State Building**: Mitten in der Weltwirtschaftskrise hochgezogen: Wer hat den Wolkenkratzer bezahlt?
-4. **Großglockner-Hochalpenstraße**: Eine Passstraße über die höchsten Berge Österreichs: Wie wurde sie gebaut, und wer bezahlt sie bis heute über die Maut?
-5. **Völkerschlachtdenkmal**: 91 Meter Stein in Leipzig: Wer hat das Denkmal bezahlt, und wie lange wurde gebaut?
-6. **Sturmflutwehr Oosterschelde**: Ein Sperrwerk aus 62 Toren schützt die Niederlande vor dem Meer: Was hat es gekostet, und wer hat es bezahlt?
-7. **Semmeringbahn**: Die erste Gebirgsbahn Europas, 1854 eröffnet: Wie kam der Zug über den Semmering, und wer hat den Bau bezahlt?
-8. **Wartburg**: Die Burg über Eisenach, heute Welterbe: Wie wurde sie im 19. Jahrhundert wieder aufgebaut, und wer hat das bezahlt?
+1. **Hoover-Staumauer**: Vor dem Termin fertig und im Budget: Wie die Staumauer am Colorado gebaut und bezahlt wurde
+2. **Empire State Building**: Mitten in der Weltwirtschaftskrise hochgezogen: Wer hat den Wolkenkratzer bezahlt?
+3. **Großglockner-Hochalpenstraße**: Eine Passstraße über die höchsten Berge Österreichs: Wie wurde sie gebaut, und wer bezahlt sie bis heute über die Maut?
+4. **Völkerschlachtdenkmal**: 91 Meter Stein in Leipzig: Wer hat das Denkmal bezahlt, und wie lange wurde gebaut?
+5. **Sturmflutwehr Oosterschelde**: Ein Sperrwerk aus 62 Toren schützt die Niederlande vor dem Meer: Was hat es gekostet, und wer hat es bezahlt?
+6. **Semmeringbahn**: Die erste Gebirgsbahn Europas, 1854 eröffnet: Wie kam der Zug über den Semmering, und wer hat den Bau bezahlt?
+7. **Wartburg**: Die Burg über Eisenach, heute Welterbe: Wie wurde sie im 19. Jahrhundert wieder aufgebaut, und wer hat das bezahlt?
+8. **Walchenseekraftwerk**: Wasser stürzt vom Walchensee hinunter zum Kochelsee und macht Strom: Wie wurde das Kraftwerk gebaut, und wer hat es bezahlt?
 
 **Jetzt nicht nehmen** (auch nicht, wenn die Liste sie vorschlägt):
 
