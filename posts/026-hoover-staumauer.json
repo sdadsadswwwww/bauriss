@@ -1,0 +1,131 @@
+{
+  "nr": "026",
+  "titel": "Hoover-Staumauer",
+  "zeichnungen": "hoover",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Staumauer am Colorado River, USA",
+      "zahl": "49",
+      "headline": "Millionen Dollar",
+      "aufhaenger": "Abbezahlt hat sie <em>der Strom</em>.",
+      "figur": { "fn": "hdAnsicht", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1921–1928 · Der Plan",
+      "headline": "Ein Damm, der sich selbst bezahlt",
+      "text": ["Herbert Hoover will den Colorado zähmen: gegen Hochwasser, für Wasser und Strom. Der Verkauf des Stroms soll <em>die Kosten zurückholen</em>."],
+      "figur": { "fn": "hdSchnitt", "beschriftung": "plan" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1931–1933 · Der Fluss",
+      "headline": "Vier Tunnel um die Baustelle",
+      "text": ["Arbeiter sprengen vier Tunnel durch die Felswände, je 17&nbsp;Meter im Durchmesser. Ab November 1932 fließt der Colorado <em>an der Baustelle vorbei</em>."],
+      "figur": { "fn": "hdTunnel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1933–1935 · Der Beton",
+      "headline": "Gekühlt, Block für Block",
+      "text": ["Am Stück gegossen, bräuchte der Beton 125&nbsp;Jahre, um abzukühlen. Deshalb entsteht die Mauer aus Blöcken, durchzogen von Rohren mit <em>eiskaltem Wasser</em>."],
+      "figur": { "fn": "hdAnsicht", "beschriftung": "bloecke" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Zeit",
+      "headline": "Zwei Jahre voraus",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1928,
+        "bis": 1937,
+        "phasen": [
+          { "von": 1931.19, "bis": 1935.41, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1928.97, "label": "1928", "text": "Gesetz zum Bau" },
+          { "jahr": 1931.19, "label": "1931", "text": "Auftrag an Six Companies" },
+          { "jahr": 1932.87, "label": "1932", "text": "Fluss umgeleitet" },
+          { "jahr": 1935.75, "label": "1935", "text": "Einweihung am 30. September" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Arbeiter",
+      "headline": "Arbeit in der Wirtschaftskrise",
+      "text": ["Tausende suchen hier Arbeit. In den Tunneln steigt die Hitze auf <em>60&nbsp;Grad</em>."],
+      "punkte": [
+        { "wert": "21.000", "name": "Arbeiter insgesamt", "zusatz": "" },
+        { "wert": "5218", "name": "im stärksten Monat", "zusatz": "" },
+        { "wert": "96", "name": "Tote bei der Arbeit", "zusatz": "offizielle Zählung" }
+      ]
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Der Bund leiht, der Strom zahlt",
+      "text": ["Der Bund schießt das Geld vor. Der Stromverkauf zahlt es bis 1987 <em>samt Zinsen</em> zurück."],
+      "punkte": [
+        { "wert": "49 Mio. $", "name": "für die Mauer", "zusatz": "" },
+        { "wert": "71 Mio. $", "name": "für das Kraftwerk", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1935 · Der Rekord",
+      "headline": "Die höchste Talsperre der Welt",
+      "text": ["Mit <em>221&nbsp;Metern</em> ist sie 1935 die höchste Talsperre der Erde. Erst 1961 übertrifft sie eine Mauer in Italien."],
+      "figur": { "fn": "hdSchnitt", "beschriftung": "mass" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Seit 1935 staut sie den Colorado River.", "frage": "Wer hat sie bezahlt?", "figur": { "fn": "hdAnsicht" } },
+    "zeichnung": { "zahl": "221", "aussage": "Meter hohe Staumauer", "figur": { "fn": "hdAnsicht", "bloecke": true } },
+    "antwort": { "zahl": "49", "einheit": "Millionen Dollar", "antwort": "Abbezahlt mit <em>Strom</em>.", "zusatz": "Der Bund leiht, bis 1987 ist alles samt Zinsen zurück." }
+  },
+  "quellen": [
+    "Wikipedia: Hoover Dam",
+    "Herbert Hoover Presidential Library (National Archives): The Hoover Dam",
+    "National Park Service: Nevada and Arizona: Hoover Dam",
+    "Online Nevada Encyclopedia: Hoover Dam Construction",
+    "ASCE: Hoover Dam",
+    "history.com: Hoover Dam",
+    "ingenieur.de: Hoover Dam",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "49 Millionen Dollar kostete die Hoover-Staumauer am Colorado River. Der Bund schoss das Geld vor, der Verkauf des Stroms zahlte es bis 1987 samt Zinsen zurück.",
+    "Gebaut wurde in der Weltwirtschaftskrise, zwei Jahre schneller als geplant. 96 Arbeiter starben bei der Arbeit.",
+    "Kennst du jemanden, der schon einmal auf der Mauer stand?"
+  ],
+  "hashtags": ["hooverdam", "hooverstaumauer", "nevada", "staumauer", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten der Staumauer 49 Millionen Dollar", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam", "https://hoover.archives.gov/hoovers/hoover-dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"], "hinweis": "Wikipedia und National Archives: 49 Mio. Dollar; NPS: Angebot von Six Companies von knapp 49 Mio. Dollar" },
+    { "angabe": "Kraftwerk und Generatoren kosteten zusätzlich 71 Millionen Dollar", "quellen": ["https://hoover.archives.gov/hoovers/hoover-dam"], "hinweis": "nur eine Quelle (National Archives, Behörde); nicht auf dem Titelblatt" },
+    { "angabe": "Bund finanziert den Bau (Bundesmittel, Bewilligungsgesetz 1930); der Stromverkauf zahlt die Baukosten samt Zinsen bis 1987 zurück", "quellen": ["https://hoover.archives.gov/hoovers/hoover-dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"], "hinweis": "Rückzahlung mit Zinsen bis 1987 nur National Archives (Behörde); dass sich das Projekt über den Stromverkauf finanziert, auch Wikipedia, history.com und ingenieur.de" },
+    { "angabe": "Hoover schlägt als Handelsminister ab 1921 einen Damm am Colorado vor: Hochwasserschutz, Bewässerung, Wasser für Südkalifornien; das Projekt soll sich über den Verkauf von Wasserkraftstrom selbst tragen", "quellen": ["https://hoover.archives.gov/hoovers/hoover-dam", "https://www.history.com/articles/hoover-dam"] },
+    { "angabe": "Boulder Canyon Project Act am 21. Dezember 1928 unterzeichnet", "quellen": ["https://hoover.archives.gov/hoovers/hoover-dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"] },
+    { "angabe": "Auftrag an Six Companies am 11. März 1931", "quellen": ["https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm", "https://www.history.com/articles/hoover-dam", "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/hoover-dam"], "hinweis": "Tag nur NPS; history.com und ASCE: März 1931" },
+    { "angabe": "Vier Umleitungstunnel, je zwei auf jeder Flussseite, 17 Meter Durchmesser; Tunnelbau Juni 1931 bis November 1933; Fluss ab 14. November 1932 umgeleitet; Fangdämme ober- und unterhalb", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam", "https://www.ingenieur.de/technik/fachbereiche/bau/hoover-dam-gigantische-staumauer-in-der-wueste/", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm", "https://www.history.com/articles/hoover-dam"], "hinweis": "17 m: Wikipedia und ingenieur.de; Daten: NPS, history.com nennt November 1932" },
+    { "angabe": "Mauer aus einzelnen Betonblöcken mit eingebauten Rohren, durch die gekühltes (eiskaltes) Wasser fließt", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm", "https://www.onlinenevada.org/articles/hoover-dam-construction"] },
+    { "angabe": "Als ein Block gegossen, hätte das Abkühlen 125 Jahre gedauert", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam"], "hinweis": "nur eine Quelle (Nebenangabe); ingenieur.de schreibt nur, der Beton wäre heute noch nicht ausgehärtet" },
+    { "angabe": "Erster Beton am 6. Juni 1933; Betonieren bis Mai 1935 (letzter Kübel am 29. Mai 1935)", "quellen": ["https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm", "https://de.wikipedia.org/wiki/Hoover_Dam"], "hinweis": "Wikipedia: Juni 1933 bis März 1935; NPS nennt die Tage" },
+    { "angabe": "Einweihung am 30. September 1935 durch Präsident Roosevelt", "quellen": ["https://www.history.com/articles/hoover-dam", "https://www.ingenieur.de/technik/fachbereiche/bau/hoover-dam-gigantische-staumauer-in-der-wueste/"] },
+    { "angabe": "Fertig zwei Jahre vor dem Termin", "quellen": ["https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/hoover-dam", "https://www.onlinenevada.org/articles/hoover-dam-construction"], "hinweis": "Online Nevada: Kronenhöhe im März 1935 zwei Jahre vor dem Zeitplan; NPS: vor dem Zeitplan fertig" },
+    { "angabe": "Bau während der Weltwirtschaftskrise, Tausende suchen Arbeit", "quellen": ["https://www.history.com/articles/hoover-dam", "https://www.onlinenevada.org/articles/hoover-dam-construction", "https://de.wikipedia.org/wiki/Hoover_Dam"] },
+    { "angabe": "In den Tunneln bis 140 Grad Fahrenheit, also 60 Grad Celsius", "quellen": ["https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm", "https://www.history.com/articles/hoover-dam", "https://www.onlinenevada.org/articles/hoover-dam-construction"], "hinweis": "umgerechnet: 140 °F = 60 °C" },
+    { "angabe": "Rund 21.000 Arbeiter insgesamt; höchstens 5218 in einem Monat", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam", "https://www.history.com/articles/hoover-dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"], "hinweis": "21.000: Wikipedia (etwa), history.com, ingenieur.de; 5218 nur NPS (Behörde)" },
+    { "angabe": "96 Tote durch Arbeitsunfälle, offizielle Zählung", "quellen": ["https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm", "https://www.onlinenevada.org/articles/hoover-dam-construction", "https://de.wikipedia.org/wiki/Hoover_Dam"], "hinweis": "Wikipedia nennt dazu rund 100 weitere Tote durch Hitzschlag, Krankheit und andere Ursachen, die nicht als Arbeitsunfall zählten" },
+    { "angabe": "Höhe 221 m; bei Fertigstellung die höchste Talsperre der Welt, bis 1961 (Vajont-Staumauer, Italien)", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam", "https://www.history.com/articles/hoover-dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"], "hinweis": "NPS: 726 Fuß (221 m); Rekord auch history.com; das Jahr 1961 nur Wikipedia" },
+    { "angabe": "Sohlbreite 201 m, Kronenlänge rund 379 m, Kronenbreite rund 14 m, Wasserhöhe rund 180 m", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"], "hinweis": "NPS: 660 Fuß an der Basis (201 m); übrige Maße nur Wikipedia, nur in der Zeichnung ohne Maßzahl" },
+    { "angabe": "Stausee Lake Mead; Kraftwerk am Fuß der Mauer; Einlauftürme auf der Wasserseite; Grenze Nevada/Arizona durch die Mauer", "quellen": ["https://de.wikipedia.org/wiki/Hoover_Dam", "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"] }
+  ]
+}

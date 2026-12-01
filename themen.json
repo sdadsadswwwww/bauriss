@@ -27,7 +27,7 @@
   {"name": "Edertalsperre", "art": "Staudamm", "region": "DACH"},
   {"name": "Brandenburger Tor", "art": "Denkmal", "region": "DACH"},
   {"name": "Viaduc de Millau", "art": "Brücke", "region": "Europa"},
-  {"name": "Hoover-Staumauer", "art": "Staudamm", "region": "Welt"},
+  {"name": "Hoover-Staumauer", "art": "Staudamm", "region": "Welt", "post": "026-hoover-staumauer"},
   {"name": "Flughafen Berlin Brandenburg", "art": "Verkehrsbau", "region": "DACH", "post": "020-flughafen-ber"},
   {"name": "Semmeringbahn", "art": "Bahn", "region": "DACH"},
   {"name": "Petersdom", "art": "Kirche", "region": "Europa"},
