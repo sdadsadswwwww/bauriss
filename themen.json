@@ -36,7 +36,7 @@
   {"name": "Stephansdom Wien", "art": "Kirche", "region": "DACH"},
   {"name": "Öresundbrücke", "art": "Brücke", "region": "Europa"},
   {"name": "Cheops-Pyramide", "art": "Antike", "region": "Welt"},
-  {"name": "Völkerschlachtdenkmal", "art": "Denkmal", "region": "DACH"},
+  {"name": "Völkerschlachtdenkmal", "art": "Denkmal", "region": "DACH", "post": "029-voelkerschlachtdenkmal"},
   {"name": "Rendsburger Hochbrücke", "art": "Brücke", "region": "DACH"},
   {"name": "Schiefer Turm von Pisa", "art": "Turm", "region": "Europa"},
   {"name": "Großglockner-Hochalpenstraße", "art": "Straße", "region": "DACH", "post": "028-grossglockner-hochalpenstrasse"},

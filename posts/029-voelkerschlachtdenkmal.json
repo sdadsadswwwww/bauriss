@@ -1,0 +1,114 @@
+{
+  "nr": "029",
+  "titel": "Völkerschlacht-Denkmal",
+  "zeichnungen": "voelkerschlacht",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Denkmal der Völkerschlacht in Leipzig",
+      "zahl": "6",
+      "headline": "Millionen Mark",
+      "aufhaenger": "Den Großteil zahlt <em>die Lotterie</em>.",
+      "figur": { "fn": "vsdAnsicht", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1894 · Die Idee",
+      "headline": "Ein Verein für ein Denkmal",
+      "text": ["Der Leipziger Architekt Clemens Thieme gründet den Deutschen Patriotenbund. Er will den Bau mit <em>Beiträgen, Spenden und Lotterien</em> bezahlen."],
+      "figur": { "fn": "vsdAnsicht", "beschriftung": "keine" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1898 · Der Bau",
+      "headline": "Beton im Steinmantel",
+      "text": ["Der Kern ist Stampfbeton, rund 90&nbsp;Prozent des Baus. Außen liegen <em>26.500 Blöcke</em> aus Granitporphyr aus Beucha."],
+      "figur": { "fn": "vsdSchnitt", "beschriftung": "bau" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Masse",
+      "headline": "Ein Berg aus Beton",
+      "text": ["Das Denkmal steht auf einer Betonplatte von <em>70 mal 80&nbsp;Metern</em>, getragen von 65&nbsp;Pfeilern."],
+      "punkte": [
+        { "wert": "300.000 t", "name": "Gewicht", "zusatz": "alle baulichen Anlagen" },
+        { "wert": "120.000", "name": "Kubikmeter Beton", "zusatz": "" },
+        { "wert": "500", "name": "Stufen bis oben", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1863–1913 · Die Zeit",
+      "headline": "Zum 100. Jahrestag",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1860,
+        "bis": 1916,
+        "phasen": [
+          { "von": 1898.8, "bis": 1913.8, "art": "bau", "text": "15 Jahre Bau" }
+        ],
+        "marken": [
+          { "jahr": 1863.8, "label": "1863", "text": "Erster Grundstein" },
+          { "jahr": 1894.3, "label": "1894", "text": "Patriotenbund gegründet" },
+          { "jahr": 1898.8, "label": "1898", "text": "Grundstein am 18. Oktober" },
+          { "jahr": 1913.8, "label": "1913", "text": "Einweihung am 18. Oktober" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Bezahlt mit Losen",
+      "text": ["Spenden allein reichen nicht. Den Großteil bringen <em>Lotterien</em> des Patriotenbunds."],
+      "punkte": [
+        { "wert": "6 Mio.", "name": "Mark Baukosten", "zusatz": "" },
+        { "wert": "26", "name": "Lotterien", "zusatz": "dazu Spenden" },
+        { "wert": "42.500 m²", "name": "Gelände", "zusatz": "geschenkt von der Stadt" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Innen",
+      "headline": "Ein Grab für alle Toten",
+      "text": ["Die Krypta ist das symbolische Grab der mehr als <em>120.000 Gefallenen</em> der Völkerschlacht. Darüber liegt die Ruhmeshalle, innen 68&nbsp;Meter hoch."],
+      "figur": { "fn": "vsdSchnitt", "beschriftung": "innen" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Seit 1913 erinnert es an die Völkerschlacht.", "frage": "Wer hat es bezahlt?", "figur": { "fn": "vsdAnsicht" } },
+    "zeichnung": { "zahl": "91", "aussage": "Meter Beton und Stein", "figur": { "fn": "vsdSchnitt" } },
+    "antwort": { "zahl": "6", "einheit": "Millionen Mark", "antwort": "Vor allem <em>Lotterien</em>.", "zusatz": "Dazu kamen Spenden und Beiträge des Patriotenbunds." }
+  },
+  "quellen": [
+    "Wikipedia: Völkerschlachtdenkmal",
+    "Jungle World: Völkerschlachtdenkmal (Druckfassung)",
+    "leipzig.de: Monument to the Battle of the Nations",
+    "Stiftung Völkerschlachtdenkmal Leipzig",
+    "Leipziger Zeitung: Zur Entstehung des Völkerschlachtdenkmals (18.10.2024)",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "6 Millionen Mark kostete das Völkerschlachtdenkmal in Leipzig. Spenden reichten dafür nicht, den Großteil brachten Lotterien des Deutschen Patriotenbunds.",
+    "15 Jahre wurde gebaut, 1913 war Einweihung, 100 Jahre nach der Schlacht. Der Kern ist Beton, außen Granitporphyr.",
+    "Warst du schon oben auf der Plattform in 91 Metern Höhe?"
+  ],
+  "hashtags": ["voelkerschlachtdenkmal", "voelkerschlacht", "leipzig", "denkmal", "baugeschichte", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Kosten 6 Millionen Mark", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal", "https://shop.jungle.world/print/pdf/node/82181"], "hinweis": "Jungle World: Kosten stiegen von 800 000 auf sechs Millionen Mark (die 800 000 nur dort, daher nicht auf den Blättern)" },
+    { "angabe": "Finanziert durch Lotterien (Großteil) und Spenden; 26 eigens eingerichtete Lotterien; Spenden allein reichten nicht", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal", "https://shop.jungle.world/print/pdf/node/82181", "https://www.l-iz.de/bildung/zeitreise/2024/10/zum-18-oktober-einiges-ueber-die-entstehung-des-voelkerschlachtdenkmals-606180"], "hinweis": "„Großteil“ nur Jungle World; Zahl 26 nur Wikipedia; Wikipedia und Leipziger Zeitung: Lotterien und Spenden" },
+    { "angabe": "1894 gründet der Leipziger Architekt Clemens Thieme den Deutschen Patriotenbund; Finanzierung durch Mitgliedsbeiträge, Lotterie- und Spendengelder", "quellen": ["https://www.l-iz.de/bildung/zeitreise/2024/10/zum-18-oktober-einiges-ueber-die-entstehung-des-voelkerschlachtdenkmals-606180", "https://english.leipzig.de/leisure-culture-and-tourism/tourism/leipzigs-tourist-attractions/monument-to-the-battle-of-the-nations"] },
+    { "angabe": "Grundstein 18. Oktober 1898; Einweihung 18. Oktober 1913 zum 100. Jahrestag; Bauzeit 15 Jahre; erster Grundstein 1863 zum 50. Jahrestag", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal", "https://english.leipzig.de/leisure-culture-and-tourism/tourism/leipzigs-tourist-attractions/monument-to-the-battle-of-the-nations", "https://www.stiftung-voelkerschlachtdenkmal-leipzig.de/en/home-english/"], "hinweis": "Grundstein 1863 und Tag 18.10.1898 nur Wikipedia; Gründung des Patriotenbunds am 26. April 1894 (Leipziger Zeitung)" },
+    { "angabe": "Höhe 91 m", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal", "https://www.stiftung-voelkerschlachtdenkmal-leipzig.de/en/home-english/", "https://www.stadtgeschichtliches-museum-leipzig.de/en/visit/our-museums/monument-of-the-battle-of-the-nations"] },
+    { "angabe": "Kern aus Stampfbeton, zu 90 Prozent Beton; sichtbare Teile aus Granitporphyr aus Beucha; 26.500 Steinblöcke", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal", "https://shop.jungle.world/print/pdf/node/82181", "https://english.leipzig.de/leisure-culture-and-tourism/tourism/leipzigs-tourist-attractions/monument-to-the-battle-of-the-nations"], "hinweis": "90 Prozent und 26.500 Blöcke nur Wikipedia; Jungle World: zum Großteil Beton, Granitquader vorgeblendet" },
+    { "angabe": "Gewicht 300.000 t; 500 Stufen bis zur Plattform; 120.000 m³ Beton; Fundamentplatte 70 m × 80 m × 2 m; 65 Fundamentpfeiler", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal", "https://english.leipzig.de/leisure-culture-and-tourism/tourism/leipzigs-tourist-attractions/monument-to-the-battle-of-the-nations"], "hinweis": "300.000 t und 500 Stufen in beiden; Beton, Platte und Pfeiler nur Wikipedia" },
+    { "angabe": "Gelände 42.500 m², von der Stadt Leipzig geschenkt", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal"], "hinweis": "nur eine Quelle (Nebenangabe)" },
+    { "angabe": "Krypta als symbolisches Grab der mehr als 120.000 Gefallenen; Ruhmeshalle darüber, Innenhöhe der Kuppelhalle 68 m", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal"], "hinweis": "nur eine Quelle (Nebenangaben)" },
+    { "angabe": "Fußbreite 126 m (Breite in der Zeichnung)", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal"], "hinweis": "nur in der Zeichnung, ohne Maßzahl" }
+  ]
+}
