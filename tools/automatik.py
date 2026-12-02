@@ -21,8 +21,9 @@ import publish  # noqa: E402  (Uhrzeit, Bildunterschrift und Grundprüfungen wie
 
 ROOT = publish.ROOT
 THEMEN = ROOT / 'themen.json'
-VORRAT_TAGE = 7                # Playbook vom 14.11.2026: so viele fertige Tage sollen ab morgen bereitliegen
-JE_LAUF = VORRAT_TAGE + 1      # Regel vom 14.11.2026: ein Lauf erstellt alles, was zum vollen Vorrat fehlt (keine Obergrenze)
+VORRAT_BIS = dt.date(2027, 1, 14)  # befristet (Vorlauf zum Jahreswechsel, Regel vom 03.12.2026): bis zu diesem Tag auffüllen, läuft von selbst aus
+VORRAT_TAGE = max(7, (VORRAT_BIS - publish.berlin_jetzt().date()).days)   # sonst gilt das Playbook vom 14.11.2026: 7 fertige Tage ab morgen
+JE_LAUF = 5 if VORRAT_TAGE > 7 else VORRAT_TAGE + 1   # im verlängerten Vorrat höchstens 5 Posts je Lauf, sonst alles Fehlende
 VORRAT_WARNUNG = 3             # liegen weniger Tage bereit, steht eine Warnung im Bericht
 HEUTE_BIS = '20:30'            # bis dahin erreicht ein Post für heute noch den letzten Lauf des Zeitplans
 BILDER_BEHALTEN_TAGE = 30
