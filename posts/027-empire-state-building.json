@@ -1,0 +1,131 @@
+{
+  "nr": "027",
+  "titel": "Empire State Building",
+  "zeichnungen": "esb",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Wolkenkratzer in Manhattan, New York",
+      "vorsatz": "rund",
+      "zahl": "41",
+      "headline": "Millionen Dollar",
+      "aufhaenger": "Zwei Drittel leiht <em>eine Versicherung</em>.",
+      "figur": { "fn": "esbVergleich" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1929 · Der Plan",
+      "headline": "Ein Hotel muss weichen",
+      "text": ["John J. Raskob und Pierre S. du Pont bringen das Geld auf, Al Smith leitet die Firma. Für den Bauplatz fällt ab Oktober 1929 <em>das Waldorf-Astoria</em>."],
+      "figur": { "fn": "esbHotel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1929 · Der Wettlauf",
+      "headline": "Höher als das Chrysler Building",
+      "text": ["Das Chrysler Building wächst 1929 mit einer Stahlspitze auf 319&nbsp;Meter. Raskob lässt neu planen: Das Dach soll nun auf <em>381&nbsp;Metern</em> liegen."],
+      "figur": { "fn": "esbVergleich", "beschriftung": "mass" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Turm",
+      "headline": "Ein Anleger für Luftschiffe",
+      "text": ["Auf dem Dach soll ein Mast Luftschiffe aus Europa festhalten. Die Fahrgäste sollen per Aufzug <em>direkt zur Fifth Avenue</em> fahren. Es bleibt bei einem kurzen Versuch."],
+      "figur": { "fn": "esbMast" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1930–1931 · Das Tempo",
+      "headline": "Gebaut nach Tagesplan",
+      "text": ["Jeden Morgen hängt der Plan für den Tag aus. Der Stahl kommt <em>vorgefertigt</em>."],
+      "punkte": [
+        { "wert": "4,5", "name": "Stockwerke pro Woche", "zusatz": "" },
+        { "wert": "über 3400", "name": "Bauarbeiter", "zusatz": "" },
+        { "wert": "5–14", "name": "Tote beim Bau", "zusatz": "je nach Quelle" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Zeit",
+      "headline": "Ein Jahr und 45 Tage",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1929.5,
+        "bis": 1931.6,
+        "phasen": [
+          { "von": 1930.21, "bis": 1931.33, "art": "bau", "text": "Bau des Turms" }
+        ],
+        "marken": [
+          { "jahr": 1929.75, "label": "1929", "text": "Abriss des Hotels beginnt" },
+          { "jahr": 1929.95, "label": "1929", "text": "Kredit: 27,5 Mio. Dollar" },
+          { "jahr": 1930.21, "label": "1930", "text": "Baubeginn am 17. März" },
+          { "jahr": 1931.33, "label": "1931", "text": "Eröffnung am 1. Mai" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Eine Versicherung leiht das Geld",
+      "text": ["Der Börsenkrach 1929 trifft die meisten Geldgeber. Den Bau sichert ein <em>Kredit</em>."],
+      "punkte": [
+        { "wert": "41 Mio. $", "name": "Baukosten", "zusatz": "samt Abriss des Hotels" },
+        { "wert": "27,5 Mio.", "name": "Dollar Kredit", "zusatz": "von Metropolitan Life" }
+      ]
+    },
+    {
+      "typ": "balken",
+      "kicker": "1931 · Die Pointe",
+      "headline": "Billiger als geplant und leer",
+      "text": ["In der Krise fehlen Mieter. Die New Yorker sprechen vom <em>Empty State Building</em>."],
+      "balken": [
+        { "wert": 60, "anzeige": "60 Mio. $", "name": "Budget", "zusatz": "" },
+        { "wert": 41, "anzeige": "41 Mio. $", "name": "Baukosten", "zusatz": "", "akzent": true }
+      ],
+      "fuss": "Viele Büros stehen bis in die 1950er-Jahre leer."
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Wolkenkratzer in Manhattan, eröffnet 1931.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "esbVergleich" } },
+    "zeichnung": { "zahl": "381", "aussage": "Meter bis zum Dach", "figur": { "fn": "esbTurm" } },
+    "antwort": { "vorsatz": "rund", "zahl": "41", "einheit": "Millionen Dollar", "antwort": "Zwei Drittel <em>auf Kredit</em>.", "zusatz": "27,5 Millionen leiht die Versicherung Metropolitan Life." }
+  },
+  "quellen": [
+    "Wikipedia: Empire State Building",
+    "EBSCO Research Starters: Empire State Building Opens",
+    "esbnyc.com: History",
+    "history.com: How the Empire State Building Was Built",
+    "history.com: 10 Surprising Facts",
+    "structurae.net",
+    "nachrichten.at",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "In einem Jahr und 45 Tagen entstand in Manhattan das Empire State Building, 381 Meter bis zum Dach. Es kostete rund 41 Millionen Dollar, weniger als geplant.",
+    "27,5 Millionen davon lieh die Versicherung Metropolitan Life, mitten in der Wirtschaftskrise. Viele Büros blieben danach lange leer.",
+    "Kennst du jemanden, der schon oben war?"
+  ],
+  "hashtags": ["empirestatebuilding", "empirestate", "newyork", "manhattan", "wolkenkratzer", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten rund 41 Millionen Dollar (40.948.900 Dollar), samt Abriss des Waldorf-Astoria", "quellen": ["https://de.wikipedia.org/wiki/Empire_State_Building", "https://en.wikipedia.org/wiki/Empire_State_Building", "https://ebsco.com/research-starters/history/empire-state-building-opens"], "hinweis": "Wikipedia: 40,9 Mio. bzw. 40.948.900 Dollar inklusive Abriss; EBSCO: approximately $41 million; gerundet auf 41" },
+    { "angabe": "Kredit über 27,5 Millionen Dollar von Metropolitan Life, Dezember 1929; das sind rund zwei Drittel der Baukosten", "quellen": ["https://en.wikipedia.org/wiki/Empire_State_Building", "https://ebsco.com/research-starters/history/empire-state-building-opens"], "hinweis": "Monat nur Wikipedia; zwei Drittel gerechnet: 27,5 / 40,9 = 0,67" },
+    { "angabe": "Budget 60 Millionen Dollar; gebaut unter dem Budget", "quellen": ["https://ebsco.com/research-starters/history/empire-state-building-opens", "https://en.wikipedia.org/wiki/Empire_State_Building", "https://www.history.com/articles/10-surprising-facts-about-the-empire-state-building"], "hinweis": "Wikipedia nennt bei der Planung auch 50 Millionen; 60 Millionen bei EBSCO und Wikipedia (Baukosten)" },
+    { "angabe": "Empire State Inc.: Raskob, Coleman und Pierre S. du Pont, Kaufman, Earle; Al Smith leitet die Firma; finanziert vor allem von Raskob und Pierre S. du Pont", "quellen": ["https://www.esbnyc.com/about/history", "https://en.wikipedia.org/wiki/Empire_State_Building", "https://www.history.com/articles/empire-state-building-construction"] },
+    { "angabe": "Börsenkrach am 24. Oktober 1929 trifft die meisten Investoren, darauf der Kredit", "quellen": ["https://en.wikipedia.org/wiki/Empire_State_Building"], "hinweis": "nur eine Quelle (Nebenangabe); EBSCO nennt den Kredit ohne Börsenkrach" },
+    { "angabe": "Waldorf-Astoria an der Baustelle, Abriss ab 1. Oktober 1929", "quellen": ["https://de.wikipedia.org/wiki/Empire_State_Building", "https://ebsco.com/research-starters/history/empire-state-building-opens", "https://www.esbnyc.com/about/history"] },
+    { "angabe": "Chrysler Building 319 m (318,8 m) mit Stahlspitze 1929; Neuplanung auf 381 m Dachhöhe", "quellen": ["https://de.wikipedia.org/wiki/Empire_State_Building", "https://structurae.net/de/bauwerke/empire-state-building", "https://en.wikipedia.org/wiki/Empire_State_Building"], "hinweis": "structurae übernimmt den Wikipedia-Text, daher nur als Bestätigung von Wikipedia zu werten; 381 m = 1250 Fuß auch bei history.com und EBSCO" },
+    { "angabe": "Hauptblock bis zur 86. Etage 320 m, darauf ein Turm von rund 61 m; 102 Stockwerke", "quellen": ["https://de.wikipedia.org/wiki/Empire_State_Building", "https://www.esbnyc.com/about/history"], "hinweis": "Maße nur Wikipedia, in der Zeichnung ohne Maßzahl" },
+    { "angabe": "Ankermast für Luftschiffe aus Europa, Passagiere per Aufzug zur Fifth Avenue; nur ein kurzer Andockversuch", "quellen": ["https://de.wikipedia.org/wiki/Empire_State_Building", "https://ebsco.com/research-starters/history/empire-state-building-opens"], "hinweis": "Versuch nur Wikipedia" },
+    { "angabe": "Bauzeit ein Jahr und 45 Tage, Baubeginn 17. März 1930, Eröffnung 1. Mai 1931", "quellen": ["https://www.esbnyc.com/about/history", "https://www.history.com/articles/empire-state-building-construction", "https://ebsco.com/research-starters/history/empire-state-building-opens", "https://de.wikipedia.org/wiki/Empire_State_Building"] },
+    { "angabe": "4,5 Stockwerke pro Woche; täglich ausgehängte Pläne; vorgefertigter Stahl", "quellen": ["https://www.esbnyc.com/about/history", "https://de.wikipedia.org/wiki/Empire_State_Building", "https://en.wikipedia.org/wiki/Empire_State_Building"] },
+    { "angabe": "über 3400 Bauarbeiter", "quellen": ["https://de.wikipedia.org/wiki/Empire_State_Building", "https://en.wikipedia.org/wiki/Empire_State_Building"], "hinweis": "en. Wikipedia: 3439 an einem Tag; nachrichten.at: 3500; history.com: mindestens 3000" },
+    { "angabe": "Tote beim Bau: offiziell 5, Zeitungsberichte 14", "quellen": ["https://en.wikipedia.org/wiki/Empire_State_Building", "https://www.history.com/articles/10-surprising-facts-about-the-empire-state-building", "https://www.nachrichten.at/panorama/weltspiegel/80-Jahre-Empire-State-Building-14-Monate-Bauzeit-ewiger-Ruhm;art17,609001"], "hinweis": "history.com: mindestens fünf; nachrichten.at und de. Wikipedia: 14; deshalb als Spanne" },
+    { "angabe": "Empty State Building: Büros bis in die 1950er-Jahre leer", "quellen": ["https://de.wikipedia.org/wiki/Empire_State_Building", "https://www.history.com/articles/empire-state-building-construction"] }
+  ]
+}
