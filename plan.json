@@ -29,6 +29,7 @@
     { "datum": "2026-12-06", "post": "024-speicherstadt-hamburg", "freigabe": true, "erstellt": "2026-11-29T05:11" },
     { "datum": "2026-12-07", "post": "025-notre-dame-de-paris", "freigabe": true, "erstellt": "2026-11-30T05:09" },
     { "datum": "2026-12-08", "post": "026-hoover-staumauer", "freigabe": true, "erstellt": "2026-12-01T05:18" },
-    { "datum": "2026-12-09", "post": "027-empire-state-building", "freigabe": true, "erstellt": "2026-12-02T05:14" }
+    { "datum": "2026-12-09", "post": "027-empire-state-building", "freigabe": true, "erstellt": "2026-12-02T05:14" },
+    { "datum": "2026-12-10", "post": "028-grossglockner-hochalpenstrasse", "freigabe": true, "erstellt": "2026-12-03T00:22" }
   ]
 }

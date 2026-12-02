@@ -1,0 +1,287 @@
+{
+  "nr": "028",
+  "titel": "Glocknerstraße",
+  "zeichnungen": "glockner",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Großglockner-Hochalpenstraße",
+      "zahl": "10",
+      "headline": "Millionen Schilling",
+      "aufhaenger": "Schon beim Start <em>fehlt Geld</em>.",
+      "figur": {
+        "fn": "ggProfil",
+        "beschriftung": "titel"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1930 · Die Idee",
+      "headline": "Arbeit für Tausende",
+      "text": [
+        "Österreich hat viele Arbeitslose. Eine Straße über die Hohen Tauern soll Arbeit schaffen und mit <em>Maut und Gästen</em> Geld bringen."
+      ],
+      "figur": {
+        "fn": "ggProfil",
+        "beschriftung": "idee"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Plan",
+      "headline": "36 Kehren am Hang",
+      "text": [
+        "Ingenieur Franz Wallack plant die Straße. Auf 48&nbsp;Kilometern legt er sie in <em>36&nbsp;Kehren</em> an die Hänge."
+      ],
+      "figur": {
+        "fn": "ggKehren"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Scheitel",
+      "headline": "Unter dem Hochtor hindurch",
+      "text": [
+        "Am Hochtor quert die Straße den Alpenhauptkamm im Tunnel. Gebaut wird nur im Sommer, zusammen <em>26&nbsp;Monate</em>."
+      ],
+      "figur": {
+        "fn": "ggHochtor"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1930–1935 · Die Zeit",
+      "headline": "Fünf Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1929.5,
+        "bis": 1936,
+        "phasen": [
+          {
+            "von": 1930.66,
+            "bis": 1935.59,
+            "art": "bau"
+          }
+        ],
+        "marken": [
+          {
+            "jahr": 1930.66,
+            "label": "1930",
+            "text": "Erste Sprengung"
+          },
+          {
+            "jahr": 1931.4,
+            "label": "1931",
+            "text": "Die AEG steigt aus"
+          },
+          {
+            "jahr": 1932.67,
+            "label": "1932",
+            "text": "Nordrampe bis Hochmais offen"
+          },
+          {
+            "jahr": 1934.72,
+            "label": "1934",
+            "text": "Erstes Auto über das Hochtor"
+          },
+          {
+            "jahr": 1935.59,
+            "label": "1935",
+            "text": "Eröffnung am 3. August"
+          }
+        ]
+      }
+    },
+    {
+      "typ": "balken",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Der Bund gibt das meiste",
+      "text": [
+        "Startkapital: 10&nbsp;Millionen Schilling. Der Bau soll 12&nbsp;Millionen kosten. Das meiste gibt <em>der Bund</em>."
+      ],
+      "balken": [
+        {
+          "wert": 6,
+          "anzeige": "6 Mio.",
+          "name": "Bund",
+          "zusatz": "",
+          "akzent": true
+        },
+        {
+          "wert": 3.3,
+          "anzeige": "3,3 Mio.",
+          "name": "AEG Berlin",
+          "zusatz": ""
+        },
+        {
+          "wert": 0.7,
+          "anzeige": "0,7 Mio.",
+          "name": "Übrige",
+          "zusatz": ""
+        }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1931 · Die Krise",
+      "headline": "Ein Geldgeber springt ab",
+      "text": [
+        "Das Kraftwerk der AEG in den Tauern kommt nicht, sie steigt aus. Die Gesellschaft gerät in Geldnot, die Regierung hilft <em>mit Krediten</em>."
+      ],
+      "figur": {
+        "fn": "ggProfil",
+        "beschriftung": "krise"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Heute",
+      "headline": "Eine Million im Jahr",
+      "text": [
+        "Seit 1935 fahren Autos über den Pass, bis heute gegen Maut. Jedes Jahr kommen <em>rund eine Million</em> Besucher, im Winter ist die Straße gesperrt."
+      ],
+      "figur": {
+        "fn": "ggProfil",
+        "beschriftung": "heute"
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "Seit 1935 über das Hochtor nach Kärnten.",
+      "frage": "Wer hat sie bezahlt?",
+      "figur": {
+        "fn": "ggProfil"
+      }
+    },
+    "zeichnung": {
+      "zahl": "36",
+      "aussage": "Kehren auf 48 Kilometern",
+      "figur": {
+        "fn": "ggKehren"
+      }
+    },
+    "antwort": {
+      "vorsatz": "rund",
+      "zahl": "6",
+      "einheit": "Millionen Schilling",
+      "antwort": "Vor allem <em>der Bund</em>.",
+      "zusatz": "Das ist sein Anteil am Startkapital von 10 Millionen."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Großglockner-Hochalpenstraße",
+    "grossglockner.at: Geschichte der Hochalpenstraße, Großglockner Hochalpenstraßen AG",
+    "Peter Krackowizer: Glockner-Splitter, Salzburgwiki",
+    "Thomas Mitterecker: Großglockner-Hochalpenstraße, Diplomarbeit TU Wien 2012",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "1930 begann mitten in der Wirtschaftskrise der Bau. Das Startkapital von 10 Millionen Schilling kam zum größten Teil vom Bund und reichte nicht.",
+    "Als die AEG ausstieg, half die Regierung mit Krediten. Seit 1935 führt die Straße in 36 Kehren über das Hochtor.",
+    "Kennst du jemanden, der schon über den Glockner gefahren ist?"
+  ],
+  "hashtags": [
+    "grossglocknerhochalpenstrasse",
+    "glocknerstrasse",
+    "hohetauern",
+    "passstrasse",
+    "ingenieurbau",
+    "baugeschichte",
+    "geschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "Grundkapital der Großglockner-Hochalpenstraßen AG 10 Millionen Schilling; Baukosten waren mit 12 (Wallack: 12,5) Millionen Schilling veranschlagt, also schon zu Baubeginn zu wenig Geld",
+      "quellen": [
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf",
+        "https://repositum.tuwien.at/bitstream/20.500.12708/9920/2/Mitterecker%20Thomas%20-%202012%20-%20Grossglockner-Hochalpenstrasse%20Ausstellungsbau%20im...pdf"
+      ],
+      "hinweis": "Glockner-Splitter S. 34f: Gesamtkapital zehn Millionen, Baukosten mit zwölf Millionen projektiert; Diplomarbeit S. 49: Kapital 10 Mio., erste Kostenschätzung Wallacks 12,5 Mio., „bereits zu Baubeginn zu wenig Geld zugesichert“; beide nach Wallack und Rigele"
+    },
+    {
+      "angabe": "Anteile am Kapital: Bund 6 Mio. (genau 6,05 Mio., 60 %), AEG Berlin bzw. Proponentenkomitee 3,3 Mio., Rest 0,7 Mio. (Länder Salzburg und Kärnten, Baufirmen, Bankhaus Lammer)",
+      "quellen": [
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf",
+        "https://repositum.tuwien.at/bitstream/20.500.12708/9920/2/Mitterecker%20Thomas%20-%202012%20-%20Grossglockner-Hochalpenstrasse%20Ausstellungsbau%20im...pdf"
+      ],
+      "hinweis": "Glockner-Splitter: Bundesschatz öS 6 Mio., Komitee 3,3 Mio. (zur Gänze von der AEG gezeichnet), übrige 110.000 + 2 × 10.000 + 20.000 + 450.000 + 100.000 = 700.000; Diplomarbeit: Bund 6.050.000, AEG 3.300.000, Baufirmen 550.000, Private 100.000; daher „rund 6“"
+    },
+    {
+      "angabe": "AEG steigt 1931 aus, weil ihr Tauernkraftwerk nicht kommt; GROHAG in Finanznot; Regierung hilft mit Krediten, Sondergesetz zur Fertigstellung",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe",
+        "https://repositum.tuwien.at/bitstream/20.500.12708/9920/2/Mitterecker%20Thomas%20-%202012%20-%20Grossglockner-Hochalpenstrasse%20Ausstellungsbau%20im...pdf",
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf"
+      ],
+      "hinweis": "Wikipedia: Finanznot 1932, Regierung löst sie mit Krediten; Diplomarbeit: nach dem Bausommer 1931 1,5 Mio. Schilling Schulden, Überbrückungskredit; daher ohne Jahr der Geldnot"
+    },
+    {
+      "angabe": "Gründe: hohe Arbeitslosigkeit, Tausende Arbeitsplätze, Einnahmen aus Maut und Urlaubsaufenthalten; Bau in der Zeit schwerster Depression",
+      "quellen": [
+        "https://www.grossglockner.at/de/die-hochalpenstrasse/geschichte-der-hochalpenstrasse",
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe",
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf"
+      ]
+    },
+    {
+      "angabe": "Planer Franz Wallack; 48 Straßenkilometer und 36 Kehren",
+      "quellen": [
+        "https://www.grossglockner.at/de/die-hochalpenstrasse/geschichte-der-hochalpenstrasse",
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf",
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe"
+      ],
+      "hinweis": "36 Kehren zählen Gletscherstraße (3) und Edelweißstraße (6) mit, Durchzugsstraße 27 (Glockner-Splitter); Wikipedia 47,8 km, gerundet 48"
+    },
+    {
+      "angabe": "Hochtor: Tunnel auf 2504 m quert den Alpenhauptkamm, historische Passhöhe 2576 m, alter Säumerweg über den Pass; Grenze Salzburg – Kärnten",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe",
+        "https://www.grossglockner.at/de/die-hochalpenstrasse/geschichte-der-hochalpenstrasse",
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf"
+      ]
+    },
+    {
+      "angabe": "Bauzeit 26 Baumonate, nur in den Sommermonaten gebaut",
+      "quellen": [
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf",
+        "https://repositum.tuwien.at/bitstream/20.500.12708/9920/2/Mitterecker%20Thomas%20-%202012%20-%20Grossglockner-Hochalpenstrasse%20Ausstellungsbau%20im...pdf"
+      ],
+      "hinweis": "Glockner-Splitter: eigentliche Bauzeit 26 Monate, Bau nur in den wenigen Sommermonaten; Diplomarbeit nach Presseaussendung 1935: 26 Baumonate"
+    },
+    {
+      "angabe": "30. August 1930 erste Sprengung in Ferleiten; 1. September 1932 Eröffnung bis Hochmais; 22. September 1934 Rehrl fährt als Erster mit dem Auto über das Hochtor; 3. August 1935 Eröffnung, fünf Jahre Bauzeit",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe",
+        "https://www.grossglockner.at/de/die-hochalpenstrasse/geschichte-der-hochalpenstrasse",
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf"
+      ],
+      "hinweis": "Ausstieg der AEG: Wikipedia 1931, in der Zeitleiste ohne Monat"
+    },
+    {
+      "angabe": "Mautpflichtig, schon 1935 Maut; heute etwa eine Million Besucher im Jahr; Wintersperre etwa Ende Oktober bis Anfang Mai",
+      "quellen": [
+        "https://www.grossglockner.at/de/die-hochalpenstrasse/geschichte-der-hochalpenstrasse",
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe"
+      ],
+      "hinweis": "Wikipedia: knappe Million Besucher, Maut 1935 für Radfahrer ein Schilling; Betreiber: etwa eine Million"
+    },
+    {
+      "angabe": "Höhen im Längsschnitt: Fuscher Törl 2428 m, Fuscher Lacke 2262 m, Mittertörl 2335 m, Ferleiten 1145 m, Hochmais 1850 m, Kassenstelle Heiligenblut 1691 m; Nordrampe und Südrampe bis 1932, Scheitelstrecke Hochmais – Guttal bis 1935",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe",
+        "https://www.sn.at/wiki/images/pdf/Glockner_Splitter_Geschichten_rund_um_die_Grossglockner_Hochalpenstra%C3%9Fe.pdf"
+      ],
+      "hinweis": "nur in der Zeichnung, ohne Maßzahl"
+    }
+  ]
+}
