@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-02T07:28",
+  "stand": "2026-12-03T07:47",
   "konto": {
     "follower": 7,
-    "beitraege": 41
+    "beitraege": 44
   },
   "medien": [
     {
@@ -381,13 +381,13 @@
       "post": "017-burj-khalifa",
       "art": "carousel",
       "datum": "2026-11-29",
-      "likes": 1,
+      "likes": 2,
       "kommentare": 0,
       "reichweite": 4,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 18,
-      "interaktionen": 1
+      "geteilt": 3,
+      "aufrufe": 19,
+      "interaktionen": 5
     },
     {
       "post": "018-ulmer-muenster",
@@ -435,6 +435,30 @@
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 5,
+      "interaktionen": 0
+    },
+    {
+      "post": "020-flughafen-ber",
+      "art": "reel",
+      "datum": "2026-12-02",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 18,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 21,
+      "interaktionen": 0
+    },
+    {
+      "post": "020-flughafen-ber",
+      "art": "carousel",
+      "datum": "2026-12-02",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 3,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 9,
       "interaktionen": 0
     }
   ]
