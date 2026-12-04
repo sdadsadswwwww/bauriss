@@ -101,7 +101,7 @@
   {"name": "Moskauer Metro", "art": "Bahn", "region": "Europa"},
   {"name": "CN Tower", "art": "Turm", "region": "Welt"},
   {"name": "Bauhaus Dessau", "art": "Kulturbau", "region": "DACH"},
-  {"name": "Walchenseekraftwerk", "art": "Kraftwerk", "region": "DACH"},
+  {"name": "Walchenseekraftwerk", "art": "Kraftwerk", "region": "DACH", "post": "034-walchenseekraftwerk"},
   {"name": "Mailänder Dom", "art": "Kirche", "region": "Europa"},
   {"name": "Erste transkontinentale Eisenbahn der USA", "art": "Bahn", "region": "Welt"},
   {"name": "Elizabeth Tower (Big Ben)", "art": "Turm", "region": "Europa"},

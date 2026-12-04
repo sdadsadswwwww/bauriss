@@ -35,6 +35,7 @@
     { "datum": "2026-12-12", "post": "030-oosterscheldekering", "freigabe": true, "erstellt": "2026-12-04T05:18" },
     { "datum": "2026-12-13", "post": "031-semmeringbahn", "freigabe": true, "erstellt": "2026-12-04T06:06" },
     { "datum": "2026-12-14", "post": "032-viaduc-de-millau", "freigabe": true, "erstellt": "2026-12-04T06:16" },
-    { "datum": "2026-12-15", "post": "033-wartburg", "freigabe": true, "erstellt": "2026-12-04T06:26" }
+    { "datum": "2026-12-15", "post": "033-wartburg", "freigabe": true, "erstellt": "2026-12-04T06:26" },
+    { "datum": "2026-12-16", "post": "034-walchenseekraftwerk", "freigabe": true, "erstellt": "2026-12-04T06:37" }
   ]
 }

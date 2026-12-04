@@ -1,0 +1,116 @@
+{
+  "nr": "034",
+  "titel": "Walchensee-Kraftwerk",
+  "zeichnungen": "walchensee",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Wasserkraft bei Kochel am See",
+      "vorsatz": "rund",
+      "zahl": "200",
+      "headline": "Meter Gefälle",
+      "aufhaenger": "Bauherr ist <em>der Staat Bayern</em>.",
+      "figur": { "fn": "wkSchnitt", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1918 · Die Idee",
+      "headline": "Strom für ganz Bayern",
+      "text": ["Oskar von Miller plant ein Kraftwerk zwischen zwei Seen. Es soll Bayern und die <em>Eisenbahn</em> mit Strom versorgen. Im Juni 1918 stimmt der Landtag zu."],
+      "figur": { "fn": "wkSchnitt", "beschriftung": "idee" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Weg des Wassers",
+      "headline": "Quer durch den Kesselberg",
+      "text": ["Ein 1200&nbsp;Meter langer Stollen führt das Wasser durch den Berg. Das <em>Wasserschloss</em> fängt die Druckstöße ab, bevor es in die Rohre stürzt."],
+      "figur": { "fn": "wkSchnitt", "beschriftung": "stollen" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Rohre",
+      "headline": "Sechs Rohre am Hang",
+      "text": ["Oben messen die Rohre 2,25&nbsp;Meter. Das Maschinenhaus steht <em>seitlich versetzt</em>: Bricht ein Rohr, soll das Wasser nicht hineinschießen."],
+      "figur": { "fn": "wkRohre" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1918–1924 · Der Bau",
+      "headline": "Bauen nach dem Krieg",
+      "text": ["Es fehlt an Unterkünften und Essen. <em>Viele Arbeiter</em> sind heimgekehrte Soldaten."],
+      "punkte": [
+        { "wert": "2000", "name": "Arbeiter", "zusatz": "zur Spitzenzeit" },
+        { "wert": "18 Mio.", "name": "Arbeitsstunden", "zusatz": "" },
+        { "wert": "17", "name": "Tote", "zusatz": "bei der Arbeit" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1918–1924 · Die Zeit",
+      "headline": "Gut fünf Jahre Bau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1918.5,
+        "bis": 1924.4,
+        "phasen": [
+          { "von": 1918.85, "bis": 1924.07, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1918.9, "label": "1918", "text": "Baubeginn im November" },
+          { "jahr": 1921.01, "label": "1921", "text": "Staatliche Walchenseewerk AG" },
+          { "jahr": 1923.6, "label": "1923", "text": "Lohngutschein: 5 Mrd. Mark" },
+          { "jahr": 1924.07, "label": "1924", "text": "Erster Strom im Januar" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Der Staat, in der Inflation",
+      "text": ["Bauherr ist der Staat Bayern. Die <em>Gesamtkosten</em> lassen sich heute nicht mehr beziffern."],
+      "punkte": [
+        { "wert": "500.000", "name": "Mark Lohngutschein", "zusatz": "August 1923" },
+        { "wert": "5 Mrd.", "name": "Mark kurz darauf", "zusatz": "neu gestempelt" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Heute",
+      "headline": "Seit 1924 am Netz",
+      "text": ["Acht Maschinen leisten 124&nbsp;Megawatt, ein Teil davon als <em>Bahnstrom</em>. Seit 1983 ist das Kraftwerk ein Denkmal."],
+      "figur": { "fn": "wkSchnitt", "beschriftung": "heute" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Strom vom Walchensee seit 1924.", "frage": "Wer hat es bezahlt?", "figur": { "fn": "wkSchnitt" } },
+    "zeichnung": { "zahl": "1200", "aussage": "Meter Stollen im Berg", "figur": { "fn": "wkSchnitt" } },
+    "antwort": { "vorsatz": "ab", "zahl": "1918", "einheit": "baut der Staat", "antwort": "Bauherr ist <em>Bayern</em>.", "zusatz": "Inflation 1923: ein Lohngutschein über 5&nbsp;Mrd. Mark." }
+  },
+  "quellen": ["Wikipedia: Walchenseekraftwerk", "Historisches Lexikon Bayerns: Walchenseekraftwerk", "VDE: Walchensee-Kraftwerk", "Abruf 12/2026"],
+  "caption": [
+    "Seit 1924 stürzt Wasser vom Walchensee rund 200 Meter hinab zum Kochelsee und treibt Turbinen an. Geplant hat das Kraftwerk Oskar von Miller.",
+    "Bauherr war der Staat Bayern. Bis zu 2000 Arbeiter bauten mitten in der Inflation, 17 von ihnen starben.",
+    "Warst du schon einmal am Walchensee?"
+  ],
+  "hashtags": ["walchenseekraftwerk", "walchensee", "kochelamsee", "wasserkraftwerk", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Höhenunterschied Walchensee – Kochelsee rund 200 m (Walchensee 801 m, Kochelsee 600 m)", "quellen": ["https://de.wikipedia.org/wiki/Walchenseekraftwerk", "https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://www.vde.com/de/geschichte/karte/bayern/walchensee-kraftwerk"], "hinweis": "Wikipedia 201 m, HLB rund 200 m und 203 m, VDE 200 m; daher „rund 200“" },
+    { "angabe": "Bauherr staatlich: staatliche Bauleitung ab 1911, Kraftwerk staatlich erbaut, ab 5. Januar 1921 die staatliche Walchenseewerk AG zur Fortführung und Vollendung des Baus; Bauherr Walchenseewerk AG", "quellen": ["https://de.wikipedia.org/wiki/Walchenseekraftwerk", "https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://www.vde.com/de/geschichte/karte/bayern/walchensee-kraftwerk"], "hinweis": "HLB: „staatlich erbautes Kraftwerk am Walchensee“, Miller Staatskommissar; VDE: Bauherr Walchenseewerk AG; Wikipedia: staatliche Walchenseewerk AG; Gründungstag 1921 nur Wikipedia" },
+    { "angabe": "Oskar von Miller plant das Kraftwerk; Ziel Stromversorgung ganz Bayerns und Elektrifizierung der Eisenbahn; Landtag beschließt den Bau am 21. Juni 1918", "quellen": ["https://www.vde.com/de/geschichte/karte/bayern/walchensee-kraftwerk", "https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://de.wikipedia.org/wiki/Walchenseekraftwerk"] },
+    { "angabe": "Stollen 1200 m lang durch den Kesselberg zum Wasserschloss; Einlauf 10 m unter dem Seespiegel; Wasserschloss gleicht Druckschwankungen beim Anfahren und Abstellen der Turbinen aus", "quellen": ["https://de.wikipedia.org/wiki/Walchenseekraftwerk", "https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk"] },
+    { "angabe": "Sechs Rohre, oben 2,25 m Durchmesser; Maschinenhaus seitlich versetzt, damit es bei einem Rohrbruch nicht gefährdet ist; Rohre machen davor einen Knick", "quellen": ["https://de.wikipedia.org/wiki/Walchenseekraftwerk", "https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk"] },
+    { "angabe": "Bauzeit 1918–1924, Baubeginn im November 1918; bis zu 2000 Arbeiter; rund 18 Mio. Arbeitsstunden; 17 Männer kamen ums Leben", "quellen": ["https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://de.wikipedia.org/wiki/Walchenseekraftwerk", "https://www.vde.com/de/geschichte/karte/bayern/walchensee-kraftwerk"], "hinweis": "VDE nennt über 2000 Arbeiter und Ingenieure; die 18 Mio. Arbeitsstunden nur HLB" },
+    { "angabe": "Unterbringung und Lebensmittelversorgung der Arbeiter problematisch; darunter zahlreiche heimgekehrte Soldaten", "quellen": ["https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://de.wikipedia.org/wiki/Walchenseekraftwerk"], "hinweis": "Unterbringung und Essen: HLB; Soldaten: nur Wikipedia" },
+    { "angabe": "Lohngutschein der Bauleitung über 500.000 Mark vom 7. August 1923, inflationsbedingt kurz darauf mit 5.000.000.000 Mark überstempelt", "quellen": ["https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk"], "hinweis": "nur eine Quelle (Fachlexikon, Bildunterschrift zu einem Gutschein der Giesecke+Devrient Stiftung); Inflation 1922/23 auch bei Wikipedia" },
+    { "angabe": "Endgültige Baukosten wegen der Inflation nicht ermittelbar", "quellen": ["https://de.wikipedia.org/wiki/Walchenseekraftwerk"], "hinweis": "nur eine Quelle; laut Suchergebnis schreibt das auch der Betreiber Uniper, dessen Seite per Abruf gesperrt war (403); Wikipedia nennt 14 Mio. Mark Schätzung vor 1914 und 439 Mio. Mark im Frühjahr 1922, beides nicht im Post" },
+    { "angabe": "Erster Strom im Januar 1924", "quellen": ["https://www.vde.com/de/geschichte/karte/bayern/walchensee-kraftwerk", "https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://de.wikipedia.org/wiki/Walchenseekraftwerk"], "hinweis": "VDE und Wikipedia 24. Januar, HLB 26. Januar; daher nur der Monat" },
+    { "angabe": "124 MW, davon 72 MW Drehstrom und 52 MW Bahnstrom; acht Maschinensätze; rund 300 Mio. kWh im Jahr", "quellen": ["https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://de.wikipedia.org/wiki/Walchenseekraftwerk", "https://www.vde.com/de/geschichte/karte/bayern/walchensee-kraftwerk"] },
+    { "angabe": "Seit 1983 Industriedenkmal", "quellen": ["https://www.historisches-lexikon-bayerns.de/Lexikon/Walchenseekraftwerk", "https://de.wikipedia.org/wiki/Walchenseekraftwerk"] }
+  ]
+}
