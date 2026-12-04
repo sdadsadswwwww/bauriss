@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-03T07:47",
+  "stand": "2026-12-04T06:31",
   "konto": {
     "follower": 7,
-    "beitraege": 44
+    "beitraege": 47
   },
   "medien": [
     {
@@ -71,7 +71,7 @@
       "datum": "2026-11-16",
       "likes": 2,
       "kommentare": 0,
-      "reichweite": 12,
+      "reichweite": 13,
       "gespeichert": 0,
       "geteilt": 1,
       "aufrufe": 30,
@@ -83,11 +83,11 @@
       "datum": "2026-11-17",
       "likes": 3,
       "kommentare": 0,
-      "reichweite": 56,
+      "reichweite": 58,
       "gespeichert": 0,
-      "geteilt": 3,
-      "aufrufe": 70,
-      "interaktionen": 6
+      "geteilt": 5,
+      "aufrufe": 73,
+      "interaktionen": 8
     },
     {
       "post": "005-koelner-dom",
@@ -170,20 +170,20 @@
       "reichweite": 6,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 16,
+      "aufrufe": 17,
       "interaktionen": 3
     },
     {
       "post": "009-gotthard-basistunnel",
       "art": "reel",
       "datum": "2026-11-21",
-      "likes": 3,
+      "likes": 4,
       "kommentare": 0,
-      "reichweite": 119,
+      "reichweite": 120,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 129,
-      "interaktionen": 3
+      "geteilt": 5,
+      "aufrufe": 133,
+      "interaktionen": 9
     },
     {
       "post": "009-gotthard-basistunnel",
@@ -299,23 +299,23 @@
       "datum": "2026-11-26",
       "likes": 2,
       "kommentare": 0,
-      "reichweite": 103,
+      "reichweite": 104,
       "gespeichert": 0,
       "geteilt": 1,
-      "aufrufe": 125,
+      "aufrufe": 126,
       "interaktionen": 3
     },
     {
       "post": "014-olympiastadion-muenchen",
       "art": "carousel",
       "datum": "2026-11-26",
-      "likes": 1,
+      "likes": 2,
       "kommentare": 0,
-      "reichweite": 3,
+      "reichweite": 4,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 7,
-      "interaktionen": 1
+      "geteilt": 7,
+      "aufrufe": 11,
+      "interaktionen": 9
     },
     {
       "post": "015-eurotunnel",
@@ -347,10 +347,10 @@
       "datum": "2026-11-28",
       "likes": 2,
       "kommentare": 0,
-      "reichweite": 111,
+      "reichweite": 112,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 134,
+      "aufrufe": 135,
       "interaktionen": 2
     },
     {
@@ -395,7 +395,7 @@
       "datum": "2026-11-30",
       "likes": 1,
       "kommentare": 0,
-      "reichweite": 107,
+      "reichweite": 108,
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 111,
@@ -407,10 +407,10 @@
       "datum": "2026-11-30",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 3,
+      "reichweite": 4,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 9,
+      "aufrufe": 11,
       "interaktionen": 0
     },
     {
@@ -422,7 +422,7 @@
       "reichweite": 108,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 125,
+      "aufrufe": 126,
       "interaktionen": 0
     },
     {
@@ -431,10 +431,10 @@
       "datum": "2026-12-01",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 2,
+      "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 5,
+      "aufrufe": 7,
       "interaktionen": 0
     },
     {
@@ -443,22 +443,46 @@
       "datum": "2026-12-02",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 18,
+      "reichweite": 19,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 21,
+      "aufrufe": 23,
       "interaktionen": 0
     },
     {
       "post": "020-flughafen-ber",
       "art": "carousel",
       "datum": "2026-12-02",
+      "likes": 1,
+      "kommentare": 0,
+      "reichweite": 4,
+      "gespeichert": 0,
+      "geteilt": 6,
+      "aufrufe": 11,
+      "interaktionen": 7
+    },
+    {
+      "post": "021-reichstagsgebaeude",
+      "art": "reel",
+      "datum": "2026-12-03",
+      "likes": 1,
+      "kommentare": 1,
+      "reichweite": 75,
+      "gespeichert": 1,
+      "geteilt": 10,
+      "aufrufe": 89,
+      "interaktionen": 13
+    },
+    {
+      "post": "021-reichstagsgebaeude",
+      "art": "carousel",
+      "datum": "2026-12-03",
       "likes": 0,
       "kommentare": 0,
       "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 9,
+      "aufrufe": 12,
       "interaktionen": 0
     }
   ]
