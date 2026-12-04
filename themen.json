@@ -48,7 +48,7 @@
   {"name": "Staumauer Grande Dixence", "art": "Staudamm", "region": "DACH"},
   {"name": "Kuppel des Doms von Florenz", "art": "Kirche", "region": "Europa"},
   {"name": "Chinesische Mauer", "art": "Grenzanlage", "region": "Welt"},
-  {"name": "Wartburg", "art": "Burg", "region": "DACH"},
+  {"name": "Wartburg", "art": "Burg", "region": "DACH", "post": "033-wartburg"},
   {"name": "Landwasserviadukt", "art": "Brücke", "region": "DACH"},
   {"name": "Schloss Versailles", "art": "Schloss", "region": "Europa"},
   {"name": "Suezkanal", "art": "Kanal", "region": "Welt"},

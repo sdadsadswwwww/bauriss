@@ -1,0 +1,253 @@
+{
+  "nr": "033",
+  "titel": "Wartburg",
+  "zeichnungen": "wartburg",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Burg über Eisenach, seit 1999 Welterbe",
+      "vorsatz": "über",
+      "zahl": "50",
+      "headline": "Jahre Wiederaufbau",
+      "aufhaenger": "Bezahlt hat vor allem <em>das Fürstenpaar</em>.",
+      "figur": {
+        "fn": "wbAnsicht",
+        "beschriftung": "titel"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1838 · Die Idee",
+      "headline": "Aus der Ruine ein Denkmal",
+      "text": [
+        "Großherzog Carl Alexander will die verfallene Burg seiner Vorfahren erneuern. Sie soll ein <em>Nationalmonument</em> werden."
+      ],
+      "figur": {
+        "fn": "wbAnsicht",
+        "beschriftung": "idee"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Baumeister",
+      "headline": "Ein Lebenswerk",
+      "text": [
+        "Hugo von Ritgen aus Gießen gewinnt mit seinen Plänen. Er restauriert den alten Palas und ergänzt die Burg um <em>neue Bauten</em> im Stil des Mittelalters."
+      ],
+      "figur": {
+        "fn": "wbAnsicht",
+        "beschriftung": "neu"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1853–1859 · Der Turm",
+      "headline": "Ein neuer Bergfried",
+      "text": [
+        "Der alte Turm ist längst abgetragen. Beim Bau des neuen stößt man auf seine Fundamente, leicht versetzt. 1859 kommt <em>das Kreuz</em> auf die Spitze."
+      ],
+      "figur": {
+        "fn": "wbTurm"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1838–1890 · Die Zeit",
+      "headline": "Über 50 Jahre Arbeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1835,
+        "bis": 1893,
+        "phasen": [
+          {
+            "von": 1838,
+            "bis": 1890,
+            "art": "bau"
+          }
+        ],
+        "marken": [
+          {
+            "jahr": 1838,
+            "label": "1838",
+            "text": "Beschluss zur Erneuerung"
+          },
+          {
+            "jahr": 1847,
+            "label": "1847",
+            "text": "Ritgen beginnt am Palas"
+          },
+          {
+            "jahr": 1853,
+            "label": "1853",
+            "text": "Bau des Bergfrieds"
+          },
+          {
+            "jahr": 1859,
+            "label": "1859",
+            "text": "Kreuz auf dem Turm"
+          },
+          {
+            "jahr": 1867,
+            "label": "1867",
+            "text": "Die Dirnitz entsteht"
+          },
+          {
+            "jahr": 1890,
+            "label": "1890",
+            "text": "Die Burg ist fertig"
+          }
+        ]
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Das Fürstenpaar zahlt",
+      "text": [
+        "Carl Alexander hat hohe eigene Einkünfte und baut <em>weitgehend ohne Staatsgeld</em>. Großherzogin Sophie fördert den Bau als Mäzenin."
+      ],
+      "figur": {
+        "fn": "wbAnsicht",
+        "beschriftung": "ohne"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Heute",
+      "headline": "Jetzt hilft der Bund",
+      "text": [
+        "Knapp 500.000 Gäste kommen im Jahr. Für den Bauunterhalt gibt der Bund jährlich 248.000&nbsp;Euro, für 2027 sind <em>498.000&nbsp;Euro</em> geplant."
+      ],
+      "figur": {
+        "fn": "wbAnsicht",
+        "beschriftung": "heute"
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "Die Burg über Eisenach, seit 1999 Welterbe.",
+      "frage": "Wer hat sie bezahlt?",
+      "figur": {
+        "fn": "wbAnsicht"
+      }
+    },
+    "zeichnung": {
+      "zahl": "52",
+      "aussage": "Jahre Umbau der Burg",
+      "figur": {
+        "fn": "wbAnsicht"
+      }
+    },
+    "antwort": {
+      "vorsatz": "ab",
+      "zahl": "1838",
+      "einheit": "zahlt der Großherzog",
+      "antwort": "Vor allem <em>das Fürstenpaar</em>.",
+      "zusatz": "Großherzogin Sophie gibt als Mäzenin dazu."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Wartburg",
+    "Wartburg-Stiftung: Welterbe Wartburg",
+    "Neue Deutsche Biographie: Karl Alexander, Sophie",
+    "Deutsche Stiftung Denkmalschutz",
+    "Bundesregierung, Pressemitteilung 05.09.2026",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "1838 beschloss Großherzog Carl Alexander, die verfallene Wartburg über Eisenach zu erneuern. Architekt Hugo von Ritgen ergänzte sie bis 1890 um neue Bauten wie den Bergfried.",
+    "Bezahlt hat vor allem das Fürstenpaar: Carl Alexander aus eigenen Einkünften, Großherzogin Sophie als Mäzenin.",
+    "Kennst du jemanden, der in Eisenach wohnt?"
+  ],
+  "hashtags": [
+    "wartburg",
+    "wartburgeisenach",
+    "eisenach",
+    "burg",
+    "baugeschichte",
+    "architektur",
+    "geschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "Wiederherstellung 1838 bis 1890: 1838 beschließt Carl Alexander die Erneuerung, bis 1890 ergänzt Ritgen die Burg; daher über 50 bzw. 52 Jahre",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Wartburg",
+        "https://www.wartburg.de/welterbe-wartburg",
+        "https://www.deutsche-biographie.de/sfz39971.html"
+      ],
+      "hinweis": "Wikipedia und Wartburg-Stiftung: 1838 bis 1890 (52 Jahre); NDB: Ausbau 1838–89; Titel deshalb „über 50“"
+    },
+    {
+      "angabe": "Ziel: ein Nationalmonument bzw. „Denkmal deutscher Geschichte“; Residenz seiner Vorfahren; alte Burgruine",
+      "quellen": [
+        "https://www.wartburg.de/welterbe-wartburg",
+        "https://www.deutsche-biographie.de/sfz39971.html",
+        "https://de.wikipedia.org/wiki/Wartburg"
+      ]
+    },
+    {
+      "angabe": "Carl Alexander baut dank beträchtlicher persönlicher Einkünfte ziemlich unabhängig vom Staatshaushalt; setzt ab 1838 umfangreiche Mittel zur Erneuerung ein",
+      "quellen": [
+        "https://www.deutsche-biographie.de/sfz39971.html",
+        "https://de.wikipedia.org/wiki/Carl_Alexander_(Sachsen-Weimar-Eisenach)"
+      ],
+      "hinweis": "„eigene Einkünfte, weitgehend ohne Staatsgeld“ nur NDB (Fachlexikon); Wikipedia nennt umfangreiche Mittel ab 1838 ohne Herkunft; kein Betrag belegt"
+    },
+    {
+      "angabe": "Großherzogin Sophie fördert den Wiederaufbau als Mäzenin mit bedeutenden finanziellen Mitteln",
+      "quellen": [
+        "https://www.deutsche-biographie.de/sfz41703.html",
+        "https://de.wikipedia.org/wiki/Wartburg",
+        "https://de.wikipedia.org/wiki/Sophie_von_Oranien-Nassau"
+      ]
+    },
+    {
+      "angabe": "Architekt Hugo von Ritgen aus Gießen erhält nach Vorstellung seiner Pläne den Zuschlag; Lebenswerk; Arbeiten bis 1890, kurz nach seinem Tod 1889",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Hugo_von_Ritgen",
+        "https://www.denkmalschutz.de/denkmal/wartburg.html"
+      ]
+    },
+    {
+      "angabe": "Palas aus dem 12. Jahrhundert, ältester Teil; von Ritgen 1847 bis 1870 restauriert; neu gebaut u. a. Neue Kemenate, Torhalle, Dirnitz (1867), Bergfried; Bau im historisierenden Stil",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Wartburg",
+        "https://www.denkmalschutz.de/denkmal/wartburg.html",
+        "https://www.wartburg.de/welterbe-wartburg"
+      ],
+      "hinweis": "Jahre 1847 und 1867 nur Wikipedia"
+    },
+    {
+      "angabe": "Bergfried 1853 bis 1859 erbaut; beim Fundamentbau Reste des Vorgängers entdeckt, leicht nördlich versetzt; alter Turm schrittweise abgetragen; Turmkreuz am 11. Juni 1859 eingeweiht",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Wartburg"
+      ],
+      "hinweis": "nur eine Quelle (Nebenangaben)"
+    },
+    {
+      "angabe": "Welterbe seit 1999; knapp 500.000 Besucher im Jahr; Lutherstube in der Vogtei",
+      "quellen": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/kulturstaatsminister-weimer-verdoppelt-bundesmittel-fuer-die-wartburg-weimer-wir-wollen-das-unesco-welterbe-zum-leuchten-bringen-grosse-denkmalsanierung-startet-2451574",
+        "https://de.wikipedia.org/wiki/Wartburg"
+      ]
+    },
+    {
+      "angabe": "Bund fördert den Bauunterhalt jährlich mit 248.000 Euro; Regierungsentwurf Haushalt 2027 sieht 498.000 Euro vor (Stand September 2026)",
+      "quellen": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/kulturstaatsminister-weimer-verdoppelt-bundesmittel-fuer-die-wartburg-weimer-wir-wollen-das-unesco-welterbe-zum-leuchten-bringen-grosse-denkmalsanierung-startet-2451574"
+      ],
+      "hinweis": "nur eine Quelle (Behörde); 2027 nur Entwurf, deshalb „geplant“"
+    }
+  ]
+}
