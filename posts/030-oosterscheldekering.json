@@ -1,0 +1,291 @@
+{
+  "nr": "030",
+  "titel": "Oosterscheldekering",
+  "zeichnungen": "oosterschelde",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Sturmflutwehr in Zeeland, Niederlande",
+      "vorsatz": "rund",
+      "zahl": "2,5",
+      "headline": "Milliarden Euro",
+      "aufhaenger": "Statt eines Damms: <em>62 Tore</em>.",
+      "figur": {
+        "fn": "osAnsicht",
+        "beschriftung": "titel"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1953 · Die Flut",
+      "headline": "1835 Menschen ertrinken",
+      "text": [
+        "Eine Sturmflut bricht durch die Deiche im Südwesten des Landes. 1958 beschließt das Parlament die Deltawerke: Die Meeresarme sollen <em>Dämme</em> bekommen."
+      ],
+      "figur": {
+        "fn": "osKarte",
+        "beschriftung": "flut"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1968–1976 · Der Streit",
+      "headline": "Fischer gegen den Damm",
+      "text": [
+        "Hinter einem Damm würde das Wasser süß, Austern und Muscheln wären verloren. Fischer und Forscher protestieren. 1976 entscheidet die Regierung: Der Meeresarm <em>bleibt offen</em>."
+      ],
+      "figur": {
+        "fn": "osKarte",
+        "beschriftung": "streit"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kniff",
+      "headline": "Offen für Ebbe und Flut",
+      "text": [
+        "Zwischen 65&nbsp;Pfeilern hängen 62&nbsp;Stahltore, meist hochgezogen. Droht Wasser über <em>3&nbsp;Meter</em> über dem Amsterdamer Pegel, senken sie sich."
+      ],
+      "figur": {
+        "fn": "osSchnitt"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Pfeiler",
+      "headline": "Je bis zu 18.000 Tonnen",
+      "text": [
+        "Die Pfeiler sind 30 bis 40&nbsp;Meter hoch. Jeder braucht in der Baugrube fast anderthalb Jahre. Das Schiff Ostrea setzt sie <em>zentimetergenau</em> ab."
+      ],
+      "figur": {
+        "fn": "osPfeiler"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1953–1986 · Die Zeit",
+      "headline": "33 Jahre Anlauf",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1950,
+        "bis": 1989,
+        "phasen": [
+          {
+            "von": 1976,
+            "bis": 1986.76,
+            "art": "bau"
+          }
+        ],
+        "marken": [
+          {
+            "jahr": 1953.08,
+            "label": "1953",
+            "text": "Sturmflut in Zeeland"
+          },
+          {
+            "jahr": 1958.35,
+            "label": "1958",
+            "text": "Deltagesetz"
+          },
+          {
+            "jahr": 1968,
+            "label": "1968",
+            "text": "Protestgruppe gegründet"
+          },
+          {
+            "jahr": 1976,
+            "label": "1976",
+            "text": "Entscheidung: offenes Wehr"
+          },
+          {
+            "jahr": 1986.76,
+            "label": "1986",
+            "text": "Eröffnung am 4. Oktober"
+          }
+        ]
+      }
+    },
+    {
+      "typ": "balken",
+      "kicker": "Was hat es gekostet?",
+      "headline": "Der größte Brocken",
+      "text": [
+        "Die Deltawerke kosten <em>12&nbsp;Milliarden Gulden</em>, 7&nbsp;davon die Oosterschelde."
+      ],
+      "balken": [
+        {
+          "wert": 12,
+          "anzeige": "12 Mrd.",
+          "name": "Deltawerke",
+          "zusatz": "Gulden"
+        },
+        {
+          "wert": 7,
+          "anzeige": "7 Mrd.",
+          "name": "Oosterscheldewerke",
+          "zusatz": "Gulden",
+          "akzent": true
+        }
+      ],
+      "fuss": "Das Wehr allein: rund 2,5 Mrd. Euro."
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "Das Sperrwerk schützt Zeeland seit 1986.",
+      "frage": "Was hat es gekostet?",
+      "figur": {
+        "fn": "osKarte"
+      }
+    },
+    "zeichnung": {
+      "zahl": "62",
+      "aussage": "Stahltore zwischen 65 Pfeilern",
+      "figur": {
+        "fn": "osAnsicht"
+      }
+    },
+    "antwort": {
+      "kicker": "Was hat es gekostet?",
+      "vorsatz": "rund",
+      "zahl": "2,5",
+      "einheit": "Milliarden Euro",
+      "antwort": "Viel mehr als <em>ein Damm</em>.",
+      "zusatz": "Pfeiler und Tore statt Aufschüttung treiben die Kosten."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Oosterscheldekering",
+    "Rijkswaterstaat: De stormvloedkering in de Oosterschelde",
+    "Watersnoodmuseum: Eastern Scheldt Storm Surge Barrier",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "Nach der Flut von 1953 sollte ein Damm die Oosterschelde abriegeln. Fischer und Forscher protestierten, 1976 kam die Wende: ein Sperrwerk mit 62 Toren.",
+    "Seit 1986 bleiben die Tore meist offen und schließen nur bei Sturmflut. Das Wehr kostete rund 2,5 Milliarden Euro.",
+    "Kennst du jemanden, der schon über das Wehr gefahren ist?"
+  ],
+  "hashtags": [
+    "oosterscheldekering",
+    "oosterschelde",
+    "zeeland",
+    "sturmflutwehr",
+    "deltawerke",
+    "ingenieurbau",
+    "geschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "Kosten des Sturmflutwehrs rund 2,5 Milliarden Euro (5,5 Mrd. Gulden; je nach Quelle 5,2 bis 6,2 Mrd. Gulden)",
+      "quellen": [
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier",
+        "https://de.wikipedia.org/wiki/Oosterscheldekering",
+        "https://www.maxvandaag.nl/sessies/themas/terug-naar-toen/40-jarig-jubileum-van-de-oosterscheldekering-modern-wereldwonder-voltooit-deltawerken-en-beschermt-nederland-voortaan-tegen-hoogwater/"
+      ],
+      "hinweis": "Watersnoodmuseum: cost €2.5 billion; maxvandaag: 2.5 miljard euro; Wikipedia: 5,5 Mrd. NLG, umgerechnet rund 2,5 Mrd. Euro. Umrechnung in Euro stammt aus den Quellen, nicht eigene; deshalb „rund“"
+    },
+    {
+      "angabe": "Deltawerke insgesamt 12 Milliarden Gulden, davon Oosterscheldewerke 7 Milliarden Gulden",
+      "quellen": [
+        "https://open.rws.nl/publish/pages/33567/de_stormvloedkering_in_de_oosterschelde.pdf"
+      ],
+      "hinweis": "nur eine Quelle (Behörde Rijkswaterstaat, Broschüre S. 23); Wikipedia nennt abweichend 7,8–8,8 Mrd. Gulden für die Deltawerke, gerechnet bis 1987"
+    },
+    {
+      "angabe": "Statt einer Aufschüttung 65 Pfeiler und 62 bewegliche Tore; die Planänderung trieb die Kosten in die Höhe",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Oosterscheldekering"
+      ],
+      "hinweis": "Kostenfolge nur Wikipedia (mit Verweis auf Zeeuwse Ankers); Pfeiler und Tore siehe unten"
+    },
+    {
+      "angabe": "65 Betonpfeiler, 62 Stahltore (Schütze); im Normalfall offen, bei Sturmflut geschlossen",
+      "quellen": [
+        "https://www.rijkswaterstaat.nl/nieuws/archief/40-jaar-oosterscheldekering-van-dam-naar-stormvloedkering",
+        "https://open.rws.nl/publish/pages/33567/de_stormvloedkering_in_de_oosterschelde.pdf",
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier",
+        "https://de.wikipedia.org/wiki/Oosterscheldekering"
+      ]
+    },
+    {
+      "angabe": "Tore schließen bei erwartetem Wasserstand über 3 Meter über NAP (Amsterdamer Pegel)",
+      "quellen": [
+        "https://www.rijkswaterstaat.nl/en/about-us/gems-of-rijkswaterstaat/eastern-scheldt-barrier",
+        "https://de.wikipedia.org/wiki/Oosterscheldekering"
+      ]
+    },
+    {
+      "angabe": "Flutkatastrophe 1953: 1835 Ertrunkene, Südwesten der Niederlande (Zeeland)",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Oosterscheldekering",
+        "https://open.rws.nl/publish/pages/33567/de_stormvloedkering_in_de_oosterschelde.pdf",
+        "https://www.rijkswaterstaat.nl/en/about-us/gems-of-rijkswaterstaat/eastern-scheldt-barrier"
+      ],
+      "hinweis": "Nacht vom 31. Januar auf 1. Februar; Überschrift sagt nur „ertrinken“, ohne „in einer Nacht“"
+    },
+    {
+      "angabe": "8. Mai 1958 Deltagesetz vom Parlament verabschiedet; Meeresarme sollten mit Dämmen abgeriegelt werden",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Oosterscheldekering",
+        "https://open.rws.nl/publish/pages/33567/de_stormvloedkering_in_de_oosterschelde.pdf"
+      ]
+    },
+    {
+      "angabe": "Damm hätte die Oosterschelde süß gemacht; Salzwasserfauna, Muschel- und Austernzucht wären verschwunden; 1968 gründen Fischer, Muschel- und Austernzüchter und Wissenschaftler die Studiegroep Oosterschelde",
+      "quellen": [
+        "https://open.rws.nl/publish/pages/33567/de_stormvloedkering_in_de_oosterschelde.pdf",
+        "https://www.rijkswaterstaat.nl/nieuws/archief/40-jaar-oosterscheldekering-van-dam-naar-stormvloedkering",
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier"
+      ]
+    },
+    {
+      "angabe": "1976 entscheidet die Regierung für ein offenes, durchlässiges Sperrwerk; Bau 1976 bis 1986",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Oosterscheldekering",
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier",
+        "https://www.rijkswaterstaat.nl/en/about-us/gems-of-rijkswaterstaat/eastern-scheldt-barrier"
+      ],
+      "hinweis": "Wikipedia: Juni 1976"
+    },
+    {
+      "angabe": "Eröffnung am 4. Oktober 1986 durch Königin Beatrix",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Oosterscheldekering",
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier"
+      ]
+    },
+    {
+      "angabe": "Pfeiler 30 bis 40 m hoch, bis 18.000 t schwer; Bau eines Pfeilers fast anderthalb Jahre; in Baugruben auf der Arbeitsinsel",
+      "quellen": [
+        "https://open.rws.nl/publish/pages/33567/de_stormvloedkering_in_de_oosterschelde.pdf",
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier",
+        "https://de.wikipedia.org/wiki/Oosterscheldekering"
+      ]
+    },
+    {
+      "angabe": "Hubschiff Ostrea setzt die Pfeiler zentimetergenau ab",
+      "quellen": [
+        "https://open.rws.nl/publish/pages/33567/de_stormvloedkering_in_de_oosterschelde.pdf",
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier"
+      ]
+    },
+    {
+      "angabe": "Länge 9 km, davon rund 3 km schließbar; Tore 42 m breit; Pfeilerabstand 45 m; Fuß 25 × 50 m; Schwelle in einem Damm aus Wasserbausteinen",
+      "quellen": [
+        "https://www.rijkswaterstaat.nl/en/about-us/gems-of-rijkswaterstaat/eastern-scheldt-barrier",
+        "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier",
+        "https://de.wikipedia.org/wiki/Oosterscheldekering"
+      ],
+      "hinweis": "nur in der Zeichnung, schematisch, Maßzahl nur 40 m"
+    }
+  ]
+}

@@ -42,7 +42,7 @@
   {"name": "Großglockner-Hochalpenstraße", "art": "Straße", "region": "DACH", "post": "028-grossglockner-hochalpenstrasse"},
   {"name": "Brooklyn Bridge", "art": "Brücke", "region": "Welt"},
   {"name": "Schiffshebewerk Niederfinow", "art": "Kanal", "region": "DACH"},
-  {"name": "Sturmflutwehr Oosterschelde", "art": "Wasserbau", "region": "Europa"},
+  {"name": "Sturmflutwehr Oosterschelde", "art": "Wasserbau", "region": "Europa", "post": "030-oosterscheldekering"},
   {"name": "Freiheitsstatue", "art": "Denkmal", "region": "Welt", "post": "019-freiheitsstatue"},
   {"name": "Berliner Hauptbahnhof", "art": "Verkehrsbau", "region": "DACH"},
   {"name": "Staumauer Grande Dixence", "art": "Staudamm", "region": "DACH"},
