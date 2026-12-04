@@ -29,7 +29,7 @@
   {"name": "Viaduc de Millau", "art": "Brücke", "region": "Europa"},
   {"name": "Hoover-Staumauer", "art": "Staudamm", "region": "Welt", "post": "026-hoover-staumauer"},
   {"name": "Flughafen Berlin Brandenburg", "art": "Verkehrsbau", "region": "DACH", "post": "020-flughafen-ber"},
-  {"name": "Semmeringbahn", "art": "Bahn", "region": "DACH"},
+  {"name": "Semmeringbahn", "art": "Bahn", "region": "DACH", "post": "031-semmeringbahn"},
   {"name": "Petersdom", "art": "Kirche", "region": "Europa"},
   {"name": "Sydney Opera House", "art": "Kulturbau", "region": "Welt", "post": "022-sydney-opera-house"},
   {"name": "Zeche Zollverein", "art": "Industriebau", "region": "DACH"},

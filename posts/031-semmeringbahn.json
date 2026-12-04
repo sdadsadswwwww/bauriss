@@ -1,0 +1,125 @@
+{
+  "nr": "031",
+  "titel": "Semmeringbahn",
+  "zeichnungen": "semmering",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Von Gloggnitz nach Mürzzuschlag",
+      "vorsatz": "rund",
+      "zahl": "23",
+      "headline": "Millionen Gulden",
+      "aufhaenger": "Bezahlt hat <em>der Staat</em>.",
+      "figur": { "fn": "smProfil", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1844 · Die Lücke",
+      "headline": "Umsteigen auf Pferde",
+      "text": ["Von Wien fährt die Bahn bis Gloggnitz, von Süden bis Mürzzuschlag. Über den Semmering dazwischen geht es mit <em>Pferdewagen</em>."],
+      "figur": { "fn": "smProfil", "beschriftung": "luecke" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ghegas Plan",
+      "headline": "42 Kilometer für 21",
+      "text": ["Carl von Ghega führt die Bahn durch Seitentäler und um Bergrücken, ohne Seil und Zahnrad. Sie steigt höchstens <em>1&nbsp;Meter auf 40</em>."],
+      "figur": { "fn": "smSchleifen" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Viadukte",
+      "headline": "Gemauert statt aus Eisen",
+      "text": ["Ghega will kein Eisen. 16&nbsp;Viadukte werden gemauert, über die Kalte Rinne in zwei Ebenen, <em>46&nbsp;Meter</em> hoch."],
+      "figur": { "fn": "smViadukt" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1848–1854 · Die Arbeit",
+      "headline": "Bis zu 20.000 am Berg",
+      "text": ["Im Revolutionsjahr 1848 soll der Bau Arbeit schaffen. Die meisten Toten fordern <em>Seuchen</em>, nicht Unfälle."],
+      "punkte": [
+        { "wert": "20.000", "name": "Arbeiter", "zusatz": "darunter auch Frauen" },
+        { "wert": "89", "name": "Tote bei Unfällen", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1848–1854 · Die Zeit",
+      "headline": "Sechs Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1841,
+        "bis": 1855.5,
+        "phasen": [
+          { "von": 1848.5, "bis": 1854.54, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1842.5, "label": "1842", "text": "Bahn erreicht Gloggnitz" },
+          { "jahr": 1844.5, "label": "1844", "text": "Bahn erreicht Mürzzuschlag" },
+          { "jahr": 1848.5, "label": "1848", "text": "Baubeginn im Sommer" },
+          { "jahr": 1851.5, "label": "1851", "text": "Wettbewerb der Lokomotiven" },
+          { "jahr": 1854.54, "label": "1854", "text": "Personenzüge ab 17. Juli" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Der Staat baut selbst",
+      "text": ["Privates Geld bleibt außen vor. Der Staat zahlt mit <em>kurzen Anleihen</em>."],
+      "punkte": [
+        { "wert": "23 Mio.", "name": "Gulden Baukosten", "zusatz": "rund; Quellen: 19,6 bis 25" },
+        { "wert": "3 Monate", "name": "Laufzeit je Anleihe", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Seit 1998",
+      "headline": "Welterbe im Betrieb",
+      "text": ["Die gemauerte Strecke trägt bis heute Züge. Seit 1998 gehört sie zum <em>Welterbe</em> der UNESCO."],
+      "figur": { "fn": "smViadukt", "beschriftung": "keine", "zug": true }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Seit 1854 mit dem Zug über den Semmering.", "frage": "Wer hat sie bezahlt?", "figur": { "fn": "smProfil" } },
+    "zeichnung": { "zahl": "46", "aussage": "Meter hoch, zwei Bogenreihen", "figur": { "fn": "smViadukt" } },
+    "antwort": { "vorsatz": "rund", "zahl": "23", "einheit": "Millionen Gulden", "antwort": "Bezahlt hat <em>der Staat</em>.", "zusatz": "Er leiht sich das Geld mit Anleihen über drei Monate." }
+  },
+  "quellen": [
+    "Wikipedia: Semmeringbahn",
+    "Wikipedia: Kalte-Rinne-Viadukt",
+    "TU Graz: Carl Ritter von Ghega",
+    "ORF Steiermark",
+    "Semmering Railway. The History and Financial Aspects Then and Today (2004)",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "Ab 1848 bauten bis zu 20.000 Menschen Europas erste Gebirgsbahn über den Semmering: ohne Seil und Zahnrad, auf gemauerten Viadukten.",
+    "Abgerechnet wurden rund 23 Millionen Gulden, bezahlt vom Staat. 1854 fuhren die ersten Personenzüge.",
+    "Kennst du jemanden, der schon über die Kalte Rinne gefahren ist?"
+  ],
+  "hashtags": ["semmeringbahn", "ghegabahn", "semmering", "gebirgsbahn", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten rund 23 Millionen Gulden (abgerechnet), je nach Quelle 19,6 bis 25 Millionen", "quellen": ["https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php", "https://steiermark.orf.at/v2/radio/stories/2662542/", "https://www.docutren.com/historiaferroviaria/Semmering2004/pdf/19.pdf"], "hinweis": "TU Graz: abgerechnet mit rund 23 Millionen Gulden; ORF: Gesamtkosten über 23 Millionen Gulden; Fachaufsatz 2004: Literatur nennt 19,6 bis 25 Millionen Gulden; Tourismusseiten (wieneralpen.at, semmering.at) nennen 24,6 Millionen. Deshalb „rund 23“ und die Spanne auf Blatt 7" },
+    { "angabe": "Bezahlt vom Staat: Bau durch die staatliche Generaldirektion bzw. Staatseisenbahn, privates Kapital von Anfang an ausgeschlossen, Finanzierung aus öffentlichen Mitteln über Staatsanleihen mit drei Monaten Laufzeit", "quellen": ["https://www.docutren.com/historiaferroviaria/Semmering2004/pdf/19.pdf", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php", "https://de.wikipedia.org/wiki/Semmeringbahn"], "hinweis": "Staat als Bauherr und Zahler: Fachaufsatz („financed by public means through issuing government bonds“, „ruling private capital out from the very beginning“), TU Graz (Bauleitung der Staatseisenbahn, ärarische Finanzierung), Wikipedia (Generaldirektor der Staatsbahnen). Anleihen mit drei Monaten Laufzeit nur im Fachaufsatz (nach Strach 1898)" },
+    { "angabe": "Bahn von Wien bis Gloggnitz 1842, von Süden bis Mürzzuschlag 1844; dazwischen Straße über den Semmering, Verkehr mit Pferdegespannen", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php"] },
+    { "angabe": "Planer Carl von Ghega; Adhäsionsbahn ohne Zahnstange oder Seil; Täler ausgefahren, Bergrücken umfahren; Steigung bis 28 Promille, mehr als 1 m auf 40 m; kleinster Radius 190 m", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php"] },
+    { "angabe": "Streckenlänge 42 km, Luftlinie zwischen den Endpunkten 21 km", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn"], "hinweis": "nur eine Quelle; Maß, kein Geldbetrag" },
+    { "angabe": "Ghega lehnt Eisen und Stahl ab; 16 Viadukte, gemauert (64,5 Millionen Ziegel, 80.000 Steinquader)", "quellen": ["https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php", "https://de.wikipedia.org/wiki/Semmeringbahn"], "hinweis": "16 Viadukte bei Wikipedia und TU Graz, ORF nennt 17; Ziegelzahl nur TU Graz, nicht auf den Blättern" },
+    { "angabe": "Viadukt Kalte Rinne: zweigeschoßig, oben zehn, unten fünf Bogen, Ziegelmauerwerk, 46 m hoch, 184 m lang", "quellen": ["https://de.wikipedia.org/wiki/Kalte-Rinne-Viadukt", "https://de.wikipedia.org/wiki/Semmeringbahn"], "hinweis": "nur Wikipedia (zwei Artikel); Länge je Artikel 182 oder 184 m, nur in der Zeichnung" },
+    { "angabe": "Baubeginn im Sommer 1848 an beiden Enden, nach der Märzrevolution, auch um Arbeitslosigkeit zu mildern bzw. als Arbeitsbeschaffung", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php", "https://steiermark.orf.at/v2/radio/stories/2662542/"], "hinweis": "ORF: Bau zwischen Juni 1848 und Juli 1854" },
+    { "angabe": "Bis zu 20.000 Arbeiter, darunter Frauen", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://steiermark.orf.at/v2/radio/stories/2662542/", "https://www.derstandard.at/story/1661296/150-jahre-semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php"], "hinweis": "TU Graz: unklar, ob gleichzeitig oder insgesamt, und ob ein Drittel Frauen (Wikipedia); deshalb „bis zu“ und „darunter auch Frauen“ ohne Anteil" },
+    { "angabe": "89 Tote bei Arbeitsunfällen; die meisten Toten durch Krankheiten wie Typhus und Cholera", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php"], "hinweis": "89 nur Wikipedia; TU Graz: Zahlen der Toten schwanken stark, Einigkeit nur, dass die meisten an Typhus oder Cholera starben" },
+    { "angabe": "1851 Lokomotivwettbewerb auf dem fertigen Abschnitt Payerbach – Eichberg; Personenverkehr ab 17. Juli 1854", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php", "https://steiermark.orf.at/v2/radio/stories/2662542/"], "hinweis": "Tag 17. Juli nur Wikipedia; Monat Juli auch ORF; Marken in der Zeitleiste ohne Monat auf Jahresmitte gesetzt" },
+    { "angabe": "Seit 1998 UNESCO-Welterbe; bis heute in Betrieb", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php", "https://www.derstandard.at/story/1661296/150-jahre-semmeringbahn"] },
+    { "angabe": "Erste (normalspurige) Gebirgsbahn Europas (nur Bildunterschrift)", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn", "https://history-tugraz.at/besonderheiten/groessen_der_technik/ghega.php"] },
+    { "angabe": "Höhen im Längsschnitt: Gloggnitz 439 m, Semmering 896 m, Scheitelpunkt 898 m, Mürzzuschlag 681 m und Zwischenbahnhöfe", "quellen": ["https://de.wikipedia.org/wiki/Semmeringbahn"], "hinweis": "Zeichnung; einzige Maßzahl dort 898 m" }
+  ]
+}
