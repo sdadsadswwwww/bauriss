@@ -1,0 +1,265 @@
+{
+  "nr": "032",
+  "titel": "Viaduc de Millau",
+  "zeichnungen": "millau",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Autobahnbrücke über das Tal des Tarn",
+      "vorsatz": "rund",
+      "zahl": "400",
+      "headline": "Millionen Euro",
+      "aufhaenger": "Bezahlt hat <em>ein Baukonzern</em>.",
+      "figur": {
+        "fn": "millauAnsicht",
+        "beschriftung": "titel"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Das Problem",
+      "headline": "Stau im Tal",
+      "text": [
+        "Früher quert der Verkehr der A75 den Tarn auf einer Brücke in Millau. Im Urlaub staut er sich dort kilometerweit. Die neue Brücke führt <em>hoch darüber</em>."
+      ],
+      "figur": {
+        "fn": "millauAnsicht",
+        "beschriftung": "tal",
+        "von": 100,
+        "bis": 1400
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Höhe",
+      "headline": "Höher als der Eiffelturm",
+      "text": [
+        "Der höchste Pfeiler misst 245&nbsp;Meter. Mit dem Mast darauf reicht er <em>343&nbsp;Meter</em> hoch."
+      ],
+      "figur": {
+        "fn": "millauHoehe"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Bau",
+      "headline": "Von beiden Seiten zugleich",
+      "text": [
+        "Alle Pfeiler wachsen gleichzeitig. Die Fahrbahn aus Stahl wird von beiden Hängen aus über das Tal geschoben, auf <em>Hilfsstützen</em>. Fünf der sieben Masten kommen erst danach."
+      ],
+      "figur": {
+        "fn": "millauAnsicht",
+        "beschriftung": "bau",
+        "von": -60,
+        "bis": 1450
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2001–2004 · Die Zeit",
+      "headline": "Gut drei Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 2001.5,
+        "bis": 2005.3,
+        "phasen": [
+          {
+            "von": 2001.78,
+            "bis": 2004.95,
+            "art": "bau"
+          }
+        ],
+        "marken": [
+          {
+            "jahr": 2001.78,
+            "label": "2001",
+            "text": "Baubeginn im Oktober"
+          },
+          {
+            "jahr": 2003.92,
+            "label": "2003",
+            "text": "Alle Pfeiler stehen"
+          },
+          {
+            "jahr": 2004.41,
+            "label": "2004",
+            "text": "Die Hälften treffen sich"
+          },
+          {
+            "jahr": 2004.95,
+            "label": "2004",
+            "text": "Einweihung am 14. Dezember"
+          }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Der Konzern zahlt vor",
+      "text": [
+        "Eiffage zahlt den Bau. Dafür darf der Konzern <em>bis 2079</em> Maut nehmen."
+      ],
+      "punkte": [
+        {
+          "wert": "400 Mio.",
+          "name": "Euro Baukosten",
+          "zusatz": "rund, mit Mautstelle"
+        },
+        {
+          "wert": "75 Jahre",
+          "name": "Konzession",
+          "zusatz": "dann an den Staat"
+        }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Maut",
+      "headline": "Nur die Brücke kostet",
+      "text": [
+        "Die übrige A75 baut der Staat, sie ist <em>mautfrei</em>. Bezahlen muss man nur für die Brücke, an einer Mautstelle nördlich davon."
+      ],
+      "figur": {
+        "fn": "millauA75"
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "Seit 2004 hoch über dem Tal des Tarn.",
+      "frage": "Wer hat sie bezahlt?",
+      "figur": {
+        "fn": "millauAnsicht"
+      }
+    },
+    "zeichnung": {
+      "zahl": "343",
+      "aussage": "Meter bis zur Mastspitze",
+      "figur": {
+        "fn": "millauHoehe"
+      }
+    },
+    "antwort": {
+      "vorsatz": "rund",
+      "zahl": "400",
+      "einheit": "Millionen Euro",
+      "antwort": "Der Konzern <em>Eiffage</em>.",
+      "zusatz": "Zurück kommt das Geld über die Maut, bis 2079."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Viaduc de Millau",
+    "CGEDD: Avis sur le bilan LOTI de l'A75 (2011)",
+    "france.fr: Das Viadukt von Millau",
+    "Europäische Investitionsbank",
+    "ZDF heute",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "Am 14. Dezember 2004 wurde das Viadukt von Millau eingeweiht. Seine Fahrbahn liegt bis zu 270 Meter über dem Tarn, mit Mast ist es höher als der Eiffelturm.",
+    "Die rund 400 Millionen Euro trug der Baukonzern Eiffage. Zurück holt er sie über die Maut, bis 2079.",
+    "Kennst du jemanden, der schon darüber gefahren ist?"
+  ],
+  "hashtags": [
+    "viaducdemillau",
+    "viaduktvonmillau",
+    "millau",
+    "bruecke",
+    "ingenieurbau",
+    "baugeschichte",
+    "geschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "Baukosten rund 400 Millionen Euro, getragen von der Compagnie Eiffage du Viaduc de Millau (Eiffage)",
+      "quellen": [
+        "https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/007191-01_avis_cle5b1d97.pdf",
+        "https://www.france.fr/de/okzitanien-sudfrankreich/artikel/das-viadukt-von-millau",
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau"
+      ],
+      "hinweis": "CGEDD (Behörde): 399,5 Mio. € TTC Wert 2004 für Viadukt und Mautstelle, darin Bauvertrag 320 Mio. €; ohne Finanzierungskosten 382 Mio. €; Finanzierung des Konzessionärs 396 Mio. € (auch EIB-Projektblatt: Gesamtkosten 396 Mio.); france.fr und Wikipedia: rund bzw. ungefähr 400 Mio.; Mérimée nennt 320 Mio. (nur der Bauvertrag). Deshalb „rund 400“ und „mit Mautstelle“"
+    },
+    {
+      "angabe": "Eiffage finanziert den Bau und erhält dafür die Mautkonzession über 75 Jahre, bis 2079; danach geht die Brücke an den Staat",
+      "quellen": [
+        "https://www.eib.org/de/press/all/2002-104-eur-50-mio-towards-construction-of-millau-viaduct-in-france",
+        "https://www.france.fr/de/okzitanien-sudfrankreich/artikel/das-viadukt-von-millau",
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau",
+        "https://pop.culture.gouv.fr/notice/merimee/ACR0001091"
+      ],
+      "hinweis": "EIB: Konzession mit Laufzeit von 75 Jahren; france.fr und Wikipedia: bis 2079, danach in Staatsbesitz; Mérimée: Rückfluss über 75 Jahre"
+    },
+    {
+      "angabe": "Übrige A75 vom Staat gebaut und mautfrei; Maut nur für die Brücke; Mautstelle vier Kilometer nördlich der Brücke",
+      "quellen": [
+        "https://www.eib.org/de/press/all/2002-104-eur-50-mio-towards-construction-of-millau-viaduct-in-france",
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau"
+      ],
+      "hinweis": "EIB: einzige private Konzession der A75, die sonst vollständig vom Staat gebaut wird; Wikipedia: Verzicht auf Autobahngebühren auf der A75, Mautstelle 4 km nördlich"
+    },
+    {
+      "angabe": "Früher queren die Kolonnen den Tarn auf einer Brücke in Millau; in der Urlaubszeit kilometerlange Staus",
+      "quellen": [
+        "https://www.france.fr/de/okzitanien-sudfrankreich/artikel/das-viadukt-von-millau",
+        "https://www.zdfheute.de/wissen/viadukt-von-millau-hoechste-bruecke-europa-100.html",
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau"
+      ]
+    },
+    {
+      "angabe": "Fahrbahn bis zu 270 Meter über dem Tarn; Länge 2460 Meter",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau",
+        "https://www.france.fr/de/okzitanien-sudfrankreich/artikel/das-viadukt-von-millau"
+      ]
+    },
+    {
+      "angabe": "Höchster Pfeiler (P2) 245 Meter; größte Höhe mit Mast 343 Meter",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau",
+        "https://www.france.fr/de/okzitanien-sudfrankreich/artikel/das-viadukt-von-millau"
+      ],
+      "hinweis": "ZDF nennt abweichend 334 m Höhe; Wikipedia und france.fr 343 m; france.fr: 19 m höher als der Eiffelturm (mit dessen früherer Höhe 324 m)"
+    },
+    {
+      "angabe": "Eiffelturm 330 Meter hoch (seit März 2022 mit neuer Antenne)",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Eiffelturm",
+        "https://orf.at/stories/3253616/"
+      ]
+    },
+    {
+      "angabe": "Bau: alle Stahlbetonpfeiler gleichzeitig, Fahrbahnträger aus Stahl von beiden Hangseiten vorgeschoben, auf Hilfsstützen; nach dem Brückenschluss die weiteren fünf Pylone aufgerichtet",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau"
+      ],
+      "hinweis": "nur eine Quelle; ohne Zahl außer fünf von sieben Masten"
+    },
+    {
+      "angabe": "Baubeginn Oktober 2001; Dezember 2003 alle sieben Pfeiler fertig; 28. Mai 2004 Brückenschluss; Einweihung 14. Dezember 2004 durch Jacques Chirac, zwei Tage später Verkehr; gut drei Jahre Bauzeit",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau",
+        "https://www.france.fr/de/okzitanien-sudfrankreich/artikel/das-viadukt-von-millau",
+        "https://www.zdfheute.de/wissen/viadukt-von-millau-hoechste-bruecke-europa-100.html"
+      ],
+      "hinweis": "Pfeiler fertig und Brückenschluss nur Wikipedia; Baubeginn Oktober 2001 und Einweihung 14.12.2004 auch france.fr; ZDF und france.fr: drei Jahre Bauzeit"
+    },
+    {
+      "angabe": "Spannweiten 204 m (Endfelder) und 342 m (sechs Innenfelder), sieben Pfeiler",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Viaduc_de_Millau",
+        "https://www.france.fr/de/okzitanien-sudfrankreich/artikel/das-viadukt-von-millau"
+      ],
+      "hinweis": "nur in der Zeichnung; übrige Pfeilerhöhen und Talprofil nach Fotos geschätzt"
+    }
+  ]
+}
