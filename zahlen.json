@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-04T06:31",
+  "stand": "2026-12-05T06:24",
   "konto": {
     "follower": 7,
-    "beitraege": 47
+    "beitraege": 50
   },
   "medien": [
     {
@@ -434,7 +434,7 @@
       "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 7,
+      "aufrufe": 8,
       "interaktionen": 0
     },
     {
@@ -446,7 +446,7 @@
       "reichweite": 19,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 23,
+      "aufrufe": 24,
       "interaktionen": 0
     },
     {
@@ -467,10 +467,10 @@
       "datum": "2026-12-03",
       "likes": 1,
       "kommentare": 1,
-      "reichweite": 75,
+      "reichweite": 78,
       "gespeichert": 1,
       "geteilt": 10,
-      "aufrufe": 89,
+      "aufrufe": 94,
       "interaktionen": 13
     },
     {
@@ -479,10 +479,34 @@
       "datum": "2026-12-03",
       "likes": 0,
       "kommentare": 0,
+      "reichweite": 4,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 18,
+      "interaktionen": 0
+    },
+    {
+      "post": "022-sydney-opera-house",
+      "art": "reel",
+      "datum": "2026-12-04",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 17,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 21,
+      "interaktionen": 0
+    },
+    {
+      "post": "022-sydney-opera-house",
+      "art": "carousel",
+      "datum": "2026-12-04",
+      "likes": 0,
+      "kommentare": 0,
       "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 12,
+      "aufrufe": 8,
       "interaktionen": 0
     }
   ]
