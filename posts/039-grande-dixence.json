@@ -1,0 +1,103 @@
+{
+  "nr": "039",
+  "titel": "Grande Dixence",
+  "zeichnungen": "grandedixence",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Staumauer im Val des Dix, Wallis",
+      "zahl": "285",
+      "headline": "Meter hoch",
+      "aufhaenger": "Schwerer als <em>die Cheopspyramide</em>.",
+      "figur": { "fn": "gdSchnitt", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1950 · Der Plan",
+      "headline": "Ein größerer Damm",
+      "text": ["Seit 1935 staut im Tal eine kleinere Mauer der EOS. 1950 entsteht die Grande Dixence SA, um <em>eine neue Mauer</em> zu bauen."],
+      "figur": { "fn": "gdAnsicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Querschnitt",
+      "headline": "Unten 200 Meter dick",
+      "text": ["Eine Gewichtsstaumauer hält das Wasser mit ihrem <em>Eigengewicht</em>. Am Fuß ist sie 200&nbsp;Meter dick, an der Krone 15."],
+      "figur": { "fn": "gdSchnitt", "beschriftung": "mass" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1951–1961 · Der Bau",
+      "headline": "Block an Block",
+      "text": ["Arbeiter setzen 16 mal 16 Meter große Betonblöcke aneinander. Den Zement bringt <em>eine Seilbahn</em>."],
+      "punkte": [
+        { "wert": "6 Mio. m³", "name": "Beton", "zusatz": "" },
+        { "wert": "3000", "name": "Arbeiter", "zusatz": "bis zu" },
+        { "wert": "800 t", "name": "Zement am Tag", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1950–1965 · Die Zeit",
+      "headline": "Zehn Jahre Beton",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1949.5,
+        "bis": 1966,
+        "phasen": [
+          { "von": 1951, "bis": 1961.72, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1950, "label": "1950", "text": "Grande Dixence SA gegründet" },
+          { "jahr": 1953.6, "label": "1953", "text": "Betonarbeiten beginnen" },
+          { "jahr": 1961.72, "label": "1961", "text": "Letzter Kübel Beton" },
+          { "jahr": 1965, "label": "1965", "text": "Ganz in Betrieb" }
+        ]
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Wer hat gebaut?",
+      "headline": "Eine Firma der Stromwerke",
+      "text": ["Bauherrin ist die Grande Dixence SA. Dahinter stehen Stromfirmen wie EOS, BKW und NOK. Heute gehört sie <em>zu Alpiq</em>."],
+      "figur": { "fn": "gdAnsicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Heute",
+      "headline": "400 Millionen Kubikmeter",
+      "text": ["Hinter der Mauer liegt der Lac des Dix. Über 100&nbsp;Kilometer Stollen bringen <em>Wasser aus anderen Tälern</em>."],
+      "figur": { "fn": "gdSchnitt", "beschriftung": "keine" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Staumauer im Wallis, fertig seit 1961.", "frage": "Wer hat sie gebaut?", "figur": { "fn": "gdAnsicht" } },
+    "zeichnung": { "zahl": "6", "aussage": "Millionen Kubikmeter Beton", "figur": { "fn": "gdSchnitt" } },
+    "antwort": { "kicker": "Wer hat gebaut?", "zahl": "1950", "einheit": "gegründet", "antwort": "Die <em>Grande Dixence SA</em>.", "zusatz": "Eine Firma mehrerer Schweizer Stromwerke." }
+  },
+  "quellen": ["Historisches Lexikon der Schweiz: Grande Dixence", "grande-dixence.ch", "SRF", "swissinfo.ch", "Abruf 12/2026"],
+  "caption": [
+    "Die Grande Dixence im Wallis ist mit 285 Metern die höchste Gewichtsstaumauer der Welt. In ihr stecken rund sechs Millionen Kubikmeter Beton.",
+    "Gebaut hat sie ab 1951 die Grande Dixence SA, eine Firma mehrerer Stromwerke, mit bis zu 3000 Arbeitern.",
+    "Warst du schon einmal oben auf der Mauer?"
+  ],
+  "hashtags": ["grandedixence", "lacdesdix", "wallis", "staumauer", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Höhe 285 m, höchste Gewichtsstaumauer der Welt", "quellen": ["https://hls-dhs-dss.ch/de/articles/041946/2021-01-19/", "https://www.grande-dixence.ch/en/the-complex/dams/grande-dixence-78", "https://www.srf.ch/news/schweiz/75-jahre-grande-dixence-gebirge-aus-beton-die-6-wichtigsten-punkte-zum-walliser-megadamm", "https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182"] },
+    { "angabe": "Schwerer als die Cheopspyramide (15 Mio. t)", "quellen": ["https://www.grande-dixence.ch/en/the-complex/dams/grande-dixence-78", "https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182"] },
+    { "angabe": "Vorgängerin Dixence 1929–1935 von der EOS gebaut; Grande Dixence SA 1950 gegründet; Partner EOS, IWB, BKW, NOK; heute zu Alpiq", "quellen": ["https://hls-dhs-dss.ch/de/articles/041946/2021-01-19/", "https://www.srf.ch/news/schweiz/75-jahre-grande-dixence-gebirge-aus-beton-die-6-wichtigsten-punkte-zum-walliser-megadamm", "https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182"], "hinweis": "Partnerliste nur HLS; Alpiq: SRF; Grande Dixence SA als Bauherrin: swissinfo (Präsident der Grande Dixence SA beim letzten Kübel Beton) und HLS (Betriebsgesellschaft)" },
+    { "angabe": "Am Fuß 200 m, an der Krone 15 m dick; Betonblöcke 16 m", "quellen": ["https://www.grande-dixence.ch/en/the-complex/dams/grande-dixence-78", "https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182"] },
+    { "angabe": "Rund 6 Mio. m³ Beton (Betreiber: 5.960.000 m³)", "quellen": ["https://www.grande-dixence.ch/en/the-complex/dams/grande-dixence-78", "https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182"], "hinweis": "gerundet auf 6 Mio." },
+    { "angabe": "Bis zu 3000 Arbeiter", "quellen": ["https://www.srf.ch/news/schweiz/75-jahre-grande-dixence-gebirge-aus-beton-die-6-wichtigsten-punkte-zum-walliser-megadamm", "https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182"] },
+    { "angabe": "16 × 16 m große Betonblöcke; täglich 800 t Zement per Seilbahn", "quellen": ["https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182"], "hinweis": "nur eine Quelle; Blockdicke 16 m auch beim Betreiber" },
+    { "angabe": "Bau 1951–1961; Beginn der Betonarbeiten August 1953; letzter Kübel Beton 22. September 1961; Inbetriebnahme 1961–1965", "quellen": ["https://www.grande-dixence.ch/en/the-complex/dams/grande-dixence-78", "https://www.swissinfo.ch/ger/klimaanpassung/die-grande-dixence-in-der-schweiz-7-fakten-%c3%bcber-europas-h%c3%b6chsten-staudamm/89934182", "https://hls-dhs-dss.ch/de/articles/041946/2021-01-19/"], "hinweis": "HLS nennt Bau 1950–1964; Daten 1953 und 22.9.1961 nur swissinfo (Bildunterschriften)" },
+    { "angabe": "Lac des Dix bis 400 Mio. m³; über 100 km Stollen aus anderen Tälern", "quellen": ["https://hls-dhs-dss.ch/de/articles/041946/2021-01-19/", "https://www.srf.ch/news/schweiz/75-jahre-grande-dixence-gebirge-aus-beton-die-6-wichtigsten-punkte-zum-walliser-megadamm"], "hinweis": "Stollenlänge nur SRF" },
+    { "angabe": "Krone rund 700 m lang (Zeichnung)", "quellen": ["https://www.grande-dixence.ch/en/the-complex/dams/grande-dixence-78"], "hinweis": "nur Proportion, ohne Maßzahl" }
+  ]
+}

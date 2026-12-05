@@ -45,7 +45,7 @@
   {"name": "Sturmflutwehr Oosterschelde", "art": "Wasserbau", "region": "Europa", "post": "030-oosterscheldekering"},
   {"name": "Freiheitsstatue", "art": "Denkmal", "region": "Welt", "post": "019-freiheitsstatue"},
   {"name": "Berliner Hauptbahnhof", "art": "Verkehrsbau", "region": "DACH"},
-  {"name": "Staumauer Grande Dixence", "art": "Staudamm", "region": "DACH"},
+  {"name": "Staumauer Grande Dixence", "art": "Staudamm", "region": "DACH", "post": "039-grande-dixence"},
   {"name": "Kuppel des Doms von Florenz", "art": "Kirche", "region": "Europa"},
   {"name": "Chinesische Mauer", "art": "Grenzanlage", "region": "Welt"},
   {"name": "Wartburg", "art": "Burg", "region": "DACH", "post": "033-wartburg"},
