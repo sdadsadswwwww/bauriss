@@ -1,0 +1,108 @@
+{
+  "nr": "036",
+  "titel": "Tower Bridge",
+  "zeichnungen": "towerbridge",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Klappbrücke über die Themse in London",
+      "vorsatz": "über",
+      "zahl": "1",
+      "headline": "Million Pfund",
+      "aufhaenger": "Bezahlt hat <em>eine Stiftung der City</em>.",
+      "figur": { "fn": "tbAnsicht", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1876–1885 · Der Bedarf",
+      "headline": "Eine Brücke für Schiffe",
+      "text": ["Ab 1876 fordern Bittschriften einen Übergang östlich des Towers. Doch der Fluss muss für <em>große Schiffe</em> offen bleiben. Die Lösung ist eine Klappbrücke."],
+      "figur": { "fn": "tbAnsicht", "beschriftung": "keine" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kniff",
+      "headline": "Die Fahrbahn klappt hoch",
+      "text": ["Zwei Klappen öffnen sich bis 86&nbsp;Grad. Anfangs hebt sie Wasserdruck, erzeugt von <em>Dampfmaschinen</em>. Heute arbeitet Öl statt Wasser."],
+      "figur": { "fn": "tbAnsicht", "offen": 86, "beschriftung": "klappen" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1886–1894 · Der Bau",
+      "headline": "Stahl im Steinkleid",
+      "text": ["Die Türme haben ein Gerüst aus Stahl. Eine Hülle aus <em>Granit und Kalkstein</em> schützt es."],
+      "punkte": [
+        { "wert": "432", "name": "Arbeiter", "zusatz": "jeden Tag" },
+        { "wert": "5", "name": "Baufirmen", "zusatz": "" },
+        { "wert": "31 Mio.", "name": "Ziegel", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1885–1894 · Die Zeit",
+      "headline": "Acht Jahre Bau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1884.5,
+        "bis": 1895,
+        "phasen": [
+          { "von": 1886.3, "bis": 1894.5, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1885.6, "label": "1885", "text": "Gesetz zum Bau" },
+          { "jahr": 1886.47, "label": "1886", "text": "Grundstein am 21. Juni" },
+          { "jahr": 1887.5, "label": "1887", "text": "Architekt Jones stirbt" },
+          { "jahr": 1894.5, "label": "1894", "text": "Eröffnung am 30. Juni" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Die Brückenstiftung",
+      "text": ["Es zahlt Bridge House Estates, eine Stiftung der City. Die Öffentlichkeit trägt <em>keine direkten Kosten</em>."],
+      "punkte": [
+        { "wert": "1,18 Mio.", "name": "Pfund laut Stiftung", "zusatz": "" },
+        { "wert": "1,6 Mio.", "name": "Pfund wohl insgesamt", "zusatz": "mit Entschädigungen" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1952 · Die Pointe",
+      "headline": "Ein Bus springt",
+      "text": ["Am 30. Dezember 1952 klappt die Brücke unter einem Doppeldeckerbus hoch. Der Fahrer gibt Gas und erreicht <em>die andere Seite</em>."],
+      "figur": { "fn": "tbAnsicht", "offen": 12, "beschriftung": "bus" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Klappbrücke über die Themse seit 1894.", "frage": "Wer hat sie bezahlt?", "figur": { "fn": "tbAnsicht" } },
+    "zeichnung": { "zahl": "432", "aussage": "Arbeiter jeden Tag", "figur": { "fn": "tbAnsicht", "offen": 86 } },
+    "antwort": { "vorsatz": "über", "zahl": "1", "einheit": "Million Pfund", "antwort": "Eine <em>Brückenstiftung</em>.", "zusatz": "Bridge House Estates gehört zur City of London." }
+  },
+  "quellen": ["Wikipedia: Tower Bridge", "towerbridge.org.uk: Timeline", "thehistoryoflondon.co.uk", "victorianlondon.org", "Süddeutsche Zeitung (dpa)", "Abruf 12/2026"],
+  "caption": [
+    "Die Tower Bridge öffnet sich für Schiffe: Ihre zwei Klappen heben sich fast senkrecht. Eröffnet wurde sie 1894 nach acht Jahren Bau.",
+    "Bezahlt hat Bridge House Estates, die Brückenstiftung der City of London, ohne direkte Kosten für die Öffentlichkeit.",
+    "Wem würdest du das vor der nächsten London-Reise schicken?"
+  ],
+  "hashtags": ["towerbridge", "towerbridgelondon", "london", "klappbruecke", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten laut Bridge House Estates £1.184.000, wahre Kosten wohl näher an £1,6 Mio.; Größenordnung „about a million“", "quellen": ["https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge", "https://thehistoryoflondon.co.uk/tower-bridge/2/", "https://www.victorianlondon.org/thames/towerbridge.htm"], "hinweis": "Genaue Zahl und 1,6 Mio. nur beim Betreiber; zweite und dritte Quelle nennen rund eine Million; Titelblatt daher „über 1 Million“" },
+    { "angabe": "Bridge House Estates finanziert und verwaltet die Brücke; ohne direkte Kosten für die Öffentlichkeit; Stiftung der City of London", "quellen": ["https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge", "https://thehistoryoflondon.co.uk/tower-bridge/2/", "https://de.wikipedia.org/wiki/Tower_Bridge"], "hinweis": "„ohne direkte Kosten“ nur thehistoryoflondon; Stiftung (Wohlfahrtsorganisation der City of London Corporation) Wikipedia" },
+    { "angabe": "1876 Bittschriften für einen neuen Übergang östlich des Towers; Gesetz 1885", "quellen": ["https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge", "https://www.victorianlondon.org/thames/towerbridge.htm", "https://thehistoryoflondon.co.uk/tower-bridge/2/"] },
+    { "angabe": "Klappen bis 86 Grad, um großen Schiffen die Durchfahrt zu ermöglichen", "quellen": ["https://de.wikipedia.org/wiki/Tower_Bridge"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Klappen ursprünglich mit Wasserhydraulik, Pumpen von Dampfmaschinen; später Umstellung auf Ölhydraulik", "quellen": ["https://de.wikipedia.org/wiki/Tower_Bridge", "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge", "https://www.sueddeutsche.de/wissen/geschichte-britisches-wahrzeichen-die-tower-bridge-wird-125-dpa.urn-newsml-dpa-com-20090101-190628-99-834665"], "hinweis": "Jahr der Umstellung strittig (Wikipedia 1974, SZ/dpa 1976), daher ohne Jahr" },
+    { "angabe": "432 Arbeiter jeden Tag, fünf Baufirmen, acht Jahre", "quellen": ["https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge", "https://de.wikipedia.org/wiki/Tower_Bridge"] },
+    { "angabe": "Rund 31 Mio. Ziegel; Stahlgerüst mit Granit und Portland-Kalkstein verkleidet, um den Stahl zu schützen", "quellen": ["https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge", "https://de.wikipedia.org/wiki/Tower_Bridge"], "hinweis": "Ziegel nur Betreiber; Wikipedia nennt nur Portland-Kalkstein, Betreiber Cornish Granite und Portland Stone" },
+    { "angabe": "Grundstein 21. Juni 1886; Eröffnung 30. Juni 1894", "quellen": ["https://de.wikipedia.org/wiki/Tower_Bridge", "https://www.victorianlondon.org/thames/towerbridge.htm", "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge", "https://www.sueddeutsche.de/wissen/geschichte-britisches-wahrzeichen-die-tower-bridge-wird-125-dpa.urn-newsml-dpa-com-20090101-190628-99-834665"] },
+    { "angabe": "Architekt Horace Jones (Stadtbaumeister der City) stirbt 1887, ein Jahr nach Baubeginn", "quellen": ["https://de.wikipedia.org/wiki/Tower_Bridge", "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"] },
+    { "angabe": "30. Dezember 1952: Brücke öffnet sich unter Doppeldeckerbus Linie 78, Fahrer Albert Gunter beschleunigt und erreicht die andere Seite", "quellen": ["https://www.sueddeutsche.de/wissen/geschichte-britisches-wahrzeichen-die-tower-bridge-wird-125-dpa.urn-newsml-dpa-com-20090101-190628-99-834665", "https://de.wikipedia.org/wiki/Tower_Bridge"] },
+    { "angabe": "Zeichnung: Länge 244 m, Türme 65 m, 61 m zwischen den Türmen, Fahrbahn 9 m über dem Wasser, Stege 42–43 m über dem Wasser", "quellen": ["https://de.wikipedia.org/wiki/Tower_Bridge", "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"], "hinweis": "Stege: Betreiber 42 m, Wikipedia 43 m; nur Proportionen, ohne Maßzahl" }
+  ]
+}

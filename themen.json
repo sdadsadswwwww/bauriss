@@ -22,7 +22,7 @@
   {"name": "Panamakanal", "art": "Kanal", "region": "Welt"},
   {"name": "Reichstagsgebäude mit Kuppel", "art": "Regierungsbau", "region": "DACH", "post": "021-reichstagsgebaeude"},
   {"name": "Jungfraubahn", "art": "Bahn", "region": "DACH", "post": "023-jungfraubahn"},
-  {"name": "Tower Bridge", "art": "Brücke", "region": "Europa"},
+  {"name": "Tower Bridge", "art": "Brücke", "region": "Europa", "post": "036-tower-bridge"},
   {"name": "Empire State Building", "art": "Hochhaus", "region": "Welt", "post": "027-empire-state-building"},
   {"name": "Edertalsperre", "art": "Staudamm", "region": "DACH"},
   {"name": "Brandenburger Tor", "art": "Denkmal", "region": "DACH"},
