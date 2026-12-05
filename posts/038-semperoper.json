@@ -1,0 +1,103 @@
+{
+  "nr": "038",
+  "titel": "Semperoper",
+  "zeichnungen": "semperoper",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Opernhaus am Theaterplatz in Dresden",
+      "zahl": "40",
+      "headline": "Jahre ohne Haus",
+      "aufhaenger": "Hier steht <em>die dritte Semperoper</em>.",
+      "figur": { "fn": "soAnsicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1838–1985 · Die Zeit",
+      "headline": "Drei Häuser",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1835,
+        "bis": 1988,
+        "phasen": [
+          { "von": 1838, "bis": 1841.3, "art": "bau" },
+          { "von": 1871, "bis": 1878.1, "art": "bau" },
+          { "von": 1977.5, "bis": 1985.1, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1841.3, "label": "1841", "text": "Erstes Haus eröffnet" },
+          { "jahr": 1878.1, "label": "1878", "text": "Zweites Haus eröffnet" },
+          { "jahr": 1945.1, "label": "1945", "text": "Luftangriff im Februar" },
+          { "jahr": 1985.1, "label": "1985", "text": "Drittes Haus eröffnet" }
+        ]
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1869–1878 · Das zweite Haus",
+      "headline": "Gebaut ohne den Architekten",
+      "text": ["Im September 1869 brennt das erste Haus ab. Semper darf nach dem Maiaufstand nicht nach Sachsen zurück. Sein Sohn Manfred <em>leitet den Bau</em>."],
+      "figur": { "fn": "soAnsicht", "akzent": "keine" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "13. Februar 1945",
+      "headline": "Ausgebrannt im Krieg",
+      "text": ["Beim Luftangriff auf Dresden brennen Zuschauerraum und Bühne aus. Nur die <em>Wandelgänge</em> bleiben vom Feuer verschont."],
+      "figur": { "fn": "soAnsicht", "zustand": "ruine", "akzent": "keine" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1977–1985 · Der Wiederaufbau",
+      "headline": "Möglichst originalgetreu",
+      "text": ["Am 24. Juni 1977 wird der Grundstein gelegt. Die Fassung von 1878 kehrt zurück, dazu <em>moderne Bühnentechnik</em>. Es bleiben 1300 Sitzplätze."],
+      "figur": { "fn": "soAnsicht" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Rechnung",
+      "headline": "Bezahlt in Mark der DDR",
+      "text": ["Laut Landesamt für Denkmalpflege fließen <em>rund 250 Millionen Mark</em> in das Projekt."],
+      "punkte": [
+        { "wert": "250 Mio.", "name": "Mark der DDR", "zusatz": "rund, mit Nebengebäuden" },
+        { "wert": "8 Jahre", "name": "Bauzeit", "zusatz": "1977 bis 1985" },
+        { "wert": "1300", "name": "Sitzplätze", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "13. Februar 1985",
+      "headline": "Wieder mit dem Freischütz",
+      "text": ["Genau 40 Jahre nach der Zerstörung öffnet die Oper wieder. Gespielt wird Webers Freischütz, wie <em>bei der Schließung 1944</em>."],
+      "figur": { "fn": "soAnsicht" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Dresdens Oper, zum dritten Mal gebaut.", "frage": "Was hat es gekostet?", "figur": { "fn": "soAnsicht" } },
+    "zeichnung": { "zahl": "40", "aussage": "Jahre ohne eigenes Haus", "figur": { "fn": "soAnsicht", "zustand": "ruine", "akzent": "keine" } },
+    "antwort": { "kicker": "Was hat es gekostet?", "vorsatz": "rund", "zahl": "250", "einheit": "Mio. Mark der DDR", "antwort": "Für den <em>Wiederaufbau</em>.", "zusatz": "Wiedereröffnet am 13. Februar 1985." }
+  },
+  "quellen": ["Wikipedia: Semperoper", "semperoper.de: Geschichte", "Landesamt für Denkmalpflege Sachsen", "dresden.de", "Abruf 12/2026"],
+  "caption": [
+    "Die Semperoper in Dresden steht schon zum dritten Mal: Das erste Haus brannte 1869 ab, das zweite brannte beim Luftangriff 1945 aus.",
+    "Wiedereröffnet wurde sie am 13. Februar 1985, genau 40 Jahre später. Rund 250 Millionen Mark der DDR flossen in den Wiederaufbau.",
+    "Warst du schon einmal in der Semperoper?"
+  ],
+  "hashtags": ["semperoper", "saechsischestaatsoper", "dresden", "opernhaus", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Von der Zerstörung 1945 bis zur Wiedereröffnung 1985 vergehen 40 Jahre ohne eigenes Haus; Wiedereröffnung 13. Februar 1985", "quellen": ["https://www.semperoper.de/ihr-besuch/geschichte-der-semperoper.html", "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/altstadt/semperoper.php", "https://de.wikipedia.org/wiki/Semperoper"] },
+    { "angabe": "Drei Opernhäuser von Semper an derselben Stelle: erstes 1838–1841, Brand am 21. September 1869; zweites 1871–1878, eröffnet 2. Februar 1878; drittes 1985", "quellen": ["https://www.semperoper.de/ihr-besuch/geschichte-der-semperoper.html", "https://de.wikipedia.org/wiki/Semperoper", "https://www.denkmalpflege.sachsen.de/download/Einladung_Semperoper_20100125.pdf"] },
+    { "angabe": "Semper durfte nach dem Maiaufstand 1849 nicht nach Sachsen zurück; Bauaufsicht beim Sohn Manfred", "quellen": ["https://de.wikipedia.org/wiki/Semperoper", "https://www.semperoper.de/ihr-besuch/geschichte-der-semperoper.html"], "hinweis": "Verbot: Wikipedia; Sohn Manfred: Betreiber" },
+    { "angabe": "Luftangriff 13. Februar 1945: Zuschauer- und Bühnenbereich ausgebrannt, nur die Wandelgänge verschont", "quellen": ["https://de.wikipedia.org/wiki/Semperoper", "https://www.semperoper.de/ihr-besuch/geschichte-der-semperoper.html"], "hinweis": "Einzelheiten zu Wandelgängen nur Wikipedia" },
+    { "angabe": "Grundsteinlegung 24. Juni 1977, möglichst originalgetreuer Wiederaufbau; Fassung von 1878 mit moderner Bühnentechnik", "quellen": ["https://www.semperoper.de/ihr-besuch/geschichte-der-semperoper.html", "https://www.denkmalpflege.sachsen.de/download/Einladung_Semperoper_20100125.pdf", "https://de.wikipedia.org/wiki/Semperoper"] },
+    { "angabe": "Sitzplätze auf 1300 verringert", "quellen": ["https://de.wikipedia.org/wiki/Semperoper"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Rund 250 Mio. Mark der DDR für den Wiederaufbau samt Nebengebäuden", "quellen": ["https://www.medienservice.sachsen.de/medien/news/1091476/download_pdf", "https://www.denkmalpflege.sachsen.de/download/Einladung_Semperoper_20100125.pdf"], "hinweis": "Beide vom Landesamt für Denkmalpflege Sachsen (Behörde), daher wie eine Quelle; ICOMOS-Heft mit 258 Mio. laut Suchtreffer, Text nicht abrufbar; nicht auf dem Titelblatt" },
+    { "angabe": "Wiedereröffnung mit Webers Freischütz, dem Werk, mit dem das Haus am 31. August 1944 geschlossen wurde", "quellen": ["https://de.wikipedia.org/wiki/Semperoper", "https://www.semperoper.de/ihr-besuch/geschichte-der-semperoper.html"], "hinweis": "Schließung 1944 nur Wikipedia" }
+  ]
+}

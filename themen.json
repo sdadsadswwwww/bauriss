@@ -53,7 +53,7 @@
   {"name": "Schloss Versailles", "art": "Schloss", "region": "Europa"},
   {"name": "Suezkanal", "art": "Kanal", "region": "Welt"},
   {"name": "Stuttgarter Fernsehturm", "art": "Turm", "region": "DACH"},
-  {"name": "Semperoper", "art": "Kulturbau", "region": "DACH"},
+  {"name": "Semperoper", "art": "Kulturbau", "region": "DACH", "post": "038-semperoper"},
   {"name": "Pantheon in Rom", "art": "Antike", "region": "Europa"},
   {"name": "Taj Mahal", "art": "Grabmal", "region": "Welt"},
   {"name": "Allianz Arena", "art": "Stadion", "region": "DACH", "post": "037-allianz-arena"},
