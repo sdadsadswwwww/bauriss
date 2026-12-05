@@ -3,25 +3,24 @@
 <!-- ideen-pool anfang: wird von ideen.py geschrieben, nicht von Hand ändern -->
 ## Reihenfolge aus dem Ideen-Pool
 
-Stand 04.12.2026 04:23. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
+Stand 05.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
 
 **Feste Tage** (an diesem Tag dieses Thema):
 
-- 14.12.2026: **Viaduc de Millau**. Der höchste Pfeiler ist höher als der Eiffelturm
 - 22.12.2026: **Brandenburger Tor**. Seit 1989 wieder offen: Was das Tor gekostet hat und wer es baute
 - 23.12.2026: **Zeche Zollverein**. 40 Jahre nach der letzten Schicht: vom Bergwerk zum Welterbe
 - 31.12.2026: **Panamakanal**. 1999 an Panama übergeben: Was der Bau gekostet hat, an Geld und an Menschenleben
 
 **Als Nächstes, in dieser Reihenfolge** (für freie Tage ohne festes Thema):
 
-1. **Sturmflutwehr Oosterschelde**: Ein Sperrwerk aus 62 Toren schützt die Niederlande vor dem Meer: Was hat es gekostet, und wer hat es bezahlt?
-2. **Semmeringbahn**: Die erste Gebirgsbahn Europas, 1854 eröffnet: Wie kam der Zug über den Semmering, und wer hat den Bau bezahlt?
-3. **Wartburg**: Die Burg über Eisenach, heute Welterbe: Wie wurde sie im 19. Jahrhundert wieder aufgebaut, und wer hat das bezahlt?
-4. **Walchenseekraftwerk**: Wasser stürzt vom Walchensee hinunter zum Kochelsee und macht Strom: Wie wurde das Kraftwerk gebaut, und wer hat es bezahlt?
-5. **Schiffshebewerk Niederfinow**: Ein Fahrstuhl für Schiffe: Wie hebt man ein Schiff samt Wassertrog über die Höhe am Oderbruch, und was hat das neue Hebewerk neben dem alten von 1934 gekostet?
-6. **Tower Bridge**: Eine Brücke, die sich öffnet: Wie werden die beiden Klappen der Tower Bridge gehoben, und was hat der Bau 1886 bis 1894 gekostet?
-7. **Allianz Arena**: Eine Hülle aus Luftkissen: Wie viele Kissen trägt die Allianz Arena, und wer hat das Stadion bezahlt?
-8. **Semperoper**: Dreimal gebaut: Wie die Semperoper nach Brand und Krieg wieder aufgebaut wurde, und was der Wiederaufbau bis 1985 gekostet hat
+1. **Schiffshebewerk Niederfinow**: Ein Fahrstuhl für Schiffe: Wie hebt man ein Schiff samt Wassertrog über die Höhe am Oderbruch, und was hat das neue Hebewerk neben dem alten von 1934 gekostet?
+2. **Tower Bridge**: Eine Brücke, die sich öffnet: Wie werden die beiden Klappen der Tower Bridge gehoben, und was hat der Bau 1886 bis 1894 gekostet?
+3. **Allianz Arena**: Eine Hülle aus Luftkissen: Wie viele Kissen trägt die Allianz Arena, und wer hat das Stadion bezahlt?
+4. **Semperoper**: Dreimal gebaut: Wie die Semperoper nach Brand und Krieg wieder aufgebaut wurde, und was der Wiederaufbau bis 1985 gekostet hat
+5. **Staumauer Grande Dixence**: Eine der höchsten Staumauern der Welt im Wallis: Wie viel Beton steckt darin, und wer hat das Kraftwerk bezahlt?
+6. **Berliner Hauptbahnhof**: Europas größter Kreuzungsbahnhof mitten in Berlin: Was hat er gekostet, und wer hat bezahlt?
+7. **Stephansdom Wien**: Nach dem Brand von 1945 wieder aufgebaut: Wie haben die Bundesländer den Wiederaufbau des Doms getragen?
+8. **Öresundbrücke**: Brücke, Insel und Tunnel zwischen Dänemark und Schweden: Was hat die Verbindung gekostet, und wie zahlt die Maut sie ab?
 
 **Jetzt nicht nehmen** (auch nicht, wenn die Liste sie vorschlägt):
 
