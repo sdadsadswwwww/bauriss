@@ -1,0 +1,110 @@
+{
+  "nr": "035",
+  "titel": "Hebewerk Niederfinow",
+  "zeichnungen": "niederfinow",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Fahrstuhl für Schiffe am Oderbruch",
+      "zahl": "27,5",
+      "headline": "Mio. Reichsmark",
+      "aufhaenger": "Beton hält den Trog <em>in der Waage</em>.",
+      "figur": { "fn": "nfSchnitt", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Das Hindernis",
+      "headline": "36 Meter Höhe",
+      "text": ["Der Kanal von Berlin nach Stettin liegt 36&nbsp;Meter über dem Oderbruch. Ab 1914 überwindet eine <em>Schleusentreppe</em> den Sprung, ab 1934 das Hebewerk."],
+      "figur": { "fn": "nfSchnitt", "beschriftung": "treppe" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kniff",
+      "headline": "Der Trog hängt an Seilen",
+      "text": ["Der Trog wiegt mit Wasser 4290&nbsp;Tonnen. Über Seilscheiben hängen 192 <em>Gegengewichte</em> aus Beton, zusammen genauso schwer."],
+      "figur": { "fn": "nfQuer" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1927–1934 · Der Bau",
+      "headline": "Genietet aus Stahl",
+      "text": ["Die Pfeiler reichen bis zu 20&nbsp;Meter tief. Gebaut wird teils unter <em>Druckluft</em>."],
+      "punkte": [
+        { "wert": "14.000 t", "name": "Stahl", "zusatz": "" },
+        { "wert": "1,8 Mio.", "name": "Nieten", "zusatz": "" },
+        { "wert": "5 Min.", "name": "Fahrt des Trogs", "zusatz": "für 36 Meter" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1927–1934 · Die Zeit",
+      "headline": "Sieben Jahre Bau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1926,
+        "bis": 1935,
+        "phasen": [
+          { "von": 1927, "bis": 1934.22, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1927, "label": "1927", "text": "Baubeginn" },
+          { "jahr": 1930.75, "label": "1930", "text": "Portalkran, 60 Meter hoch" },
+          { "jahr": 1933.0, "label": "1933", "text": "Trog im Oktober gefüllt" },
+          { "jahr": 1934.22, "label": "1934", "text": "Eröffnung am 21. März" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Kosten",
+      "headline": "Zwei Hebewerke",
+      "text": ["Den Neubau daneben bezahlt <em>vor allem der Bund</em>."],
+      "punkte": [
+        { "wert": "27,5 Mio.", "name": "Reichsmark", "zusatz": "Altbau, bis 1934" },
+        { "wert": "285 Mio.", "name": "Euro geplant", "zusatz": "Grundstein 2009" },
+        { "wert": "391 Mio.", "name": "Euro Bausumme", "zusatz": "Freigabe 2022" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Seit 2022",
+      "headline": "Ein Nachfolger daneben",
+      "text": ["Schiffe bis 110&nbsp;Meter Länge passen nicht in den alten Trog. Seit Oktober 2022 hebt sie ein <em>neues Hebewerk</em>. Das alte arbeitet weiter."],
+      "figur": { "fn": "nfZwei" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Ein Fahrstuhl für Schiffe seit 1934.", "frage": "Was hat es gekostet?", "figur": { "fn": "nfSchnitt" } },
+    "zeichnung": { "zahl": "4290", "aussage": "Tonnen Trog am Seil", "figur": { "fn": "nfQuer" } },
+    "antwort": { "kicker": "Was hat es gekostet?", "zahl": "27,5", "einheit": "Mio. Reichsmark", "antwort": "Gebaut <em>1927 bis 1934</em>.", "zusatz": "Der Nachfolger von 2022 kostet 391 Mio. Euro." }
+  },
+  "quellen": ["Wikipedia: Schiffshebewerk Niederfinow", "Wikipedia: Schiffshebewerk Niederfinow Nord", "Berliner Zeitung", "ingenieur.de", "Berliner Kurier", "Abruf 12/2026"],
+  "caption": [
+    "Seit 1934 hebt das Hebewerk Niederfinow Schiffe 36 Meter hoch, in einem Trog voller Wasser. 192 Betongewichte halten ihn in der Waage.",
+    "Der Bau kostete 27,5 Millionen Reichsmark. Seit 2022 steht daneben ein größerer Nachfolger, den vor allem der Bund bezahlt hat.",
+    "Warst du schon einmal am Hebewerk?"
+  ],
+  "hashtags": ["schiffshebewerkniederfinow", "niederfinow", "oderhavelkanal", "schiffshebewerk", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten des alten Hebewerks 27,5 Mio. Reichsmark", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow", "https://www.berliner-zeitung.de/article/grundstein-fuer-neues-schiffshebewerk-gelegt-in-fuenf-jahren-koennen-auch-groessere-schiffe-passieren-fahrstuhl-zur-ostsee-21793"] },
+    { "angabe": "Höhenunterschied 36 m", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow", "https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/"] },
+    { "angabe": "Wasserstraße Berlin–Stettin 1914 eröffnet, Geländesprung zunächst mit einer Schleusentreppe überwunden; Hebewerk seit 1934", "quellen": ["https://www.berliner-zeitung.de/article/grundstein-fuer-neues-schiffshebewerk-gelegt-in-fuenf-jahren-koennen-auch-groessere-schiffe-passieren-fahrstuhl-zur-ostsee-21793", "https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow"] },
+    { "angabe": "Trog mit Wasser 4290 t, 85 m lang, 12 m breit; 256 Stahlseile über Seilscheiben (3,50 m); 192 Gegengewichte aus Beton, die den Trog ausbalancieren", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow", "https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/"] },
+    { "angabe": "Bauzeit 1927–1934; Eröffnung 21. März 1934", "quellen": ["https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/", "https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow"] },
+    { "angabe": "Gründung bis rund 20 m unter Gelände, Druckluft-Senkkästen", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow", "https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/"], "hinweis": "Wikipedia: Ostpfeiler mit Druckluft, Westpfeiler ohne; daher „teils“" },
+    { "angabe": "14.000 t Stahl; 1,8 Mio. Nieten", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow", "https://www.berliner-zeitung.de/article/grundstein-fuer-neues-schiffshebewerk-gelegt-in-fuenf-jahren-koennen-auch-groessere-schiffe-passieren-fahrstuhl-zur-ostsee-21793", "https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/"], "hinweis": "Wikipedia nennt 1,8 bis 2 Mio. Nieten, Berliner Zeitung 1,8 Mio.; Stahl alle drei" },
+    { "angabe": "Fahrt des Trogs über 36 m dauert fünf Minuten", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Portalkran etwa 60 m hoch, im Herbst 1930 errichtet; Trog im Oktober 1933 mit Wasser gefüllt", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow", "https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/"], "hinweis": "60-m-Kran in beiden Quellen; Herbst 1930 und Oktober 1933 nur Wikipedia" },
+    { "angabe": "Neubau beim Grundstein 2009 mit 285 Mio. Euro veranschlagt", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow_Nord", "https://www.berliner-zeitung.de/article/grundstein-fuer-neues-schiffshebewerk-gelegt-in-fuenf-jahren-koennen-auch-groessere-schiffe-passieren-fahrstuhl-zur-ostsee-21793"] },
+    { "angabe": "Bausumme bis zur Verkehrsfreigabe 391,6 Mio. Euro (Bundesrechnungshof); getragen vorrangig vom Bund, Auftraggeber Bundesverkehrsministerium", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow_Nord", "https://www.berliner-kurier.de/article/irre-kostenexplosion-schiffshebewerk-niederfinow-bis-zu-100-millionen-euro-teurer-323008"], "hinweis": "Kurier: Gesamtkosten „wohl bei 391 Millionen Euro“, zugleich 520 Mio. Euro im Bundeshaushalt veranschlagt; aufs Blatt kommt 391 Mio. als Bausumme" },
+    { "angabe": "Moderne Binnenschiffe bis 110 m Länge passen nicht in den alten Trog; neues Hebewerk seit 4. Oktober 2022; altes weiter in Betrieb", "quellen": ["https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/", "https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow"] },
+    { "angabe": "Altes Hebewerk 94 m lang, rund 52 m über Gelände; neues 132 m lang, 54,6 m hoch (Zeichnung)", "quellen": ["https://de.wikipedia.org/wiki/Schiffshebewerk_Niederfinow", "https://www.ingenieur.de/technik/fachbereiche/bau/schiffshebewerk-niederfinow-blick-auf-eine-techniklegende/"], "hinweis": "nur für Proportionen der Zeichnung, ohne Maßzahl" }
+  ]
+}
