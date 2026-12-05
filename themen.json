@@ -56,7 +56,7 @@
   {"name": "Semperoper", "art": "Kulturbau", "region": "DACH"},
   {"name": "Pantheon in Rom", "art": "Antike", "region": "Europa"},
   {"name": "Taj Mahal", "art": "Grabmal", "region": "Welt"},
-  {"name": "Allianz Arena", "art": "Stadion", "region": "DACH"},
+  {"name": "Allianz Arena", "art": "Stadion", "region": "DACH", "post": "037-allianz-arena"},
   {"name": "Aachener Dom", "art": "Kirche", "region": "DACH"},
   {"name": "Forth Bridge", "art": "Brücke", "region": "Europa"},
   {"name": "Drei-Schluchten-Talsperre", "art": "Staudamm", "region": "Welt"},

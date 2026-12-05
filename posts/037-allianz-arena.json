@@ -1,0 +1,107 @@
+{
+  "nr": "037",
+  "titel": "Allianz Arena",
+  "zeichnungen": "allianzarena",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Fußballstadion im Norden von München",
+      "vorsatz": "rund",
+      "zahl": "340",
+      "headline": "Millionen Euro",
+      "aufhaenger": "Die Vereine bauen <em>auf Kredit</em>.",
+      "figur": { "fn": "aaAnsicht", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2001 · Die Abstimmung",
+      "headline": "München sagt Ja",
+      "text": ["Im Oktober 2001 stimmen 65,8&nbsp;Prozent beim Bürgerentscheid für ein neues Stadion in Fröttmaning. Gebaut wird es für <em>zwei Vereine</em>: FC&nbsp;Bayern und TSV&nbsp;1860."],
+      "figur": { "fn": "aaAnsicht", "beschriftung": "keine" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Hülle",
+      "headline": "Rund 2800 Luftkissen",
+      "text": ["Die Kissen bestehen aus 0,2&nbsp;Millimeter dünner Folie. Ventilatoren halten sie <em>unter Druck</em>, damit sie prall bleiben."],
+      "figur": { "fn": "aaKissen" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Leuchthülle",
+      "headline": "Rot, Blau oder Weiß",
+      "text": ["Anfangs leuchtet die Hülle rot für Bayern, blau für 1860 und weiß für Länderspiele. Seit 2015 leuchten <em>LED</em>."],
+      "punkte": [
+        { "wert": "258 m", "name": "lang", "zusatz": "" },
+        { "wert": "227 m", "name": "breit", "zusatz": "" },
+        { "wert": "50 m", "name": "hoch", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2001–2006 · Die Zeit",
+      "headline": "Zweieinhalb Jahre Bau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 2001.5,
+        "bis": 2006.7,
+        "phasen": [
+          { "von": 2002.8, "bis": 2005.41, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 2001.8, "label": "2001", "text": "Bürgerentscheid" },
+          { "jahr": 2002.8, "label": "2002", "text": "Baubeginn am 21. Oktober" },
+          { "jahr": 2005.41, "label": "2005", "text": "Eröffnung am 30. Mai" },
+          { "jahr": 2006.32, "label": "2006", "text": "1860 verkauft seine Hälfte" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Kredit, Miete, Allianz",
+      "text": ["Banken leihen das Geld. Die Miete der Vereine soll <em>den Kredit</em> tilgen."],
+      "punkte": [
+        { "wert": "340 Mio.", "name": "Euro Gesamtkosten", "zusatz": "" },
+        { "wert": "8,33 %", "name": "Aktien an Allianz", "zusatz": "Erlös tilgt Kredit" },
+        { "wert": "2014", "name": "schuldenfrei", "zusatz": "Jahre vor dem Plan" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Seit 2006",
+      "headline": "Ein Stadion, ein Verein",
+      "text": ["2006 kauft der FC&nbsp;Bayern dem TSV&nbsp;1860 <em>seine Hälfte</em> ab. Bis 2017 spielt 1860 noch in der Arena."],
+      "figur": { "fn": "aaAnsicht", "beschriftung": "keine" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Das Stadion in Fröttmaning seit 2005.", "frage": "Wer hat es bezahlt?", "figur": { "fn": "aaAnsicht" } },
+    "zeichnung": { "zahl": "0,2", "aussage": "Millimeter dünne Folie", "figur": { "fn": "aaKissen" } },
+    "antwort": { "vorsatz": "rund", "zahl": "340", "einheit": "Millionen Euro", "antwort": "Die Vereine, <em>auf Kredit</em>.", "zusatz": "Seit 2014 ist das Stadion schuldenfrei." }
+  },
+  "quellen": ["Wikipedia: Allianz Arena", "muenchen.de: Allianz Arena", "Sport1", "Baunetz Wissen", "Abruf 12/2026"],
+  "caption": [
+    "Die Allianz Arena kostete rund 340 Millionen Euro. Gebaut wurde sie auf Kredit, die Mieten der Vereine sollten ihn tilgen.",
+    "Ihre Hülle aus rund 2800 Luftkissen leuchtet nachts weithin. 2014 war das Stadion schuldenfrei, Jahre früher als geplant.",
+    "Kennst du jemanden, der dort jedes Heimspiel sieht?"
+  ],
+  "hashtags": ["allianzarena", "fussballarenamuenchen", "muenchen", "stadion", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Kosten rund 340 Mio. Euro (Wikipedia: Gesamtkosten inkl. Finanzierung 340 Mio., Baukosten rund 286 Mio.; muenchen.de: Baukosten 340 Mio.; Sport1: laut Verein 346 Mio.)", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena", "https://www.muenchen.de/sehenswuerdigkeiten/orte/131040.html", "https://www.sport1.de/news/fussball/bundesliga/2014/11/artikel_986486"], "hinweis": "Quellen nennen 340 bzw. 346 Mio.; daher „rund 340“" },
+    { "angabe": "Finanzierung als Projektfinanzierung über Banken (Eurohypo, Dresdner Bank u. a.); Stadiongesellschaft lieh rund 300 Mio.; Mieteinnahmen der Vereine für die Tilgung; Gesellschaft anfangs je zur Hälfte FC Bayern und TSV 1860", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena", "https://www.sport1.de/news/fussball/bundesliga/2014/11/artikel_986486"], "hinweis": "Kreditsumme nur Sport1, daher nicht im Post" },
+    { "angabe": "2014: Erlös aus 8,33 % der FC-Bayern-Aktien an die Allianz für die Tilgung; Stadion 2014 schuldenfrei, Jahre vor dem Plan", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena", "https://www.sport1.de/news/fussball/bundesliga/2014/11/artikel_986486"], "hinweis": "Wikipedia: Plan bis 2028; Sport1: 16 Jahre früher; daher nur „Jahre vor dem Plan“" },
+    { "angabe": "Bürgerentscheid am 21. Oktober 2001, 65,8 % Ja", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Rund 2800 Kissen aus 0,2 mm dünner ETFE-Folie; Ventilatoren halten sie unter Überdruck", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena", "https://www.baunetzwissen.de/fassade/objekte/sport-freizeit/allianz-arena-in-muenchen-70590", "https://www.muenchen.de/sehenswuerdigkeiten/orte/131040.html"], "hinweis": "Wikipedia 2784, Baunetz 2800 Kissen; daher „rund 2800“; Foliendicke in allen drei" },
+    { "angabe": "Beleuchtung rot (FC Bayern), blau (TSV 1860), weiß (Länderspiele); seit 2015 LED", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena", "https://www.baunetzwissen.de/fassade/objekte/sport-freizeit/allianz-arena-in-muenchen-70590"], "hinweis": "LED seit August 2015 nur Wikipedia" },
+    { "angabe": "258 m lang, 227 m breit, 50 m hoch", "quellen": ["https://www.muenchen.de/sehenswuerdigkeiten/orte/131040.html"], "hinweis": "nur eine Quelle (Stadtportal)" },
+    { "angabe": "Baubeginn 21. Oktober 2002; Eröffnung 30. Mai 2005", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena"], "hinweis": "nur eine Quelle; Bauzeit 2002–2005 laut Suchtreffern auch bei structurae, Seite nicht abrufbar" },
+    { "angabe": "2006 übernimmt die FC Bayern München AG die Anteile des TSV 1860; 1860 spielt bis 2017 in der Arena", "quellen": ["https://de.wikipedia.org/wiki/Allianz_Arena", "https://www.sport1.de/news/fussball/bundesliga/2014/11/artikel_986486"], "hinweis": "Kaufpreis (11 Mio.) nur Wikipedia, nicht im Post; 2017 nur Wikipedia" }
+  ]
+}
