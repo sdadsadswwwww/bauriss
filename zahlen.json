@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-05T06:24",
+  "stand": "2026-12-06T06:24",
   "konto": {
     "follower": 7,
-    "beitraege": 50
+    "beitraege": 53
   },
   "medien": [
     {
@@ -335,10 +335,10 @@
       "datum": "2026-11-27",
       "likes": 1,
       "kommentare": 0,
-      "reichweite": 4,
+      "reichweite": 5,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 5,
+      "aufrufe": 8,
       "interaktionen": 1
     },
     {
@@ -407,10 +407,10 @@
       "datum": "2026-11-30",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 4,
+      "reichweite": 5,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 11,
+      "aufrufe": 12,
       "interaktionen": 0
     },
     {
@@ -506,7 +506,31 @@
       "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 8,
+      "aufrufe": 9,
+      "interaktionen": 0
+    },
+    {
+      "post": "023-jungfraubahn",
+      "art": "reel",
+      "datum": "2026-12-05",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 24,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 28,
+      "interaktionen": 0
+    },
+    {
+      "post": "023-jungfraubahn",
+      "art": "carousel",
+      "datum": "2026-12-05",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 2,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 10,
       "interaktionen": 0
     }
   ]
