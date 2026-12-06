@@ -32,14 +32,12 @@ Stand 06.12.2026 04:21. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook 
 Ist die Reihe abgearbeitet, gilt wieder die Themenliste.
 <!-- ideen-pool ende -->
 
-Stand: 29.11.2026 (Wochenbericht)
+Stand: 06.12.2026 (Wochenbericht)
 
 Noch keine belastbaren Hinweise für die Themenwahl.
 
-- Grundlage: 16 Bauwerke (001 bis 016), 14 Reels und 16 Karussells, 7 Follower. Reichweite je Reel meist 92 bis 146 (Ausreißer 012 Sagrada Família: 14), je Karussell 2 bis 11.
-- Die Beobachtung vom 22.11.2026 (bekannte Wahrzeichen weniger Reichweite als Ingenieurbauten) hält nicht: 010 Neuschwanstein erreichte 126, 014 Olympiastadion 103. Nicht danach richten.
-- Deutschland gegen Ausland: kein Unterschied (Reels 010 bis 016 im Schnitt 110 gegen 105, ohne den Ausreißer 012).
-- Aufmacher Geld (ab 011 fast überall): Reichweite je Reel wie vorher (rund 105 gegen 108). Likes je Reel fielen von etwa 2 auf 0 bis 1; das fällt mit dem neuen Reel-Format ab 011 zusammen und lässt sich nicht dem Thema zuschreiben.
-- Geteilt wurden vor allem 005 Kölner Dom und 006 Elbphilharmonie (je 3), sonst höchstens 1; zu wenig für einen Hinweis.
+- Grundlage: 23 Bauwerke (001 bis 023), 7 Follower (unverändert seit 29.11.2026). Reichweite je Reel bis 019 meist 92 bis 146, danach 020 BER 19, 021 Reichstag 78, 022 Sydney Opera House 17, 023 Jungfraubahn 24 (023 erst 18 Stunden alt).
+- Der Einbruch der Reel-Reichweite folgt keinem Thema: hoch lagen Burj Khalifa, Ulmer Münster, Freiheitsstatue (je rund 108), niedrig BER, Oper Sydney, Jungfraubahn; Aufmacher, Land und Bauwerksart mischen sich. Ursache offen (Ausspielung, Video, Tageszeit); nicht der Themenwahl zuschreiben.
+- Mehr davon (schwach): Themen mit Geld-Streit und Herkunft des Geldes wie 021 Reichstag (Reparationen) hatten die meisten Teilungen (10 beim Reel); eine Einzelbeobachtung, nur beobachten.
 - Themen mit festem Tag: noch keines erschienen; das erste ist 07.12.2026 (Notre-Dame), Vergleich aktuell gegen zeitlos danach.
-- Bis auf Weiteres: Reihenfolge aus dem Ideen-Pool, danach die Themenliste; Bauwerksarten mischen.
+- Bis auf Weiteres: Reihenfolge aus dem Ideen-Pool, danach die Themenliste; Bauwerksarten und Länder mischen.
