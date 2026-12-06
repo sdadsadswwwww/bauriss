@@ -25,7 +25,7 @@
   {"name": "Tower Bridge", "art": "Brücke", "region": "Europa", "post": "036-tower-bridge"},
   {"name": "Empire State Building", "art": "Hochhaus", "region": "Welt", "post": "027-empire-state-building"},
   {"name": "Edertalsperre", "art": "Staudamm", "region": "DACH"},
-  {"name": "Brandenburger Tor", "art": "Denkmal", "region": "DACH"},
+  {"name": "Brandenburger Tor", "art": "Denkmal", "region": "DACH", "post": "040-brandenburger-tor"},
   {"name": "Viaduc de Millau", "art": "Brücke", "region": "Europa", "post": "032-viaduc-de-millau"},
   {"name": "Hoover-Staumauer", "art": "Staudamm", "region": "Welt", "post": "026-hoover-staumauer"},
   {"name": "Flughafen Berlin Brandenburg", "art": "Verkehrsbau", "region": "DACH", "post": "020-flughafen-ber"},

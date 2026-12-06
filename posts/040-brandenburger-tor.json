@@ -1,0 +1,103 @@
+{
+  "nr": "040",
+  "titel": "Brandenburger Tor",
+  "zeichnungen": "brandenburgertor",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Stadttor am Pariser Platz in Berlin",
+      "vorsatz": "rund",
+      "zahl": "111",
+      "headline": "Tausend Taler",
+      "aufhaenger": "Ein Prachttor in der <em>Zollmauer</em>.",
+      "figur": { "fn": "btAnsicht", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1788 · Der Auftrag",
+      "headline": "Ein Tor wie in Athen",
+      "text": ["König Friedrich Wilhelm&nbsp;II. lässt das alte Zolltor abreißen. Carl Gotthard Langhans baut das neue nach dem Vorbild der <em>Propyläen</em> in Athen."],
+      "figur": { "fn": "btAnsicht", "beschriftung": "hoehe" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Grundriss",
+      "headline": "Die Mitte gehört dem König",
+      "text": ["Fünf Durchfahrten, die mittlere ist breiter. Dort fahren die <em>königlichen Kutschen</em>, daneben die übrigen Gespanne."],
+      "figur": { "fn": "btGrundriss" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kniff",
+      "headline": "Eisen im Stein",
+      "text": ["Über den Säulen liegt kein Balken aus einem Stück. Keilsteine hängen an <em>eisernen Ankern</em>, ein Bogen darüber leitet die Last auf die Säulen."],
+      "figur": { "fn": "btArchitrav" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1791–1989 · Die Zeit",
+      "headline": "28 Jahre gesperrt",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1780,
+        "bis": 2000,
+        "phasen": [
+          { "von": 1789, "bis": 1791.6, "art": "bau" },
+          { "von": 1961.6, "bis": 1989.97, "art": "pause" }
+        ],
+        "marken": [
+          { "jahr": 1791.6, "label": "1791", "text": "Geöffnet, noch unfertig" },
+          { "jahr": 1806.8, "label": "1806", "text": "Quadriga nach Paris" },
+          { "jahr": 1961.6, "label": "1961", "text": "Mauerbau: Tor gesperrt" },
+          { "jahr": 1989.97, "label": "1989", "text": "Geöffnet am 22. Dezember" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Sponsoren zahlen die Sanierung",
+      "text": ["Bis 2002 saniert die Stiftung Denkmalschutz Berlin das Tor. Sponsoren zahlen und werben dafür auf der <em>Bauplane</em>."],
+      "punkte": [
+        { "wert": "8–12 Mio.", "name": "Mark veranschlagt", "zusatz": "" },
+        { "wert": "22", "name": "Monate Arbeit", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1945 · Die Quadriga",
+      "headline": "Ein Pferdekopf bleibt",
+      "text": ["Im Krieg wird die Quadriga zerstört. Die heutige entsteht 1958 nach einem Gipsabguss von 1942. Vom Original ist nur <em>ein Pferdekopf</em> erhalten."],
+      "figur": { "fn": "btAnsicht", "akzent": "quadriga" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Das Stadttor am Pariser Platz in Berlin.", "frage": "Was hat es gekostet?", "figur": { "fn": "btAnsicht" } },
+    "zeichnung": { "zahl": "28", "aussage": "Jahre lang gesperrt", "figur": { "fn": "btAnsicht" } },
+    "antwort": { "kicker": "Was hat es gekostet?", "vorsatz": "rund", "zahl": "111", "einheit": "Tausend Taler", "antwort": "Ein Prachttor für den <em>Zoll</em>.", "zusatz": "1791 wird es geöffnet, noch nicht ganz fertig." }
+  },
+  "quellen": ["Wikipedia: Brandenburger Tor", "Prietz: Das Brandenburger Tor in Berlin (Gesellschaft für Bautechnikgeschichte)", "berlin.de", "visitBerlin", "Berliner Zeitung", "Der Tagesspiegel", "MünzenWoche", "Abruf 12/2026"],
+  "caption": [
+    "Das Brandenburger Tor kostete rund 111.000 Taler. Carl Gotthard Langhans baute es ab 1789 als Tor in Berlins Zollmauer, nach dem Vorbild der Propyläen in Athen.",
+    "Ab 1961 sperrte die Mauer die Durchfahrt. Am 22. Dezember 1989 öffnete das Tor wieder, mehr als 100.000 Menschen waren dabei.",
+    "Kennst du jemanden, der damals dabei war?"
+  ],
+  "hashtags": ["brandenburgertor", "quadriga", "berlin", "stadttor", "baugeschichte", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten rund 111.000 Taler (Prietz: 111 000 Taler; MünzenWoche: 110,902 talers)", "quellen": ["https://gesellschaft.bautechnikgeschichte.org/wp-content/uploads/2016/03/prietz_bestandaufnahme-1-jahrestagung-der-gbtg_lowres.pdf", "https://muenzenwoche.de/was-auf-euro-muenzen-zu-sehen-ist-das-brandenburger-tor/"], "hinweis": "gerundet auf „rund 111 Tausend“; onlinereisefuehrer.de nennt abweichend 131.542 Taler, ohne Herkunft, nicht verwendet" },
+    { "angabe": "Tor in der Akzise- bzw. Zollmauer; 1788 altes Tor abgerissen, 1789 Neubau begonnen; am 6. August 1791 noch nicht ganz fertig geöffnet; mittlerer Gang für die königlichen Kutschen, daneben die übrigen Gespanne", "quellen": ["https://gesellschaft.bautechnikgeschichte.org/wp-content/uploads/2016/03/prietz_bestandaufnahme-1-jahrestagung-der-gbtg_lowres.pdf", "https://de.wikipedia.org/wiki/Brandenburger_Tor"], "hinweis": "Durchfahrten und Öffnung 1791 nur Prietz (Fachaufsatz); Wikipedia: fünf Durchfahrten, mittlere breiter" },
+    { "angabe": "Auftrag von Friedrich Wilhelm II.; Entwurf Carl Gotthard Langhans; Vorbild Propyläen der Akropolis in Athen", "quellen": ["https://de.wikipedia.org/wiki/Brandenburger_Tor", "https://gesellschaft.bautechnikgeschichte.org/wp-content/uploads/2016/03/prietz_bestandaufnahme-1-jahrestagung-der-gbtg_lowres.pdf", "https://www.visitberlin.de/de/brandenburger-tor"] },
+    { "angabe": "Höhe ohne Quadriga rund 20 m; Breite etwa 32,3 m; Keilsteinsturz, über schmiedeeiserne Anker an Segmentbögen gehängt, die auf die Säulen abtragen", "quellen": ["https://gesellschaft.bautechnikgeschichte.org/wp-content/uploads/2016/03/prietz_bestandaufnahme-1-jahrestagung-der-gbtg_lowres.pdf"], "hinweis": "nur eine Quelle (Fachaufsatz); berlinstadtservice nennt 26 m Höhe mit Quadriga und 65,5 m Breite mit Seitenbauten" },
+    { "angabe": "1806 Quadriga auf Weisung Napoleons nach Paris", "quellen": ["https://gesellschaft.bautechnikgeschichte.org/wp-content/uploads/2016/03/prietz_bestandaufnahme-1-jahrestagung-der-gbtg_lowres.pdf", "https://de.wikipedia.org/wiki/Brandenburger_Tor"] },
+    { "angabe": "Mauerbau 1961 (13. August): Tor im Sperrgebiet, Durchfahrt gesperrt; am 22. Dezember 1989 wieder geöffnet, mehr als 100.000 Menschen; 28 Jahre", "quellen": ["https://www.berlin.de/sehenswuerdigkeiten/3560266-3558930-brandenburger-tor.html", "https://www.visitberlin.de/de/brandenburger-tor", "https://de.wikipedia.org/wiki/Brandenburger_Tor"] },
+    { "angabe": "Sanierung durch die Stiftung Denkmalschutz Berlin, Kosten veranschlagt 8 bis 12 Mio. Mark (Tagesspiegel) bzw. rund 10 Mio. Mark (Berliner Zeitung), bezahlt von Sponsoren wie der Telekom, die auf der Bauplane werben", "quellen": ["https://www.tagesspiegel.de/berlin/brandenburger-tor-das-bauwerk-verschwindet-und-bleibt-trotzdem-sichtbar-723349.html", "https://www.berliner-zeitung.de/article/autos-und-busse-duerfen-aber-weiterhin-durchfahren-das-brandenburger-tor-wird-fuer-16-monate-verhuellt-496586"], "hinweis": "Spanne 8–12 Mio. Mark aufs Blatt, weil es Schätzungen sind" },
+    { "angabe": "22-monatige Restaurierung, wieder enthüllt am 3. Oktober 2002", "quellen": ["https://de.wikipedia.org/wiki/Brandenburger_Tor"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Quadriga 1945 zerstört; 1942 Gipsabguss; 1958 Nachbildung aufgestellt; vom Original nur ein Pferdekopf erhalten (Märkisches Museum)", "quellen": ["https://de.wikipedia.org/wiki/Brandenburger_Tor", "https://gesellschaft.bautechnikgeschichte.org/wp-content/uploads/2016/03/prietz_bestandaufnahme-1-jahrestagung-der-gbtg_lowres.pdf", "https://www.berlinstadtservice.de/xinh/Brandenburger_Tor_Geschichte.html"] }
+  ]
+}
