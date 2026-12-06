@@ -34,7 +34,7 @@
   {"name": "Sydney Opera House", "art": "Kulturbau", "region": "Welt", "post": "022-sydney-opera-house"},
   {"name": "Zeche Zollverein", "art": "Industriebau", "region": "DACH", "post": "041-zeche-zollverein"},
   {"name": "Stephansdom Wien", "art": "Kirche", "region": "DACH", "post": "043-stephansdom-wien"},
-  {"name": "Öresundbrücke", "art": "Brücke", "region": "Europa"},
+  {"name": "Öresundbrücke", "art": "Brücke", "region": "Europa", "post": "044-oeresundbruecke"},
   {"name": "Cheops-Pyramide", "art": "Antike", "region": "Welt"},
   {"name": "Völkerschlachtdenkmal", "art": "Denkmal", "region": "DACH", "post": "029-voelkerschlachtdenkmal"},
   {"name": "Rendsburger Hochbrücke", "art": "Brücke", "region": "DACH"},

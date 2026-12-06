@@ -1,0 +1,103 @@
+{
+  "nr": "044",
+  "titel": "Öresundbrücke",
+  "zeichnungen": "oeresund",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Zwischen Kopenhagen und Malmö",
+      "zahl": "14,8",
+      "headline": "Mrd. dän. Kronen",
+      "aufhaenger": "Die Maut zahlt <em>die Kredite</em> ab.",
+      "figur": { "fn": "obHochbruecke", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Tunnel, Insel, Brücke",
+      "headline": "16 Kilometer über den Sund",
+      "text": ["Von Kopenhagen führt ein Tunnel zur künstlichen Insel Peberholm. Von dort spannt sich die <em>Brücke</em> nach Schweden."],
+      "figur": { "fn": "obUebersicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Querschnitt",
+      "headline": "Oben Autos, unten Züge",
+      "text": ["Der Überbau ist doppelstöckig. Auf dem Träger liegt die Autobahn, darin fahren die Züge auf <em>zwei Gleisen</em>."],
+      "figur": { "fn": "obQuerschnitt" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Bau",
+      "headline": "Bauteile vom Land",
+      "text": ["Rund 90&nbsp;Prozent der Brücke entstehen als Großteile an Land. Ein Schwimmkran setzt sie ein, er hebt bis zu <em>8700&nbsp;Tonnen</em>."],
+      "figur": { "fn": "obKran" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Hochbrücke",
+      "headline": "Platz für Schiffe",
+      "text": ["Unter der Hochbrücke fahren Schiffe zwischen den beiden <em>Pylonen</em> hindurch."],
+      "punkte": [
+        { "wert": "490 m", "name": "Spannweite", "zusatz": "" },
+        { "wert": "1092 m", "name": "lange Hochbrücke", "zusatz": "" },
+        { "wert": "57 m", "name": "lichte Höhe", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1993–2050 · Die Zeit",
+      "headline": "Bezahlt bis 2050",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1990,
+        "bis": 2053,
+        "phasen": [
+          { "von": 1993.7, "bis": 2000.5, "art": "bau" },
+          { "von": 2000.5, "bis": 2050, "art": "schluss", "text": "Maut tilgt Kredite" }
+        ],
+        "marken": [
+          { "jahr": 1993.7, "label": "1993", "text": "Erster Spatenstich" },
+          { "jahr": 2000.5, "label": "2000", "text": "Eröffnung am 1. Juli" },
+          { "jahr": 2050, "label": "2050", "text": "Kredite getilgt" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Die Nutzer zahlen alles",
+      "text": ["Dänemark und Schweden bürgen. Die Kredite samt Zinsen zahlen <em>die Nutzer</em> ab."],
+      "punkte": [
+        { "wert": "1862 Mio.", "name": "Kronen Maut 2025", "zusatz": "" },
+        { "wert": "598 Mio.", "name": "Kronen Bahn 2025", "zusatz": "" },
+        { "wert": "3,6 Mrd.", "name": "Kronen Schulden", "zusatz": "Ende 2025" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Die Brücke zwischen Dänemark und Schweden.", "frage": "Wer hat sie bezahlt?", "figur": { "fn": "obHochbruecke" } },
+    "zeichnung": { "zahl": "490", "aussage": "Meter Spannweite", "figur": { "fn": "obHochbruecke" } },
+    "antwort": { "zahl": "14,8", "einheit": "Mrd. dänische Kronen", "antwort": "Die <em>Nutzer</em>, über die Maut.", "zusatz": "Bis spätestens 2050 sind die Kredite getilgt." }
+  },
+  "quellen": ["Wikipedia: Öresundbrücke", "Wikipedia: Öresundverbindung", "Sund & Bælt", "Øresundsbron", "The Local", "Abruf 12/2026"],
+  "caption": [
+    "Die Öresundbrücke kostete 14,8 Milliarden dänische Kronen, gerechnet in Preisen von 1990. Seit dem 1. Juli 2000 verbindet sie Kopenhagen mit Malmö.",
+    "Bezahlt wird sie allein von den Nutzern: Maut und Bahngebühren tilgen die Kredite bis spätestens 2050.",
+    "Kennst du jemanden, der über die Brücke pendelt?"
+  ],
+  "hashtags": ["oeresundbruecke", "oresundsbron", "kopenhagen", "bruecke", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten der Öresundbrücke 14,8 Mrd. DKK in Preisen von 1990", "quellen": ["https://sundogbaelt.dk/en/about-us/finance-economics/construction-costs/construction-costs-for-the-oresund-bridge-and-oresund-landwors/", "https://www.thelocal.se/20250618/oresund-bridge-between-denmark-and-sweden-is-most-expensive-in-world"], "hinweis": "Wikipedia nennt abweichend rund 1 Mrd. € für die Brücke und 2,8 Mrd. € für die ganze Verbindung; Blatt nennt die Angabe des staatlichen Eigentümers mit Preisstand in der Bildunterschrift" },
+    { "angabe": "Finanzierung über Kredite, von Dänemark und Schweden gesamtschuldnerisch garantiert; Baukosten samt Zinsen allein von den Nutzern (Autofahrer, Bahn) zurückgezahlt; Tilgung höchstens 50 Jahre ab Eröffnung 2000, also bis 2050", "quellen": ["https://sundogbaelt.dk/en/about-us/finance-economics/construction-costs/construction-costs-for-the-oresund-bridge-and-oresund-landwors/", "https://www.oresundsbron.com/en/about-oresundsbron/about-us/financing", "https://www.thelocal.se/20250618/oresund-bridge-between-denmark-and-sweden-is-most-expensive-in-world"] },
+    { "angabe": "2025: Maut der Autofahrer 1.862 Mio. DKK, Bahnentgelt 598 Mio. DKK; verzinsliche Nettoschuld Ende 2025 3,6 Mrd. DKK", "quellen": ["https://sundogbaelt.dk/en/about-us/finance-economics/construction-costs/construction-costs-for-the-oresund-bridge-and-oresund-landwors/"], "hinweis": "nur eine Quelle (Sund & Bælt, staatlicher Eigentümer)" },
+    { "angabe": "Verbindung 16 km: Tunnel 3510 m, Insel Peberholm 4055 m, westliche Rampe 3014 m, Hochbrücke 1092 m, östliche Rampe 3739 m; erster Spatenstich 16. September 1993; Eröffnung 1. Juli 2000", "quellen": ["https://de.wikipedia.org/wiki/%C3%96resundverbindung"], "hinweis": "nur eine Quelle; Eröffnung 2000 auch bei Sund & Bælt und The Local" },
+    { "angabe": "Spannweite 490 m; lichte Höhe 57 m; Überbau doppelstöckig, 11 m hoch, 30 m breit, oben vierspurige Autobahn, im Fachwerkträger zwei Gleise", "quellen": ["https://de.wikipedia.org/wiki/%C3%96resundbr%C3%BCcke", "https://de.wikipedia.org/wiki/%C3%96resundverbindung"], "hinweis": "nur Wikipedia; Pylonhöhe (206 m laut Wikipedia) nicht im Post" },
+    { "angabe": "Brücke zu rund 90 % aus an Land gefertigten Großfertigteilen; Schwimmkran Svanen mit 8700 t Hebekapazität", "quellen": ["https://de.wikipedia.org/wiki/%C3%96resundbr%C3%BCcke"], "hinweis": "nur eine Quelle" }
+  ]
+}

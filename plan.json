@@ -45,6 +45,7 @@
     { "datum": "2026-12-22", "post": "040-brandenburger-tor", "freigabe": true, "erstellt": "2026-12-06T05:15" },
     { "datum": "2026-12-23", "post": "041-zeche-zollverein", "freigabe": true, "erstellt": "2026-12-06T05:22" },
     { "datum": "2026-12-24", "post": "042-berliner-hauptbahnhof", "freigabe": true, "erstellt": "2026-12-06T05:27" },
-    { "datum": "2026-12-25", "post": "043-stephansdom-wien", "freigabe": true, "erstellt": "2026-12-06T05:32" }
+    { "datum": "2026-12-25", "post": "043-stephansdom-wien", "freigabe": true, "erstellt": "2026-12-06T05:32" },
+    { "datum": "2026-12-26", "post": "044-oeresundbruecke", "freigabe": true, "erstellt": "2026-12-06T05:36" }
   ]
 }
