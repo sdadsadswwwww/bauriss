@@ -1,0 +1,108 @@
+{
+  "nr": "042",
+  "titel": "Berliner Hauptbahnhof",
+  "zeichnungen": "hauptbahnhof",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Kreuzungsbahnhof in Berlin-Moabit",
+      "vorsatz": "rund",
+      "zahl": "1",
+      "headline": "Milliarde Euro",
+      "aufhaenger": "Geschätzt waren <em>700 Millionen</em>.",
+      "figur": { "fn": "hbAnsicht", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1992 · Das Pilzkonzept",
+      "headline": "Ein Bahnhof über Kreuz",
+      "text": ["Oben fahren die Züge von West nach Ost, 15&nbsp;Meter unter der Erde von Nord nach Süd. Wo sich beide Strecken <em>kreuzen</em>, entsteht der Bahnhof."],
+      "figur": { "fn": "hbSchnitt", "variante": "kreuz" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1999 · Das Wasser",
+      "headline": "Leck in der Baugrube",
+      "text": ["Die Baugruben sind rund 20&nbsp;Meter tief, das Grundwasser steht etwa drei Meter unter dem Gelände. 1999 dringt Wasser ein, die Eröffnung <em>verschiebt sich</em>."],
+      "figur": { "fn": "hbSchnitt", "variante": "wasser" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2005 · Die Bügel",
+      "headline": "Am Seil über das Dach",
+      "text": ["Die Hälften der Bügel entstehen senkrecht und werden dann über das Dach abgesenkt. Jede wiegt <em>1250&nbsp;Tonnen</em>."],
+      "figur": { "fn": "hbBuegel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1995–2006 · Die Zeit",
+      "headline": "Elf Jahre Bau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1991.5,
+        "bis": 2007,
+        "phasen": [
+          { "von": 1995, "bis": 2006.4, "art": "bau", "text": "elf Jahre" }
+        ],
+        "marken": [
+          { "jahr": 1992.45, "label": "1992", "text": "Bund billigt Pilzkonzept" },
+          { "jahr": 1995, "label": "1995", "text": "Baubeginn" },
+          { "jahr": 1998.7, "label": "1998", "text": "Grundsteinlegung" },
+          { "jahr": 2006.4, "label": "2006", "text": "Eröffnung am 26. Mai" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Heute",
+      "headline": "Umsteigen auf fünf Ebenen",
+      "text": ["54 Fahrtreppen und 38 Aufzüge verbinden die Gleise oben und unten."],
+      "punkte": [
+        { "wert": "300.000", "name": "Gäste am Tag", "zusatz": "rund" },
+        { "wert": "486.000", "name": "Zughalte im Jahr", "zusatz": "rund" },
+        { "wert": "46 m", "name": "hohe Bügel", "zusatz": "mit Büros der Bahn" }
+      ]
+    },
+    {
+      "typ": "balken",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Bund und Bahn teilen sich die Kosten",
+      "text": ["Sie zahlen nach festem Schlüssel. Am Ende kostet der Bahnhof <em>weit mehr</em> als geschätzt."],
+      "balken": [
+        { "wert": 700, "anzeige": "700 Mio. €", "name": "geschätzt", "zusatz": "" },
+        { "wert": 1100, "anzeige": "1–1,2 Mrd. €", "name": "am Ende", "zusatz": "je nach Quelle", "akzent": true }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Der Kreuzungsbahnhof in Berlin seit 2006.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "hbAnsicht" } },
+    "zeichnung": { "zahl": "321", "aussage": "Meter Glasdach", "figur": { "fn": "hbAnsicht" } },
+    "antwort": { "vorsatz": "rund", "zahl": "1", "einheit": "Milliarde Euro", "antwort": "Bund und <em>Bahn</em>.", "zusatz": "Geschätzt waren 700 Millionen Euro." }
+  },
+  "quellen": ["Wikipedia: Berlin Hauptbahnhof", "Deutsche Bahn", "derStandard", "Der Tagesspiegel", "Berliner Zeitung", "berlin.de", "wissen.de", "Abruf 12/2026"],
+  "caption": [
+    "Der Berliner Hauptbahnhof wurde am 26. Mai 2006 eröffnet, nach elf Jahren Bau. Geschätzt waren 700 Millionen Euro, am Ende nannte die Bahn rund eine Milliarde.",
+    "Oben fahren die Züge von West nach Ost, unten von Nord nach Süd.",
+    "Kennst du jemanden, der hier jeden Tag umsteigt?"
+  ],
+  "hashtags": ["berlinerhauptbahnhof", "berlinhbf", "berlin", "bahnhof", "ingenieurbau", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Gesamtbaukosten rund 1 Milliarde Euro (Bahn beziffert erstmals eine Milliarde; Berliner Zeitung: 1,2 Mrd., ohne Dementi der Bahn; Wikipedia: etwa eine Milliarde bzw. 1,2 Mrd. für den Abschnitt laut DB)", "quellen": ["https://www.derstandard.at/story/2726431/berliner-hauptbahnhof-kostete-eine-milliarde-euro", "https://www.tagesspiegel.de/berlin/teure-schonheit-hauptbahnhof-1434421.html", "https://www.berliner-zeitung.de/article/160376", "https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"], "hinweis": "Spanne 1 bis 1,2 Mrd. €, daher „rund 1“ auf dem Titel und „1–1,2 Mrd.“ im Balken" },
+    { "angabe": "Geschätzte Kosten 700 Mio. Euro (1997 Finanzierungsvereinbarung über 700 Mio. Euro)", "quellen": ["https://www.berlin.de/aktuell/ausgaben/2006/dezember/ereignisse/artikel.223559.php", "https://wissen.de/artikel/der-berliner-hauptbahnhof", "https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"] },
+    { "angabe": "Finanzierung: Vereinbarung zwischen Bund und Bahn, Kosten und Mehrkosten nach festem Schlüssel geteilt", "quellen": ["https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"], "hinweis": "nur eine Quelle; Anteile (Bund rund 0,5 Mrd.) nicht doppelt belegt, daher nicht im Post" },
+    { "angabe": "Stadtbahngleise zehn Meter über dem Straßenniveau, Nord-Süd-Gleise 15 m unter der Erde; Kreuzungsbahnhof", "quellen": ["https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/hintergrund/Berlin-Hauptbahnhof-Markantes-Eingangstor-zur-Stadt-8860186", "https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"] },
+    { "angabe": "1992 (15. Juni) stimmt der Bund dem Pilzkonzept zu", "quellen": ["https://www.berliner-zeitung.de/article/daten-und-fakten-1243795", "https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"], "hinweis": "Datum nur Berliner Zeitung" },
+    { "angabe": "Baugruben rund 20 m tief; Grundwasser rund drei Meter unter dem Gelände; Frühjahr 1999 Leck, Fertigstellungstermin verschoben", "quellen": ["https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Bügelbrücken 2005: Hälften senkrecht gebaut, über das Dach abgeschwenkt, je 1250 Tonnen", "quellen": ["https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Bügelbauten 46 m hoch, Büros der DB", "quellen": ["https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/hintergrund/Berlin-Hauptbahnhof-Markantes-Eingangstor-zur-Stadt-8860186", "https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"] },
+    { "angabe": "Glasdach über der Stadtbahn 321 m lang", "quellen": ["https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/hintergrund/Berlin-Hauptbahnhof-Markantes-Eingangstor-zur-Stadt-8860186", "https://wissen.de/artikel/der-berliner-hauptbahnhof", "https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"] },
+    { "angabe": "Baubeginn 1995 (Spreequerung), Grundstein am 9. September 1998, Eröffnung am 26. Mai 2006; elf Jahre Bauzeit", "quellen": ["https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof", "https://www.berlin.de/aktuell/ausgaben/2006/dezember/ereignisse/artikel.223559.php", "https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/aktuell/presseinformationen/Im-Herzen-der-Stadt-angekommen-Der-Hauptbahnhof-Berlin-wird-20--13884256"], "hinweis": "berlin.de nennt den 28. Mai als ersten Betriebstag; offizielle Eröffnung 26. Mai laut DB" },
+    { "angabe": "Zwei Gleisebenen und drei Verbindungsebenen; 54 Fahrtreppen, 38 Aufzüge; rund 300.000 Gäste täglich; rund 486.000 Zughalte im Jahr", "quellen": ["https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/hintergrund/Berlin-Hauptbahnhof-Markantes-Eingangstor-zur-Stadt-8860186", "https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/aktuell/presseinformationen/Im-Herzen-der-Stadt-angekommen-Der-Hauptbahnhof-Berlin-wird-20--13884256", "https://de.wikipedia.org/wiki/Berlin_Hauptbahnhof"], "hinweis": "Ebenen nur Wikipedia; Wikipedia nennt 329.000 Reisende täglich, daher „rund 300.000“ nach DB" }
+  ]
+}

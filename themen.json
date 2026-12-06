@@ -44,7 +44,7 @@
   {"name": "Schiffshebewerk Niederfinow", "art": "Kanal", "region": "DACH", "post": "035-schiffshebewerk-niederfinow"},
   {"name": "Sturmflutwehr Oosterschelde", "art": "Wasserbau", "region": "Europa", "post": "030-oosterscheldekering"},
   {"name": "Freiheitsstatue", "art": "Denkmal", "region": "Welt", "post": "019-freiheitsstatue"},
-  {"name": "Berliner Hauptbahnhof", "art": "Verkehrsbau", "region": "DACH"},
+  {"name": "Berliner Hauptbahnhof", "art": "Verkehrsbau", "region": "DACH", "post": "042-berliner-hauptbahnhof"},
   {"name": "Staumauer Grande Dixence", "art": "Staudamm", "region": "DACH", "post": "039-grande-dixence"},
   {"name": "Kuppel des Doms von Florenz", "art": "Kirche", "region": "Europa"},
   {"name": "Chinesische Mauer", "art": "Grenzanlage", "region": "Welt"},
