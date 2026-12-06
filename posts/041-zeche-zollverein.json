@@ -1,0 +1,111 @@
+{
+  "nr": "041",
+  "titel": "Zeche Zollverein",
+  "zeichnungen": "zollverein",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Steinkohlebergwerk in Essen, 1851–1986",
+      "zahl": "12",
+      "headline": "Tausend Tonnen",
+      "aufhaenger": "So viel fördert Schacht XII <em>am Tag</em>.",
+      "figur": { "fn": "zvBock", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1928–1932 · Der Neubau",
+      "headline": "Eine Zeche wie ein Fließband",
+      "text": ["Schacht XII übernimmt die Förderung von vier Anlagen mit elf Schächten. Die Abläufe sind weitgehend <em>automatisiert</em>, nach dem Vorbild der Fließbandfabrik."],
+      "figur": { "fn": "zvVierZuEins" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Architektur",
+      "headline": "„Schönste Zeche der Welt“",
+      "text": ["Fritz Schupp und Martin Kremmer gestalten die Anlage. Rote Ziegel im <em>Stahlfachwerk</em>, klare Formen: Ihr Stil wird richtungweisend für den Industriebau."],
+      "figur": { "fn": "zvFassade" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Förderturm",
+      "headline": "55 Meter Doppelbock",
+      "text": ["Das Gerüst von 1930 steht über einem rund 1000&nbsp;Meter tiefen Schacht. Es wird zum <em>Vorbild</em> für viele spätere Zentralförderanlagen."],
+      "figur": { "fn": "zvBock", "beschriftung": "schacht" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1851–1986 · Die Förderung",
+      "headline": "135 Jahre Kohle",
+      "text": ["Als letzte Essener Zeche schließt Zollverein <em>1986</em>."],
+      "punkte": [
+        { "wert": "240 Mio.", "name": "Tonnen Kohle", "zusatz": "insgesamt" },
+        { "wert": "8000", "name": "Bergleute", "zusatz": "bis zu, im Schichtwechsel" },
+        { "wert": "290", "name": "Zechen in Essen", "zusatz": "rund" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1851–2001 · Die Zeit",
+      "headline": "Zeche wird Welterbe",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1840,
+        "bis": 2010,
+        "phasen": [
+          { "von": 1928, "bis": 1932.1, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1851, "label": "1851", "text": "Förderung beginnt" },
+          { "jahr": 1932.1, "label": "1932", "text": "Schacht XII fördert" },
+          { "jahr": 1986.97, "label": "1986", "text": "Letzte Schicht" },
+          { "jahr": 2001.95, "label": "2001", "text": "UNESCO-Welterbe" }
+        ]
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "16. Dezember 1986 · Die Rettung",
+      "headline": "Geschützt vor dem Ende",
+      "text": ["Eine Woche vor der Stilllegung stellt das Land Schacht&nbsp;XII per Erlass unter <em>Denkmalschutz</em>. So entgeht die Anlage dem Abriss."],
+      "figur": { "fn": "zvBock", "akzent": true }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Das Land kauft Schacht XII",
+      "text": ["Das Land NRW kauft das Gelände von Schacht&nbsp;XII. Den Umbau zum Kulturort fördern <em>EU, Land und Stadt</em> Essen."],
+      "figur": { "fn": "zvWaesche" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Das Bergwerk in Essen, seit 2001 Welterbe.", "frage": "Wer hat sie gerettet?", "figur": { "fn": "zvBock" } },
+    "zeichnung": { "zahl": "55", "aussage": "Meter hoher Doppelbock", "figur": { "fn": "zvBock" } },
+    "antwort": { "kicker": "Wer hat sie gerettet?", "zahl": "1986", "einheit": "Denkmalschutz", "antwort": "Ein Erlass <em>vor dem Ende</em>.", "zusatz": "Eine Woche vor der letzten Schicht kommt der Schutz." }
+  },
+  "quellen": ["Wikipedia: Zeche Zollverein", "zollverein.de: Geschichte", "Stiftung Zollverein: Imagebroschüre", "ruhrgebiet-regionalkunde.de", "Abruf 12/2026"],
+  "caption": [
+    "Am 23. Dezember 1986 fuhren auf Zollverein zum letzten Mal Bergleute ein. Es war die letzte von rund 290 Zechen in Essen.",
+    "Schacht XII förderte nach 1932 an einem Tag 12.000 Tonnen Kohle. Seit 2001 ist die Anlage Welterbe.",
+    "Kennst du jemanden, der dort eingefahren ist?"
+  ],
+  "hashtags": ["zechezollverein", "zollverein", "essen", "zeche", "industriekultur", "ingenieurbau", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Schacht XII: Förderkapazität 12.000 Tonnen Kohle täglich nach 1932 (Broschüre: 12.000 t an nur einem Tag, so viel wie die Gründerschachtanlage 1851 in einem Jahr)", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/app/uploads/2018/02/UNESCO-Welterbe-Zollverein-Imagebroschüre-deutsch.pdf"], "hinweis": "zollverein.de nennt für die Zeit nach 1972 mehr als 23.000 t Rohkohle täglich; Blatt nennt nur den Stand ab 1932. Kein Geldbetrag doppelt belegt, daher Menge auf dem Titelblatt" },
+    { "angabe": "Neubau ab 1928 als Zentralförderanlage, weitgehend automatisiert nach dem Prinzip des Fordismus/der Fließbandproduktion; übernahm die Förderung von vier Anlagen mit elf Schächten; Förderbeginn 1. Februar 1932", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/ueber-zollverein/geschichte/"], "hinweis": "vier Anlagen mit elf Schächten nur Wikipedia" },
+    { "angabe": "Architekten Fritz Schupp und Martin Kremmer; galt als „schönste Zeche der Welt“; richtungweisend für den sachlich-funktionalen Industriebau; Backstein im Stahlfachwerk", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/app/uploads/2018/02/UNESCO-Welterbe-Zollverein-Imagebroschüre-deutsch.pdf"] },
+    { "angabe": "Doppelbock-Fördergerüst 1930 errichtet, Vorbild für viele spätere Zentralförderanlagen; 55 m hoch; Schacht XII rund 1000 m tief", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/ueber-zollverein/geschichte/"], "hinweis": "55 m nur zollverein.de bzw. Broschüre derselben Stiftung; Tiefe in beiden Quellen" },
+    { "angabe": "1851–1986 insgesamt 240 Mio. Tonnen Kohle; bis zu 8.000 Bergleute im Schichtwechsel", "quellen": ["https://www.zollverein.de/ueber-zollverein/geschichte/"], "hinweis": "nur eine Quelle (Betreiberin des Welterbes)" },
+    { "angabe": "Stilllegung am 23. Dezember 1986 als letzte von rund 290 Essener Zechen; 135 Jahre Bergbau", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/ueber-zollverein/geschichte/", "https://www.zollverein.de/app/uploads/2018/02/UNESCO-Welterbe-Zollverein-Imagebroschüre-deutsch.pdf"] },
+    { "angabe": "Förderbeginn 1851", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/ueber-zollverein/geschichte/"] },
+    { "angabe": "16. Dezember 1986: Ministererlass des Landes NRW stellt den Bereich um Schacht XII unter Denkmalschutz, Rettung vor dem Abriss", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/ueber-zollverein/geschichte/"] },
+    { "angabe": "14. Dezember 2001 UNESCO-Welterbe", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein"], "hinweis": "Jahr 2001 auch bei zollverein.de" },
+    { "angabe": "Land NRW kaufte nach 1986 das Gelände von Schacht XII der Ruhrkohle AG ab; Umbau unterstützt mit Mitteln der EU, des Landes NRW und der Stadt Essen", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "http://www.ruhrgebiet-regionalkunde.de/html/vertiefungsseiten/zeche_zollverein.php.html"], "hinweis": "Beträge widersprechen sich je nach Abgrenzung (62 Mio. € BauNetz, etwa 110 Mio. € Regionalkunde, 400 Mio. € öffentliche Gelder insgesamt laut stiftungen.org), daher kein Betrag auf dem Blatt; Kauf nur Wikipedia" },
+    { "angabe": "Rolltreppe führt auf die 24-Meter-Ebene der Kohlenwäsche", "quellen": ["https://de.wikipedia.org/wiki/Zeche_Zollverein", "https://www.zollverein.de/app/uploads/2018/02/UNESCO-Welterbe-Zollverein-Imagebroschüre-deutsch.pdf"], "hinweis": "Länge 55 bzw. 58 m, daher ohne Länge" }
+  ]
+}

@@ -32,7 +32,7 @@
   {"name": "Semmeringbahn", "art": "Bahn", "region": "DACH", "post": "031-semmeringbahn"},
   {"name": "Petersdom", "art": "Kirche", "region": "Europa"},
   {"name": "Sydney Opera House", "art": "Kulturbau", "region": "Welt", "post": "022-sydney-opera-house"},
-  {"name": "Zeche Zollverein", "art": "Industriebau", "region": "DACH"},
+  {"name": "Zeche Zollverein", "art": "Industriebau", "region": "DACH", "post": "041-zeche-zollverein"},
   {"name": "Stephansdom Wien", "art": "Kirche", "region": "DACH"},
   {"name": "Öresundbrücke", "art": "Brücke", "region": "Europa"},
   {"name": "Cheops-Pyramide", "art": "Antike", "region": "Welt"},
