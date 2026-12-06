@@ -1,0 +1,105 @@
+{
+  "nr": "043",
+  "titel": "Stephansdom Wien",
+  "zeichnungen": "stephansdom",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Kathedrale am Stephansplatz",
+      "zahl": "9",
+      "headline": "Bundesländer",
+      "aufhaenger": "Jedes spendet <em>ein Stück</em> Dom.",
+      "figur": { "fn": "sdAnsicht", "beschriftung": "titel", "hoehe": 500 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "12. April 1945 · Der Brand",
+      "headline": "Der Dachstuhl brennt ab",
+      "text": ["In der Nacht brennen der Dachstuhl aus Lärchenholz und der Glockenturm aus. Die alte <em>Pummerin</em> stürzt herab und zerbricht."],
+      "figur": { "fn": "sdAnsicht", "stand": "1945", "hoehe": 520 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1945–1950 · Das Dach",
+      "headline": "Stahl statt Lärchenholz",
+      "text": ["Der neue Dachstuhl ist eine rund 600&nbsp;Tonnen schwere <em>Stahlkonstruktion</em>. Darunter schützt eine Betondecke die Gewölbe."],
+      "figur": { "fn": "sdDach" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Jedes Land ein Stück Dom",
+      "text": ["Jedes Land übernimmt einen Teil. Das Dach zahlt <em>Wien</em> mit vielen Spendern."],
+      "punkte": [
+        { "wert": "Glocke", "name": "Oberösterreich", "zusatz": "" },
+        { "wert": "Fenster", "name": "Tirol", "zusatz": "" },
+        { "wert": "Boden", "name": "Niederösterreich", "zusatz": "" },
+        { "wert": "Dach", "name": "Wien", "zusatz": "mit vielen Spendern" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1951 · Die Glocke",
+      "headline": "Die neue Pummerin",
+      "text": ["Oberösterreich lässt sie in St.&nbsp;Florian gießen, aus den Resten der alten Glocken. Sie wiegt über <em>20&nbsp;Tonnen</em>."],
+      "figur": { "fn": "sdGlocke" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Spenden",
+      "headline": "Ziegel für den Steffl",
+      "text": ["Auch die Bevölkerung spendet, etwa bei der <em>Dachziegelaktion</em>."],
+      "punkte": [
+        { "wert": "1,7 Mio.", "name": "Schilling", "zusatz": "aus der Dachziegelaktion" },
+        { "wert": "250.000", "name": "Dachziegel", "zusatz": "rund, in zehn Farbtönen" },
+        { "wert": "7", "name": "Jahre Wiederaufbau", "zusatz": "1945 bis 1952" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1945–1952 · Die Zeit",
+      "headline": "Sieben Jahre Arbeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1944.6,
+        "bis": 1953,
+        "phasen": [
+          { "von": 1945.28, "bis": 1952.32, "art": "bau", "text": "sieben Jahre" }
+        ],
+        "marken": [
+          { "jahr": 1945.28, "label": "1945", "text": "Brand am 12. April" },
+          { "jahr": 1946.5, "label": "1946", "text": "Betondecke übers Langhaus" },
+          { "jahr": 1950.85, "label": "1950", "text": "Dach fertig" },
+          { "jahr": 1952.32, "label": "1952", "text": "Wiedereröffnung" }
+        ]
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Der Dom in Wien, 1945 ausgebrannt.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "sdAnsicht", "hoehe": 520 } },
+    "zeichnung": { "zahl": "136", "aussage": "Meter hoher Südturm", "figur": { "fn": "sdAnsicht", "akzent": "turm", "hoehe": 520 } },
+    "antwort": { "zahl": "9", "einheit": "Bundesländer", "antwort": "Jedes spendet <em>ein Stück</em>.", "zusatz": "Oberösterreich etwa die neue Pummerin." }
+  },
+  "quellen": ["Wikipedia: Stephansdom", "Land Niederösterreich (noe.gv.at)", "Tiroler Tageszeitung", "Austria-Forum: Pummerin", "stephanskirche.at", "Abruf 12/2026"],
+  "caption": [
+    "In der Nacht zum 12. April 1945 brannte der Dachstuhl des Stephansdoms ab, die alte Pummerin stürzte herab.",
+    "Alle neun Bundesländer spendeten für den Wiederaufbau, jedes ein Stück: Glocke, Fenster, Boden. 1952 wurde der Dom wiedereröffnet.",
+    "Kennst du jemanden, der die Pummerin schon gehört hat?"
+  ],
+  "hashtags": ["stephansdom", "steffl", "wien", "dom", "baugeschichte", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Alle neun Bundesländer trugen zum Wiederaufbau bei, jedes übernahm ein Teilvorhaben (Gedenktafel: Glocke Oberösterreich, Tor Steiermark, Steinboden Niederösterreich, Bänke Vorarlberg, Fenster Tirol, Kronleuchter Kärnten, Kommunionbank Burgenland, Tabernakel Salzburg, Dach Stadt Wien mit vielen hilfreichen Händen)", "quellen": ["https://de.wikipedia.org/wiki/Stephansdom", "https://www.noe.gv.at/noe/pressAnnouncement/getPdf/84234", "https://www.tt.com/artikel/30817370/symbol-fuer-den-wiederaufbau-die-neue-pummerin-wird-70"], "hinweis": "Zahl 9 und NÖ-Steinboden: noe.gv.at und Wikipedia; Glocke OÖ, Fenster Tirol, Dach Wien: TT und Wikipedia" },
+    { "angabe": "Nacht zum 12. April 1945: Dachstuhl aus Lärchenholz und Glockenturm brennen ab bzw. aus; alte Pummerin stürzt herab und zerbricht", "quellen": ["https://de.wikipedia.org/wiki/Stephansdom", "https://austria-forum.org/af/AustriaWiki/Pummerin"] },
+    { "angabe": "Neuer Dachstuhl: rund 600 t schwere Stahlkonstruktion; Betondecke über den Gewölben (1946 Langhaus, 1948 Chor); Dach im November 1950 fertig; rund 250.000 Dachziegel in zehn Farbtönen; Dach 37,5 m hoch über dem Langhaus", "quellen": ["https://de.wikipedia.org/wiki/Stephansdom"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Neue Pummerin 1951 in St. Florian gegossen, Geschenk Oberösterreichs, aus dem Material der alten Pummerin und weiterer zerstörter Glocken; 20.130 kg, 314 cm Durchmesser, 294 cm hoch", "quellen": ["https://austria-forum.org/af/AustriaWiki/Pummerin", "https://www.tt.com/artikel/30817370/symbol-fuer-den-wiederaufbau-die-neue-pummerin-wird-70"], "hinweis": "Gewicht und Maße nur Austria-Forum (AustriaWiki); „über 20 Tonnen“ gerundet" },
+    { "angabe": "Dachziegelaktion brachte 1,7 Millionen Schilling; Wiederaufbau in sieben Jahren", "quellen": ["https://www.noe.gv.at/noe/pressAnnouncement/getPdf/84234"], "hinweis": "nur eine Quelle (Land Niederösterreich, Behörde); Spenden der Bevölkerung auch bei Wikipedia" },
+    { "angabe": "Wiedereröffnung 1952 mit dem Einzug der neuen Pummerin (Weihe 26. April 1952)", "quellen": ["https://de.wikipedia.org/wiki/Stephansdom", "https://www.tt.com/artikel/30817370/symbol-fuer-den-wiederaufbau-die-neue-pummerin-wird-70"] },
+    { "angabe": "Südturm 136,4 m (136,44 m); 109 m lang; Heidentürme etwa 65 m", "quellen": ["https://de.wikipedia.org/wiki/Stephansdom", "https://www.stephanskirche.at/"], "hinweis": "Länge und Heidentürme nur Wikipedia" }
+  ]
+}
