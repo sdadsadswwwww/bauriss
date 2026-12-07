@@ -52,7 +52,7 @@
   {"name": "Landwasserviadukt", "art": "Brücke", "region": "DACH"},
   {"name": "Schloss Versailles", "art": "Schloss", "region": "Europa", "post": "045-schloss-versailles"},
   {"name": "Suezkanal", "art": "Kanal", "region": "Welt"},
-  {"name": "Stuttgarter Fernsehturm", "art": "Turm", "region": "DACH"},
+  {"name": "Stuttgarter Fernsehturm", "art": "Turm", "region": "DACH", "post": "048-stuttgarter-fernsehturm"},
   {"name": "Semperoper", "art": "Kulturbau", "region": "DACH", "post": "038-semperoper"},
   {"name": "Pantheon in Rom", "art": "Antike", "region": "Europa"},
   {"name": "Taj Mahal", "art": "Grabmal", "region": "Welt"},

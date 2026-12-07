@@ -1,0 +1,100 @@
+{
+  "nr": "048",
+  "titel": "Stuttgarter Fernsehturm",
+  "zeichnungen": "stuttgartturm",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Auf dem Hohen Bopser in Stuttgart",
+      "zahl": "4,2",
+      "headline": "Mio. Mark",
+      "aufhaenger": "Die <em>Besucher</em> zahlen ihn ab.",
+      "figur": { "fn": "stAnsicht", "beschriftung": "titel", "hoehe": 440 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1953 · Die Idee",
+      "headline": "Turm statt Gittermast",
+      "text": ["Der Süddeutsche Rundfunk plant einen abgespannten Stahlgittermast. Der Ingenieur Fritz Leonhardt schlägt einen Turm aus Beton vor, mit Café und <em>Aussicht</em>."],
+      "figur": { "fn": "stVergleich" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1954 · Das Fundament",
+      "headline": "Eine Platte im Boden",
+      "text": ["Der Schaft steht auf einer Platte mit 27&nbsp;m Durchmesser, 8&nbsp;m tief im Boden. Sie verteilt die Last und hält den Turm gegen den <em>Wind</em>."],
+      "figur": { "fn": "stFundament" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1954–1955 · Der Schaft",
+      "headline": "2,50 Meter am Tag",
+      "text": ["Mit einer Kletterschalung wächst der Schaft täglich um 2,50&nbsp;m. Er wird nach oben schlanker, von 10,80&nbsp;m auf <em>5&nbsp;m</em>."],
+      "figur": { "fn": "stAnsicht", "beschriftung": "schaft", "akzent": "schaft", "hoehe": 600 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "In 136 Metern · Der Korb",
+      "headline": "Café über der Stadt",
+      "text": ["Auf den Schaft kommt ein 23&nbsp;m hoher Korb. Darin liegen Technik, Küche, Café und die <em>Plattformen</em>."],
+      "figur": { "fn": "stAnsicht", "beschriftung": "korb", "akzent": "korb", "hoehe": 600 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1953–1965 · Die Zeit",
+      "headline": "Eineinhalb Jahre Bau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1952.5,
+        "bis": 1966.5,
+        "phasen": [
+          { "von": 1954.45, "bis": 1956.1, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1953.4, "label": "1953", "text": "Leonhardts Idee" },
+          { "jahr": 1954.45, "label": "1954", "text": "Erster Spatenstich" },
+          { "jahr": 1956.1, "label": "1956", "text": "Eröffnung am 5. Februar" },
+          { "jahr": 1965.95, "label": "1965", "text": "Erhöht auf 216,6 m" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Der Sender zahlt selbst",
+      "text": ["Die Stadt fürchtet ein Fiasko. Der SDR baut aus eigenen Mitteln, die <em>Eintrittsgelder</em> bringen das Geld zurück."],
+      "punkte": [
+        { "wert": "4,2 Mio.", "name": "Mark Baukosten", "zusatz": "" },
+        { "wert": "876.809", "name": "Besucher 1956", "zusatz": "im ersten Jahr" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Der erste Fernsehturm aus Stahlbeton.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "stAnsicht", "hoehe": 560 } },
+    "zeichnung": { "zahl": "2,50", "aussage": "Meter Wachstum am Tag", "figur": { "fn": "stAnsicht", "akzent": "schaft", "hoehe": 560 } },
+    "antwort": { "zahl": "4,2", "einheit": "Mio. Mark", "antwort": "Die <em>Besucher</em> zahlen ab.", "zusatz": "Der Sender baut ihn aus eigenen Mitteln." }
+  },
+  "quellen": ["Wikipedia: Stuttgarter Fernsehturm", "fernsehturm-stuttgart.de", "ingenieur.de", "VDE", "Stuttgarter Zeitung", "Abruf 12/2026"],
+  "caption": [
+    "Der Stuttgarter Fernsehturm kostete 4,2 Millionen Mark. Nach erfolglosen Verhandlungen mit der Stadt baute ihn der Süddeutsche Rundfunk aus eigenen Mitteln.",
+    "Die Eintrittsgelder holten das Geld nach wenigen Jahren wieder herein. Das Prinzip wurde weltweit kopiert.",
+    "Warst du schon oben?"
+  ],
+  "hashtags": ["stuttgarterfernsehturm", "fernsehturmstuttgart", "stuttgart", "fernsehturm", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten 4,2 Mio. Mark", "quellen": ["https://www.fernsehturm-stuttgart.de/en/origin-development", "https://www.ingenieur.de/technik/fachbereiche/bau/fernsehturm-stuttgart-der-erste-seiner-art-und-vorbild-fuer-viele/", "https://de.wikipedia.org/wiki/Stuttgarter_Fernsehturm"], "hinweis": "Wikipedia: Turm 4.019.712 DM, mit Nebengebäuden 4,29 Mio.; Stuttgarter Zeitung: rund 4 Mio." },
+    { "angabe": "SDR finanzierte den Turm aus eigenen Mitteln (Beschluss Mai 1954), nachdem der Gemeinderat ein finanzielles Fiasko fürchtete", "quellen": ["https://de.wikipedia.org/wiki/Stuttgarter_Fernsehturm", "https://www.fernsehturm-stuttgart.de/en/origin-development"] },
+    { "angabe": "Baukosten durch Eintrittsgelder nach wenigen Jahren wieder eingespielt", "quellen": ["https://www.ingenieur.de/technik/fachbereiche/bau/fernsehturm-stuttgart-der-erste-seiner-art-und-vorbild-fuer-viele/", "https://www.stuttgarter-zeitung.de/panorama/stuttgart-fernsehturm-daten-fakten-baden-wuerttemberg-mhsd-78972016.html", "https://de.wikipedia.org/wiki/Stuttgarter_Fernsehturm"], "hinweis": "Wikipedia: Pacht 6,6 Mio. Mark in zehn Jahren, Rundfunkgebühren nicht gebraucht; die englische Seite des Betreibers schreibt abweichend, die Kosten seien in fünf Jahren über Rundfunkgebühren eingespielt worden" },
+    { "angabe": "Erster Fernsehturm aus Stahlbeton; Vorbild weltweit (Frankfurt, Dortmund, Johannesburg, Wuhan)", "quellen": ["https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/fernsehturm-stuttgart", "https://www.stuttgarter-zeitung.de/panorama/stuttgart-fernsehturm-daten-fakten-baden-wuerttemberg-mhsd-78972016.html", "https://www.fernsehturm-stuttgart.de/en/origin-development"] },
+    { "angabe": "Geplant war ein rund 200 m hoher, abgespannter Stahlgittermast; Leonhardt schlug Betonturm mit Aussichtsplattform und Café vor", "quellen": ["https://de.wikipedia.org/wiki/Stuttgarter_Fernsehturm", "https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/fernsehturm-stuttgart"] },
+    { "angabe": "Fundament 8 m tief, Kegelstumpf auf Platte mit 27 m Durchmesser; verteilt Lasten und wirkt gegen Kippmomente aus Wind", "quellen": ["https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/fernsehturm-stuttgart", "https://www.ingenieur.de/technik/fachbereiche/bau/fernsehturm-stuttgart-der-erste-seiner-art-und-vorbild-fuer-viele/"], "hinweis": "Wikipedia: Grube 8,4 m tief, 30 m Durchmesser" },
+    { "angabe": "Schaft verjüngt sich von 10,80 m auf 5 m; Turmkorb in 136 m Höhe, 23 m hoch; Korb mit Technikräumen, Küche, Café und Plattformen", "quellen": ["https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/fernsehturm-stuttgart", "https://www.ingenieur.de/technik/fachbereiche/bau/fernsehturm-stuttgart-der-erste-seiner-art-und-vorbild-fuer-viele/"], "hinweis": "Maße nur VDE" },
+    { "angabe": "Kletterschalung, Schaft wuchs täglich um 2,50 m; erster Spatenstich 10. Juni 1954; Eröffnung 5. Februar 1956; 1956 876.809 Besucher; 1965 Erhöhung von 211,96 auf 216,61 m", "quellen": ["https://de.wikipedia.org/wiki/Stuttgarter_Fernsehturm"], "hinweis": "nur Wikipedia; Eröffnung 5.2.1956 auch beim Betreiber und bei ingenieur.de, Höhe 216,6 m auch Stuttgarter Zeitung" }
+  ]
+}
