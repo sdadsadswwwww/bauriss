@@ -1,0 +1,103 @@
+{
+  "nr": "046",
+  "titel": "Lötschberg-Basistunnel",
+  "zeichnungen": "loetschberg",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Von Frutigen nach Raron",
+      "zahl": "4,3",
+      "headline": "Mrd. Franken",
+      "aufhaenger": "Die <em>Lastwagen</em> zahlen mit.",
+      "figur": { "fn": "lbSchnitt", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Warum ein Basistunnel?",
+      "headline": "411 Meter tiefer",
+      "text": ["Sein höchster Punkt liegt 411&nbsp;m tiefer als der des alten Tunnels von 1913. Die Bahn zwischen Spiez und Brig wird rund <em>10&nbsp;km</em> kürzer."],
+      "figur": { "fn": "lbSchnitt", "alt": true, "beschriftung": "hoehe" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Zwei Röhren",
+      "headline": "Nur zum Teil zweispurig",
+      "text": ["Aus Kostengründen wird ab 1996 in Etappen gebaut. Nur rund <em>40&nbsp;Prozent</em> des Tunnels sind zweispurig befahrbar."],
+      "figur": { "fn": "lbRoehren" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1999–2005 · Der Ausbruch",
+      "headline": "88 Kilometer Stollen",
+      "text": ["Mit Sprengungen und Bohrmaschinen entstehen Röhren und Zugänge. Fünf Menschen <em>sterben</em> beim Ausbruch."],
+      "punkte": [
+        { "wert": "88,1 km", "name": "Röhren und Stollen", "zusatz": "" },
+        { "wert": "34,6 km", "name": "von Portal zu Portal", "zusatz": "" },
+        { "wert": "104", "name": "Querschläge", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1994–2007 · Die Zeit",
+      "headline": "13 Jahre bis zum Zug",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1993,
+        "bis": 2009,
+        "phasen": [
+          { "von": 1994.3, "bis": 2007.45, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1994.3, "label": "1994", "text": "Erster Spatenstich" },
+          { "jahr": 1998.9, "label": "1998", "text": "Volk sagt Ja zum Fonds" },
+          { "jahr": 2005.2, "label": "2005", "text": "Durchschlag" },
+          { "jahr": 2007.45, "label": "2007", "text": "In Betrieb im Juni" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Ein Fonds für die Bahn",
+      "text": ["Gezahlt wird aus dem FinöV-Fonds. Ihn speisen die <em>Schwerverkehrsabgabe</em>, Treibstoffzoll und Mehrwertsteuer."],
+      "punkte": [
+        { "wert": "4,3 Mrd.", "name": "Franken Baukosten", "zusatz": "Preisbasis 1998" },
+        { "wert": "63,5 %", "name": "Ja zum Fonds 1998", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Bis 2035 · Der Ausbau",
+      "headline": "Die zweite Röhre wird fertig",
+      "text": ["Bis Dezember 2035 soll der Tunnel ganz zweispurig werden. Das Parlament stellt dafür <em>2,06&nbsp;Milliarden</em> Franken bereit."],
+      "figur": { "fn": "lbRoehren", "akzent": "ausbau" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Der Bahntunnel unter den Berner Alpen.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "lbSchnitt" } },
+    "zeichnung": { "zahl": "34,6", "aussage": "Kilometer durch den Berg", "figur": { "fn": "lbSchnitt" } },
+    "antwort": { "zahl": "4,3", "einheit": "Mrd. Franken", "antwort": "Auch die <em>Lastwagen</em>.", "zusatz": "Ein Fonds aus Lkw-Abgabe, Treibstoffzoll und Steuern." }
+  },
+  "quellen": ["Wikipedia: Lötschberg-Basistunnel", "swissinfo.ch", "Swissvotes", "Eidgenössische Finanzkontrolle", "Abruf 12/2026"],
+  "caption": [
+    "Der Lötschberg-Basistunnel führt auf 34,6 Kilometern von Frutigen nach Raron. Seit Juni 2007 fahren Züge hindurch, gekostet hat er rund 4,3 Milliarden Franken.",
+    "Bezahlt wurde aus einem Fonds, dem das Volk 1998 zustimmte. Einen großen Teil tragen die Lastwagen über ihre Abgabe.",
+    "Bist du schon durchgefahren?"
+  ],
+  "hashtags": ["loetschbergbasistunnel", "loetschberg", "wallis", "tunnel", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Kosten rund 4,3 Mrd. Franken (Endkosten 4,3025 Mrd., Preisbasis 1998); ursprünglich 3,2 Mrd.", "quellen": ["https://de.wikipedia.org/wiki/L%C3%B6tschberg-Basistunnel", "https://www.swissinfo.ch/eng/loetschberg-base-tunnel-officially-opens/5949638"], "hinweis": "swissinfo: SFr4.3 billion laut AlpTransit; andere Zählweise (heutige Preise mit Zinsen und MWST) 5,3 Mrd. laut verkehrsrundschau.de, nicht im Post" },
+    { "angabe": "Bezahlt aus dem FinöV-Fonds, gespeist aus Schwerverkehrsabgabe (LSVA), Treibstoffzoll bzw. Mineralölsteuer und Mehrwertsteuer; Volksabstimmung 29. November 1998 mit 63,5 % Ja", "quellen": ["https://de.wikipedia.org/wiki/L%C3%B6tschberg-Basistunnel", "https://swissvotes.ch/vote/445.00/kurzbeschreibung-de.pdf"] },
+    { "angabe": "34,6 km von Portal zu Portal, Frutigen–Raron; Inbetriebnahme Juni 2007", "quellen": ["https://de.wikipedia.org/wiki/L%C3%B6tschberg-Basistunnel", "https://www.swissinfo.ch/eng/loetschberg-base-tunnel-officially-opens/5949638"] },
+    { "angabe": "nur rund 40 % zweispurig befahrbar; Ausbau bis Dezember 2035, Parlament stellt der BLS Netz AG 2,06 Mrd. Franken bereit", "quellen": ["https://www.efk.admin.ch/wp-content/uploads/publikationen/berichte/sicherheit_und_umwelt/verkehr_und_umwelt/25730/25730_wik-d.pdf", "https://de.wikipedia.org/wiki/L%C3%B6tschberg-Basistunnel"], "hinweis": "2,06 Mrd. nur bei der Eidgenössischen Finanzkontrolle (Behörde)" },
+    { "angabe": "1996 aus finanziellen Gründen Bau in Etappen beschlossen; Weströhre ≈1 km ausgebaut, ≈6 km nicht ausgebrochen, ≈14 km Rohbau, ≈14 km ausgebaut; Röhren 40 m auseinander, 104 Querschläge", "quellen": ["https://de.wikipedia.org/wiki/L%C3%B6tschberg-Basistunnel"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Höchster Punkt 828,2 m ü. M., 411 m tiefer als beim Lötschbergtunnel von 1913; Portale 776,5 m (Frutigen) und 654,2 m (Raron); Strecke Spiez–Brig rund 10 km kürzer", "quellen": ["https://de.wikipedia.org/wiki/L%C3%B6tschberg-Basistunnel"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Gesamtlänge 88,1 km inklusive Zugangstunneln; fünf Tote bei den Ausbruchsarbeiten; erster Spatenstich 12. April 1994; erste Sprengung im Fahrtunnel 5. Juli 1999; Durchschlag 15. März 2005; Inbetriebnahme 16. Juni 2007", "quellen": ["https://de.wikipedia.org/wiki/L%C3%B6tschberg-Basistunnel"], "hinweis": "nur eine Quelle" }
+  ]
+}
