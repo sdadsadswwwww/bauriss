@@ -19,7 +19,7 @@
   {"name": "Ulmer Münster", "art": "Kirche", "region": "DACH", "post": "018-ulmer-muenster"},
   {"name": "Speicherstadt Hamburg", "art": "Industriebau", "region": "DACH", "post": "024-speicherstadt-hamburg"},
   {"name": "Kolosseum", "art": "Antike", "region": "Europa"},
-  {"name": "Panamakanal", "art": "Kanal", "region": "Welt"},
+  {"name": "Panamakanal", "art": "Kanal", "region": "Welt", "post": "049-panamakanal"},
   {"name": "Reichstagsgebäude mit Kuppel", "art": "Regierungsbau", "region": "DACH", "post": "021-reichstagsgebaeude"},
   {"name": "Jungfraubahn", "art": "Bahn", "region": "DACH", "post": "023-jungfraubahn"},
   {"name": "Tower Bridge", "art": "Brücke", "region": "Europa", "post": "036-tower-bridge"},

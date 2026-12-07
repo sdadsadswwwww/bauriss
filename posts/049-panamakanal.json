@@ -1,0 +1,107 @@
+{
+  "nr": "049",
+  "titel": "Panamakanal",
+  "zeichnungen": "panamakanal",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Zwischen Atlantik und Pazifik",
+      "vorsatz": "über",
+      "zahl": "350",
+      "headline": "Mio. Dollar",
+      "aufhaenger": "Bezahlt haben die <em>USA</em>.",
+      "figur": { "fn": "pkSchnitt", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1881–1889 · Der erste Versuch",
+      "headline": "Frankreich scheitert",
+      "text": ["Eine französische Gesellschaft will einen Kanal ohne Schleusen, auf Höhe des Meeres. Ende 1888 ist sie <em>zahlungsunfähig</em>."],
+      "figur": { "fn": "pkSchnitt", "stand": "frankreich", "beschriftung": "frankreich" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1904–1914 · Der Plan der USA",
+      "headline": "Eine Treppe aus Wasser",
+      "text": ["Die USA bauen mit Schleusen. Sie heben die Schiffe 26&nbsp;m hoch auf einen <em>Stausee</em> und senken sie am anderen Ende wieder ab."],
+      "figur": { "fn": "pkSchnitt", "beschriftung": "schleusen" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Durchstich",
+      "headline": "Quer durch die Berge",
+      "text": ["Rund 13&nbsp;km führt der Kanal durch die Wasserscheide. Bagger graben in Stufen, Züge fahren den <em>Aushub</em> ab."],
+      "figur": { "fn": "pkDurchstich" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1881–1914 · Die Toten",
+      "headline": "Bezahlt mit Leben",
+      "text": ["Gelbfieber, Malaria und Unfälle töten Arbeiter beim französischen und beim amerikanischen Bau. Genaue Zahlen gibt es <em>nicht</em>."],
+      "punkte": [
+        { "wert": "25.000", "name": "Tote, mindestens", "zusatz": "je nach Quelle bis 28.000" },
+        { "wert": "5.609", "name": "Tote beim US-Bau", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Die USA zahlen",
+      "text": ["1902 kaufen die USA die französischen Anlagen und bauen den Kanal <em>fertig</em>."],
+      "punkte": [
+        { "wert": "350 Mio.", "name": "Dollar, mindestens", "zusatz": "Angaben bis 386 Mio." },
+        { "wert": "40 Mio.", "name": "Dollar an Frankreich", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1881–1999 · Die Zeit",
+      "headline": "85 Jahre später zurück",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1875,
+        "bis": 2005,
+        "phasen": [
+          { "von": 1881, "bis": 1888.9, "art": "bau" },
+          { "von": 1904.4, "bis": 1914.6, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1881, "label": "1881", "text": "Frankreich beginnt" },
+          { "jahr": 1888.9, "label": "1888", "text": "Gesellschaft pleite" },
+          { "jahr": 1904.4, "label": "1904", "text": "Die USA bauen weiter" },
+          { "jahr": 1914.6, "label": "1914", "text": "Eröffnung am 15. August" },
+          { "jahr": 1977, "label": "1977", "text": "Vertrag über die Rückgabe" },
+          { "jahr": 1999.99, "label": "1999", "text": "Panama übernimmt" }
+        ]
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Der Kanal zwischen Atlantik und Pazifik.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "pkSchnitt" } },
+    "zeichnung": { "zahl": "26", "aussage": "Meter hoch per Schleuse", "figur": { "fn": "pkSchnitt" } },
+    "antwort": { "vorsatz": "über", "zahl": "350", "einheit": "Mio. US-Dollar", "antwort": "Die <em>USA</em>.", "zusatz": "Seit dem 31. Dezember 1999 gehört er Panama." }
+  },
+  "quellen": ["Wikipedia: Panamakanal", "PBS NewsHour", "HISTORY", "ENR", "Abruf 12/2026"],
+  "caption": [
+    "Am 31. Dezember 1999 übergaben die USA den Panamakanal an Panama. Gebaut hatten sie ihn bis 1914 für über 350 Millionen Dollar, nach dem Scheitern eines französischen Versuchs.",
+    "Der Bau kostete mindestens 25.000 Arbeiter das Leben.",
+    "Bist du schon einmal durchgefahren?"
+  ],
+  "hashtags": ["panamakanal", "panamacanal", "panama", "kanal", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten der USA über 350 Mio. US-Dollar (Quellen: mehr als 350, 375 bzw. 386 Mio.)", "quellen": ["https://de.wikipedia.org/wiki/Panamakanal", "https://www.pbs.org/newshour/world/panama-canal-helped-make-u-s-world-power", "https://www.history.com/topics/landmarks/panama-canal"], "hinweis": "Quellen weichen ab, daher „über 350“ und Spanne bis 386 Mio." },
+    { "angabe": "Gebaut und bezahlt von den USA; 1902 Kauf der französischen Anlagen für 40 Mio. US-Dollar", "quellen": ["https://de.wikipedia.org/wiki/Panamakanal", "https://www.enr.com/articles/62215-combatting-disease-and-delays-to-build-the-panama-canal", "https://www.history.com/topics/landmarks/panama-canal"], "hinweis": "Kauf durch Beschluss des Kongresses (ENR), teuerstes Bauprojekt der US-Geschichte bis dahin (HISTORY)" },
+    { "angabe": "Übergabe an Panama am 31. Dezember 1999; Vertrag Carter–Torrijos 1977", "quellen": ["https://de.wikipedia.org/wiki/Panamakanal", "https://www.history.com/topics/landmarks/panama-canal"] },
+    { "angabe": "5.609 Tote beim Bau der USA (Unfälle und Krankheiten)", "quellen": ["https://de.wikipedia.org/wiki/Panamakanal", "https://www.enr.com/articles/62215-combatting-disease-and-delays-to-build-the-panama-canal"] },
+    { "angabe": "Insgesamt mindestens 25.000 Tote; Wikipedia rund 28.000; französische Phase 22.000 durch Gelbfieber, Malaria und Sprengungen", "quellen": ["https://www.history.com/articles/panama-canal-construction-dangers", "https://de.wikipedia.org/wiki/Panamakanal", "https://www.pbs.org/newshour/world/panama-canal-helped-make-u-s-world-power"], "hinweis": "PBS: 27.000; Zahlen unsicher, daher „mindestens 25.000“ mit Spanne" },
+    { "angabe": "Französischer Versuch ab 1881 als schleusenloser Kanal; Zahlungsunfähigkeit der Gesellschaft am 15. Dezember 1888", "quellen": ["https://de.wikipedia.org/wiki/Panamakanal"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Schleusen heben auf den Gatúnsee, 25,9 m (85 Fuß) über dem Meer; Gaillard-Durchstich rund 13 km durch die Wasserscheide; Eröffnung 15. August 1914; US-Bau ab 1904", "quellen": ["https://de.wikipedia.org/wiki/Panamakanal", "https://www.history.com/topics/landmarks/panama-canal"], "hinweis": "26 m gerundet; 13 km und Hub nur Wikipedia" },
+    { "angabe": "Aushub mit Dampfbaggern auf Gleisen in mehreren Ebenen des Durchstichs abgefahren", "quellen": ["https://www.enr.com/articles/62215-combatting-disease-and-delays-to-build-the-panama-canal", "https://www.pbs.org/newshour/world/panama-canal-helped-make-u-s-world-power"], "hinweis": "Stufen nur ENR; PBS: Bildunterschrift zu Dampfbaggern und Zwillingsgleisen" }
+  ]
+}
