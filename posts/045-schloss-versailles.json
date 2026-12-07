@@ -1,0 +1,106 @@
+{
+  "nr": "045",
+  "titel": "Schloss Versailles",
+  "zeichnungen": "versailles",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Das Schloss des Sonnenkönigs",
+      "zahl": "36",
+      "headline": "Tausend Arbeiter",
+      "aufhaenger": "Bezahlt aus der <em>Staatskasse</em>.",
+      "figur": { "fn": "vsGrundriss", "beschriftung": "titel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1623–1634 · Der Anfang",
+      "headline": "Ein kleines Jagdhaus",
+      "text": ["Ludwig XIII. lässt 1623 ein Jagdhaus bauen und ab 1631 zum Jagdschloss erweitern. Es bildet bis heute den <em>Kern</em> der Anlage."],
+      "figur": { "fn": "vsGrundriss", "akzent": "kern", "beschriftung": "kern" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1678–1684 · Der Ausbau",
+      "headline": "Ein Saal voller Spiegel",
+      "text": ["Ludwig XIV. lässt das alte Schloss nicht abreißen, sondern ummanteln. Ab 1678 baut Mansart im ersten Stock die <em>Spiegelgalerie</em>."],
+      "figur": { "fn": "vsGalerie" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1678 · Die Flügel",
+      "headline": "Platz für den Hof",
+      "text": ["1677 bestimmt der König Versailles zum Regierungssitz. Zwei lange Flügel entstehen, ab Mai 1682 zieht der <em>Hof</em> ein."],
+      "figur": { "fn": "vsGrundriss", "akzent": "fluegel", "beschriftung": "fluegel" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1789 · Die Bewohner",
+      "headline": "Wohnen beim König",
+      "text": ["Hofleute wohnen in Wohnungen oder kleinen Kammern. Viele Räume bleiben <em>kalt</em>."],
+      "punkte": [
+        { "wert": "288", "name": "Wohnungen", "zusatz": "" },
+        { "wert": "1252", "name": "heizbare Räume", "zusatz": "" },
+        { "wert": "600", "name": "Räume ohne Kamin", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1623–1789 · Die Zeit",
+      "headline": "Fast 50 Jahre Ausbau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1615,
+        "bis": 1795,
+        "phasen": [
+          { "von": 1623, "bis": 1634, "art": "bau" },
+          { "von": 1661, "bis": 1710, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1623, "label": "1623", "text": "Jagdhaus Ludwigs XIII." },
+          { "jahr": 1661, "label": "1661", "text": "Ludwig XIV. baut aus" },
+          { "jahr": 1682, "label": "1682", "text": "Der Hof zieht ein" },
+          { "jahr": 1710, "label": "1710", "text": "Schlosskapelle fertig" },
+          { "jahr": 1789, "label": "1789", "text": "Der König muss gehen" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Die Quellen streiten",
+      "text": ["Bezahlt wird aus der <em>Staatskasse</em>. Wie viel, hängt davon ab, was man mitzählt."],
+      "punkte": [
+        { "wert": "25 Mio.", "name": "Livres", "zusatz": "nur Bau und Gärten" },
+        { "wert": "300 Mio.", "name": "Livres", "zusatz": "mit Mobiliar und Unterhalt" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Das Schloss des Sonnenkönigs Ludwig XIV.", "frage": "Wer hat es bezahlt?", "figur": { "fn": "vsGrundriss" } },
+    "zeichnung": { "zahl": "570", "aussage": "Meter Gartenfassade", "figur": { "fn": "vsGrundriss", "akzent": "fluegel" } },
+    "antwort": { "zahl": "300", "vorsatz": "bis", "einheit": "Mio. Livres", "antwort": "Die <em>Staatskasse</em>.", "zusatz": "Je nach Quelle kostet es 25 bis 300 Millionen Livres." }
+  },
+  "quellen": ["Wikipedia: Schloss Versailles", "chateauversailles.fr", "herodote.net", "MoneyMuseum", "Abruf 12/2026"],
+  "caption": [
+    "1623 ließ Ludwig XIII. in Versailles ein kleines Jagdhaus bauen. Sein Sohn Ludwig XIV. baute es ab 1661 zur Residenz aus, 1685 arbeiteten bis zu 36.000 Menschen daran.",
+    "Bezahlt wurde aus der Staatskasse. Was es kostete, ist strittig: Je nach Quelle 25 bis 300 Millionen Livres.",
+    "Warst du schon einmal dort?"
+  ],
+  "hashtags": ["schlossversailles", "chateaudeversailles", "versailles", "schloss", "baugeschichte", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "1685 bis zu 36.000 Arbeiter an Versailles", "quellen": ["https://de.wikipedia.org/wiki/Schloss_Versailles", "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682", "https://www.herodote.net/histoire/synthese.php?ID=1845"], "hinweis": "Wikipedia: nach Angaben eines Zeitgenossen 36.000; Schloss: über 36.000 an den Projekten und Nebenbauten; Hérodote: höchstens 36.000" },
+    { "angabe": "Bezahlt aus dem Staatshaushalt (laufende Einnahmen, keine Schulden für Versailles); Ludwig erhielt nach dem Frieden von Nimwegen 15 Mio. Livres für seine Bauten aus einem Haushalt von etwa 110 Mio.", "quellen": ["https://www.moneymuseum.com/en/moneymuseum/archive/versailles-a-case-of-squandering-346", "https://de.wikipedia.org/wiki/Schloss_Versailles"], "hinweis": "„aus der Staatskasse“ zusammengefasst; Beträge aus dem Haushalt nicht im Post" },
+    { "angabe": "Kosten je nach Quelle 25 bis 300 Mio. Livres: 25 Mio. für das ganze Bauprojekt samt Gärten (MoneyMuseum); bis zum Tod des Sonnenkönigs sollen 300 Mio. in Schlösser, Park, Ausstattung und Unterhalt geflossen sein (Wikipedia)", "quellen": ["https://www.moneymuseum.com/en/moneymuseum/archive/versailles-a-case-of-squandering-346", "https://de.wikipedia.org/wiki/Schloss_Versailles"], "hinweis": "Quellen widersprechen sich, daher nur als Spanne mit Zählweise; eine dritte Angabe (81 Mio. für Erdarbeiten, Gärten und Schloss, pariszigzag.fr) liegt dazwischen" },
+    { "angabe": "1623 Jagdhaus Ludwigs XIII., 1631–1634 Erweiterung zum dreiflügeligen Jagdschloss, das bis heute den Kern um den Marmorhof bildet; ab 1661 Ausbau unter Ludwig XIV.; 1668 Ummantelung durch Le Vau statt Abriss", "quellen": ["https://de.wikipedia.org/wiki/Schloss_Versailles"], "hinweis": "nur eine Quelle" },
+    { "angabe": "1677 Bestimmung zum Regierungssitz; Umzug des Hofs ab 5. Mai 1682; 1678–1684 Spiegelgalerie durch Hardouin-Mansart; Südflügel ab 1678, Nordflügel ab 1685", "quellen": ["https://de.wikipedia.org/wiki/Schloss_Versailles", "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682"], "hinweis": "Umzug 1682 und Nordflügel 1685 in beiden Quellen" },
+    { "angabe": "Schlosskapelle 1699–1710", "quellen": ["https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682", "https://de.wikipedia.org/wiki/Schloss_Versailles"], "hinweis": "Wikipedia: Baubeginn 1699, Mansart starb 1708, de Cotte vollendete" },
+    { "angabe": "1789: 288 Wohnungen, 1.252 heizbare Räume, 600 Räume ohne Kamin; Königsfamilie musste Versailles am 6. Oktober 1789 verlassen", "quellen": ["https://de.wikipedia.org/wiki/Schloss_Versailles"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Gartenfassade 570 m breit; Spiegelgalerie fast 75 m lang", "quellen": ["https://de.wikipedia.org/wiki/Schloss_Versailles"], "hinweis": "nur eine Quelle" }
+  ]
+}
