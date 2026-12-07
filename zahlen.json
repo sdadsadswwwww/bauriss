@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-06T06:24",
+  "stand": "2026-12-07T06:38",
   "konto": {
     "follower": 7,
-    "beitraege": 53
+    "beitraege": 56
   },
   "medien": [
     {
@@ -491,10 +491,10 @@
       "datum": "2026-12-04",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 17,
+      "reichweite": 18,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 21,
+      "aufrufe": 22,
       "interaktionen": 0
     },
     {
@@ -515,11 +515,11 @@
       "datum": "2026-12-05",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 24,
+      "reichweite": 29,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 28,
-      "interaktionen": 0
+      "geteilt": 6,
+      "aufrufe": 40,
+      "interaktionen": 6
     },
     {
       "post": "023-jungfraubahn",
@@ -532,6 +532,30 @@
       "geteilt": 0,
       "aufrufe": 10,
       "interaktionen": 0
+    },
+    {
+      "post": "024-speicherstadt-hamburg",
+      "art": "reel",
+      "datum": "2026-12-06",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 104,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 114,
+      "interaktionen": 0
+    },
+    {
+      "post": "024-speicherstadt-hamburg",
+      "art": "carousel",
+      "datum": "2026-12-06",
+      "likes": 2,
+      "kommentare": 1,
+      "reichweite": 2,
+      "gespeichert": 0,
+      "geteilt": 7,
+      "aufrufe": 4,
+      "interaktionen": 10
     }
   ]
 }
