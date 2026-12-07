@@ -3,19 +3,11 @@
 <!-- ideen-pool anfang: wird von ideen.py geschrieben, nicht von Hand ändern -->
 ## Reihenfolge aus dem Ideen-Pool
 
-Stand 06.12.2026 04:21. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
+Stand 07.12.2026 04:21. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
 
 **Feste Tage** (an diesem Tag dieses Thema):
 
-- 22.12.2026: **Brandenburger Tor**. Seit 1989 wieder offen: Was das Tor gekostet hat und wer es baute
-- 23.12.2026: **Zeche Zollverein**. 40 Jahre nach der letzten Schicht: vom Bergwerk zum Welterbe
 - 31.12.2026: **Panamakanal**. 1999 an Panama übergeben: Was der Bau gekostet hat, an Geld und an Menschenleben
-
-**Als Nächstes, in dieser Reihenfolge** (für freie Tage ohne festes Thema):
-
-1. **Berliner Hauptbahnhof**: Europas größter Kreuzungsbahnhof mitten in Berlin: Was hat er gekostet, und wer hat bezahlt?
-2. **Stephansdom Wien**: Nach dem Brand von 1945 wieder aufgebaut: Wie haben die Bundesländer den Wiederaufbau des Doms getragen?
-3. **Öresundbrücke**: Brücke, Insel und Tunnel zwischen Dänemark und Schweden: Was hat die Verbindung gekostet, und wie zahlt die Maut sie ab?
 
 **Jetzt nicht nehmen** (auch nicht, wenn die Liste sie vorschlägt):
 
