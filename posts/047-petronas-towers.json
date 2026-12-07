@@ -1,0 +1,112 @@
+{
+  "nr": "047",
+  "titel": "Petronas Towers",
+  "zeichnungen": "petronas",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Zwillingstürme in Kuala Lumpur",
+      "zahl": "1,6",
+      "headline": "Mrd. US-Dollar",
+      "aufhaenger": "Der <em>Ölkonzern</em> zahlt mit.",
+      "figur": { "fn": "ptAnsicht", "beschriftung": "titel", "hoehe": 440 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1991 · Der Plan",
+      "headline": "Wo früher Pferde liefen",
+      "text": ["Die Türme stehen auf dem Gelände der alten Pferderennbahn. Das letzte Rennen läuft 1992. Petronas will hier eine neue <em>Zentrale</em>."],
+      "figur": { "fn": "ptAnsicht", "hoehe": 560 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kniff",
+      "headline": "Beton statt Stahl",
+      "text": ["Stahl ist in Malaysia knapp, Importe sind teuer. Viele Teile entstehen deshalb aus Stahlbeton. Die Türme werden <em>doppelt so schwer</em>."],
+      "figur": { "fn": "ptGrundriss" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1993 · Der Grund",
+      "headline": "104 Pfähle im Boden",
+      "text": ["Der Baugrund ist schwierig. Unter jedem Turm stecken 104 Betonpfähle, die längsten über <em>100&nbsp;Meter</em>."],
+      "figur": { "fn": "ptFundament" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Ab 1994 · Der Wettlauf",
+      "headline": "Zwei Teams, zwei Türme",
+      "text": ["Jedes Team baut einen Turm, beide arbeiten um die Wette. Eine Etage dauert <em>vier Tage</em>."],
+      "punkte": [
+        { "wert": "452 m", "name": "hoch bis zur Spitze", "zusatz": "" },
+        { "wert": "88", "name": "Stockwerke", "zusatz": "" },
+        { "wert": "73,5 m", "name": "lange Spitzen", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "41. und 42. Stock · Die Brücke",
+      "headline": "Ein Steg zwischen den Türmen",
+      "text": ["Eine 58,4&nbsp;m lange Brücke verbindet die Türme. Sie liegt auf <em>Kugellagern</em>, damit sie die Bewegung der Türme mitmacht."],
+      "figur": { "fn": "ptAnsicht", "akzent": "bruecke", "beschriftung": "bruecke", "hoehe": 500 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1993–2004 · Die Zeit",
+      "headline": "Sechs Jahre Bau",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1992,
+        "bis": 2005,
+        "phasen": [
+          { "von": 1993.2, "bis": 1998.9, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1993.2, "label": "1993", "text": "Aushub beginnt" },
+          { "jahr": 1994.3, "label": "1994", "text": "Die Türme wachsen" },
+          { "jahr": 1998, "label": "1998", "text": "Höchste Gebäude der Welt" },
+          { "jahr": 1999.6, "label": "1999", "text": "Eröffnung im August" },
+          { "jahr": 2004, "label": "2004", "text": "Taipei 101 ist höher" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Staat, Investoren, Ölkonzern",
+      "text": ["Bauherr ist ein Konsortium aus Staat, privaten Investoren und dem staatlichen <em>Ölkonzern</em> Petronas."],
+      "punkte": [
+        { "wert": "1,6 Mrd.", "name": "US-Dollar Baukosten", "zusatz": "" },
+        { "wert": "49,5 %", "name": "Anteil von Petronas", "zusatz": "am Gesamtprojekt" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Die Zwillingstürme von Kuala Lumpur.", "frage": "Wer hat sie bezahlt?", "figur": { "fn": "ptAnsicht", "hoehe": 560 } },
+    "zeichnung": { "zahl": "452", "aussage": "Meter bis zur Spitze", "figur": { "fn": "ptAnsicht", "akzent": "bruecke", "hoehe": 560 } },
+    "antwort": { "zahl": "1,6", "einheit": "Mrd. US-Dollar", "antwort": "Auch der <em>Ölkonzern</em>.", "zusatz": "Petronas baut mit Staat und privaten Investoren." }
+  },
+  "quellen": ["Wikipedia: Petronas Towers", "EBSCO Research Starters", "Designing Buildings Wiki", "Abruf 12/2026"],
+  "caption": [
+    "Die Petronas Towers in Kuala Lumpur kosteten rund 1,6 Milliarden US-Dollar. Bis 2004 galten sie als die höchsten Gebäude der Welt.",
+    "Bauherr war ein Konsortium aus Staat, privaten Investoren und dem Ölkonzern Petronas. Zwei Teams bauten die Türme um die Wette.",
+    "Kennst du jemanden, der schon oben war?"
+  ],
+  "hashtags": ["petronastowers", "petronastwintowers", "kualalumpur", "wolkenkratzer", "ingenieurbau", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Baukosten 1,6 Mrd. US-Dollar", "quellen": ["https://de.wikipedia.org/wiki/Petronas_Towers", "https://www.ebsco.com/research-starters/architecture/petronas-twin-towers-open"], "hinweis": "Wikipedia stützt sich auf die Seite des Betreibers; Designing Buildings nennt einmal 1,6 und einmal 5,6 Mrd., nicht verwendet" },
+    { "angabe": "Bauherr: Konsortium aus privaten Investoren, malaysischer Regierung und dem staatlichen Ölkonzern Petronas; Petronas mit 49,5 % beteiligt", "quellen": ["https://designingbuildings.co.uk/wiki/Petronas_Twin_Towers", "https://www.ebsco.com/research-starters/architecture/petronas-twin-towers-open", "https://de.wikipedia.org/wiki/Petronas_Towers"], "hinweis": "49,5 % nur bei EBSCO (Nachschlagewerk); Wikipedia: von Petronas gebaut" },
+    { "angabe": "Höhe 452 m, 88 Stockwerke; 1998 bis 2004 (Taipei 101) höchste Gebäude der Welt", "quellen": ["https://de.wikipedia.org/wiki/Petronas_Towers", "https://www.ebsco.com/research-starters/architecture/petronas-twin-towers-open", "https://designingbuildings.co.uk/wiki/Petronas_Twin_Towers"], "hinweis": "EBSCO: 1.483 Fuß; Wikipedia: in vielen Ranglisten" },
+    { "angabe": "Stahl in Malaysia knapp, Importe teuer, daher Stahlbeton; Gewicht verdoppelt", "quellen": ["https://de.wikipedia.org/wiki/Petronas_Towers", "https://www.ebsco.com/research-starters/architecture/petronas-twin-towers-open"] },
+    { "angabe": "104 Pfähle, 60 bis 114 bzw. 115 m lang; Gründung bis 120 m tief", "quellen": ["https://de.wikipedia.org/wiki/Petronas_Towers", "https://designingbuildings.co.uk/wiki/Petronas_Twin_Towers", "https://www.ebsco.com/research-starters/architecture/petronas-twin-towers-open"], "hinweis": "Längen weichen ab, daher „über 100 Meter“" },
+    { "angabe": "Gelände der alten Pferderennbahn (Selangor Turf Club), letztes Rennen August 1992; Petronas-Chef wollte eine Konzernzentrale", "quellen": ["https://www.ebsco.com/research-starters/architecture/petronas-twin-towers-open"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Aushub ab März 1993; oberirdischer Bau ab April 1994; zwei Teams im Wettlauf, ein Turm je Team; eine Etage in vier Tagen; Bau dauerte sechs Jahre; Eröffnung August 1999", "quellen": ["https://de.wikipedia.org/wiki/Petronas_Towers", "https://www.ebsco.com/research-starters/architecture/petronas-twin-towers-open"], "hinweis": "Wettlauf und vier Tage je Etage nur Wikipedia; Eröffnung: Wikipedia 31.8., EBSCO 28.8.1999, daher nur Monat" },
+    { "angabe": "Brücke im 41./42. Stock in 172 m Höhe, 58,4 m lang, auf Kugellagern; Spitzen je 73,5 m", "quellen": ["https://de.wikipedia.org/wiki/Petronas_Towers", "https://designingbuildings.co.uk/wiki/Petronas_Twin_Towers"], "hinweis": "Stockwerke der Brücke auch bei EBSCO; Höhe, Länge, Lager und Spitzen nur Wikipedia" }
+  ]
+}

@@ -63,7 +63,7 @@
   {"name": "Wiener Riesenrad", "art": "Turm", "region": "DACH"},
   {"name": "Humboldt Forum (Berliner Schloss)", "art": "Schloss", "region": "DACH"},
   {"name": "Notre-Dame de Paris", "art": "Kirche", "region": "Europa", "post": "025-notre-dame-de-paris"},
-  {"name": "Petronas Towers", "art": "Hochhaus", "region": "Welt"},
+  {"name": "Petronas Towers", "art": "Hochhaus", "region": "Welt", "post": "047-petronas-towers"},
   {"name": "Köhlbrandbrücke", "art": "Brücke", "region": "DACH"},
   {"name": "Lötschberg-Basistunnel", "art": "Tunnel", "region": "DACH", "post": "046-loetschberg-basistunnel"},
   {"name": "Parlamentspalast Bukarest", "art": "Regierungsbau", "region": "Europa"},
