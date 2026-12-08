@@ -1,0 +1,102 @@
+{
+  "nr": "054",
+  "titel": "Alhambra",
+  "zeichnungen": "alhambra",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Burg und Paläste über Granada",
+      "zahl": "254",
+      "headline": "Jahre Nasriden",
+      "aufhaenger": "Sultan um Sultan baut <em>weiter</em>.",
+      "figur": { "fn": "alGrundriss" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1238 · Der Anfang",
+      "headline": "Ein Sultan auf dem Hügel",
+      "text": ["Muhammad&nbsp;I., Gründer der Nasriden, macht Granada 1238 zu seinem Sitz. Er befestigt die Alcazaba und leitet Wasser vom Fluss <em>Darro</em> herauf."],
+      "figur": { "fn": "alGrundriss", "akzent": "alcazaba" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1333–1391 · Die Blüte",
+      "headline": "Das meiste unter zwei Sultanen",
+      "text": ["Unter Yusuf&nbsp;I. und Muhammad&nbsp;V. entsteht das meiste, was heute berühmt ist: der Löwenhof, das Tor der Gerechtigkeit, der <em>Comares-Saal</em>."],
+      "figur": { "fn": "alGrundriss", "akzent": "palaeste" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Löwenhof",
+      "headline": "Zwölf Löwen um eine Schale",
+      "text": ["Im Löwenhof steht ein Brunnen aus Marmor: zwölf steinerne Löwen um eine zwölfeckige Schale. Aus den Löwen sprang einst <em>Wasser</em>."],
+      "figur": { "fn": "alBrunnen" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Anlage",
+      "headline": "Eine Stadt auf dem Hügel",
+      "text": ["Hinter den Mauern liegen Festung, Paläste und ein <em>Viertel</em> für Beamte."],
+      "punkte": [
+        { "wert": "740 m", "name": "Länge", "zusatz": "bis 220 m breit" },
+        { "wert": "30", "name": "Türme", "zusatz": "auf über einer Meile Mauer" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1238–1870 · Die Zeit",
+      "headline": "Wechselnde Herren",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1220,
+        "bis": 1890,
+        "phasen": [
+          { "von": 1238, "bis": 1492, "art": "bau", "text": "Nasriden" }
+        ],
+        "marken": [
+          { "jahr": 1238, "label": "1238", "text": "Muhammad I. zieht ein" },
+          { "jahr": 1492, "label": "1492", "text": "Übergabe am 2. Januar" },
+          { "jahr": 1812, "label": "1812", "text": "Franzosen sprengen Türme" },
+          { "jahr": 1870, "label": "1870", "text": "Nationaldenkmal" }
+        ]
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1526 · Die Pointe",
+      "headline": "Ein Kaiser baut mitten hinein",
+      "text": ["Karl&nbsp;V. lässt einen Teil abreißen und setzt einen Palast der Renaissance in die Anlage. Fertig wird er <em>nie</em>."],
+      "figur": { "fn": "alGrundriss", "akzent": "karl" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Burg und Paläste der Nasriden in Granada.", "frage": "Wer hat sie gebaut?", "figur": { "fn": "alGrundriss" } },
+    "zeichnung": { "zahl": "740", "aussage": "Meter lang auf dem Hügel", "figur": { "fn": "alGrundriss" } },
+    "antwort": { "kicker": "Wer hat gebaut?", "zahl": "254", "einheit": "Jahre Nasriden", "antwort": "Sultan um <em>Sultan</em>.", "zusatz": "1492 geht sie an die Katholischen Könige." }
+  },
+  "quellen": ["Wikipedia: Alhambra", "HISTORY: Alhambra", "Patronato de la Alhambra", "Abruf 12/2026"],
+  "caption": [
+    "Ab 1238 bauten die Sultane der Nasriden die Alhambra über Granada aus. Das meiste, was heute berühmt ist, entstand unter Yusuf I. und Muhammad V.",
+    "Am 2. Januar 1492 übergab der letzte Sultan die Festung an die Katholischen Könige.",
+    "Warst du schon im Löwenhof?"
+  ],
+  "hashtags": ["alhambra", "loewenhof", "granada", "burg", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Nasriden von 1238 bis 1492 (254 Jahre, nachgerechnet): 1238 Muhammad I. nach Granada, Beginn des Baus; 1492 Ende der Herrschaft", "quellen": ["https://de.wikipedia.org/wiki/Alhambra", "https://www.history.com/articles/alhambra", "https://www.alhambra-patronato.es/en/discover/history"], "hinweis": "254 aus den beiden Jahreszahlen errechnet; keine Baukosten gefunden" },
+    { "angabe": "Nicht ein Herrscher, sondern aufeinanderfolgende Nasridenherrscher bauten die Alhambra", "quellen": ["https://www.history.com/articles/alhambra", "https://www.alhambra-patronato.es/en/discover/history"] },
+    { "angabe": "Muhammad I. befestigt die Alcazaba und leitet Wasser vom Darro herauf", "quellen": ["https://www.history.com/articles/alhambra", "https://de.wikipedia.org/wiki/Alhambra"], "hinweis": "Wasser vom Darro nur HISTORY" },
+    { "angabe": "Blüte unter Yusuf I. (1333–1354) und Muhammad V.; Löwenhof, Tor der Gerechtigkeit, Comares-Saal von ihnen", "quellen": ["https://www.history.com/articles/alhambra", "https://www.alhambra-patronato.es/en/discover/history", "https://de.wikipedia.org/wiki/Alhambra"], "hinweis": "Liste der Bauten nur HISTORY; Regierungszeit Muhammads V. je nach Quelle ab 1354 oder 1362, bis 1391" },
+    { "angabe": "Löwenbrunnen aus Marmor mit zwölf steinernen Löwen und zwölfeckiger Schale, Wasserstrahlen aus den Löwen", "quellen": ["https://de.wikipedia.org/wiki/Alhambra", "https://www.history.com/articles/alhambra"] },
+    { "angabe": "Anlage etwa 740 m lang und bis 220 m breit", "quellen": ["https://de.wikipedia.org/wiki/Alhambra"], "hinweis": "nur eine Quelle" },
+    { "angabe": "30 Türme, über eine Meile Mauern; Festung, Paläste und Medina für Hofbeamte", "quellen": ["https://www.history.com/articles/alhambra"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Übergabe am 2. Januar 1492 an die Katholischen Könige", "quellen": ["https://de.wikipedia.org/wiki/Alhambra", "https://www.history.com/articles/alhambra"], "hinweis": "Tag nur Wikipedia" },
+    { "angabe": "1812 sprengen die Franzosen beim Abzug Türme; 1870 Nationaldenkmal", "quellen": ["https://www.history.com/articles/alhambra", "https://www.alhambra-patronato.es/en/discover/history"], "hinweis": "1870 nur Patronato" },
+    { "angabe": "Karl V. lässt ab 1526 einen Teil abreißen und einen Renaissancepalast bauen, der nie fertig wurde", "quellen": ["https://www.alhambra-patronato.es/en/discover/history", "https://www.history.com/articles/alhambra", "https://de.wikipedia.org/wiki/Alhambra"], "hinweis": "nie fertiggestellt nur Wikipedia" }
+  ]
+}

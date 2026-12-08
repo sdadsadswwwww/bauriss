@@ -94,7 +94,7 @@
   {"name": "Assuan-Staudamm", "art": "Staudamm", "region": "Welt"},
   {"name": "Commerzbank Tower Frankfurt", "art": "Hochhaus", "region": "DACH"},
   {"name": "Dresdner Zwinger", "art": "Schloss", "region": "DACH"},
-  {"name": "Alhambra", "art": "Burg", "region": "Europa"},
+  {"name": "Alhambra", "art": "Burg", "region": "Europa", "post": "054-alhambra"},
   {"name": "Angkor Wat", "art": "Tempel", "region": "Welt"},
   {"name": "Teilchenbeschleuniger LHC am CERN", "art": "Forschungsbau", "region": "DACH"},
   {"name": "Hohenzollernbrücke Köln", "art": "Brücke", "region": "DACH"},
