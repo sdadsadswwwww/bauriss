@@ -1,0 +1,101 @@
+{
+  "nr": "053",
+  "titel": "Walhalla",
+  "zeichnungen": "walhalla",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Gedenkstätte über der Donau",
+      "zahl": "96",
+      "headline": "Büsten bei Eröffnung",
+      "aufhaenger": "Ein Tempel für <em>verdiente Deutsche</em>.",
+      "figur": { "fn": "whAnsicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1807 · Die Idee",
+      "headline": "Eine Antwort auf Napoleon",
+      "text": ["Kronprinz Ludwig erlebt die Siege Napoleons als Schmach. Ab 1807 plant er einen Ort für verdiente Deutsche aller <em>Stände</em>."],
+      "figur": { "fn": "whBueste" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Das Vorbild",
+      "headline": "Ein Parthenon an der Donau",
+      "text": ["Leo von Klenze nimmt den Parthenon in Athen zum Vorbild. Der dorische Tempel steht auf einem gewaltigen, gestuften <em>Unterbau</em>."],
+      "figur": { "fn": "whAnsicht", "akzent": "unterbau", "beschriftung": "unterbau" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Technik",
+      "headline": "Eisen unter dem Dach",
+      "text": ["Das Dach trägt eine für die Zeit hochmoderne <em>Eisenkonstruktion</em>. Außen und innen ist der Tempel mit Marmor verkleidet."],
+      "figur": { "fn": "whSchnitt" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Lage",
+      "headline": "358 Stufen hinauf",
+      "text": ["Mit Unterbau ist die Anlage 125&nbsp;m lang und 55&nbsp;m hoch. Vom Donauufer führt ein Fußweg über <em>358&nbsp;Stufen</em> hinauf."],
+      "figur": { "fn": "whAnsicht", "beschriftung": "hoehe", "s": 5.6 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1807–1962 · Die Zeit",
+      "headline": "Zwölf Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1800,
+        "bis": 1990,
+        "phasen": [
+          { "von": 1830.8, "bis": 1842.8, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1807, "label": "1807", "text": "Erste Büsten bestellt" },
+          { "jahr": 1830.8, "label": "1830", "text": "Grundstein am 18. Oktober" },
+          { "jahr": 1842.8, "label": "1842", "text": "Eröffnung am 18. Oktober" },
+          { "jahr": 1962, "label": "1962", "text": "Neue Büsten kommen dazu" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Seit 1962 · Die Pointe",
+      "headline": "Die Halle wird voller",
+      "text": ["Alle paar Jahre kommt eine neue Büste dazu. Darüber entscheidet der bayerische <em>Ministerrat</em>."],
+      "punkte": [
+        { "wert": "96", "name": "Büsten 1842", "zusatz": "" },
+        { "wert": "132", "name": "Büsten 2026", "zusatz": "dazu 65 Gedenktafeln" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Ein Ruhmestempel über der Donau.", "frage": "Wer kommt hinein?", "figur": { "fn": "whAnsicht" } },
+    "zeichnung": { "zahl": "358", "aussage": "Stufen vom Ufer hinauf", "figur": { "fn": "whAnsicht" } },
+    "antwort": { "kicker": "Wer kommt hinein?", "zahl": "132", "einheit": "Büsten, Stand 2026", "antwort": "Es wählt der <em>Ministerrat</em>.", "zusatz": "Die Akademie der Wissenschaften prüft vorher." }
+  },
+  "quellen": ["Wikipedia: Walhalla", "Bayerische Schlösserverwaltung: Walhalla", "Abruf 12/2026"],
+  "caption": [
+    "König Ludwig I. ließ die Walhalla von 1830 bis 1842 durch Leo von Klenze über der Donau bei Donaustauf bauen. Vorbild war der Parthenon in Athen.",
+    "Bei der Eröffnung standen dort 96 Büsten. Über neue entscheidet heute der Ministerrat.",
+    "Wen würdest du aufnehmen?"
+  ],
+  "hashtags": ["walhalla", "ruhmestempel", "donaustauf", "denkmal", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Ursprünglich 96 Büsten", "quellen": ["https://de.wikipedia.org/wiki/Walhalla", "https://www.walhalla-regensburg.de/"], "hinweis": "Baukosten 4 Mio. Gulden nur bei Wikipedia im Wortlaut gefunden, daher nicht im Post" },
+    { "angabe": "Grundsteinlegung 1830 (18. Oktober, 17. Jahrestag der Völkerschlacht), Eröffnung 18. Oktober 1842; Architekt Leo von Klenze, Bauherr Ludwig I.", "quellen": ["https://de.wikipedia.org/wiki/Walhalla", "https://www.walhalla-regensburg.de/"], "hinweis": "Tag der Grundsteinlegung und Bezug zur Völkerschlacht nur Wikipedia" },
+    { "angabe": "Idee ab 1807 als Antwort auf die als Schmach empfundenen Siege Napoleons; verdiente Deutsche aller Stände; erste Büsten ab 1807 in Auftrag", "quellen": ["https://www.schloesser.bayern.de/deutsch/service/infomat/screen-pdf/walhalla_dt.pdf", "https://de.wikipedia.org/wiki/Walhalla"] },
+    { "angabe": "Vorbild Parthenon; dorischer Tempel auf gewaltigem gestuftem Unterbau; mit Marmor verkleidet", "quellen": ["https://www.walhalla-regensburg.de/", "https://de.wikipedia.org/wiki/Walhalla"] },
+    { "angabe": "Dach von einer für die damalige Zeit hochmodernen Eisenkonstruktion getragen", "quellen": ["https://de.wikipedia.org/wiki/Walhalla"], "hinweis": "nur eine Quelle; Schlösserverwaltung: moderne Errungenschaften der Bautechnik" },
+    { "angabe": "Gesamtanlage mit Unterbau 125 m lang und 55 m hoch", "quellen": ["https://de.wikipedia.org/wiki/Walhalla"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Fußweg über 358 Stufen", "quellen": ["https://www.walhalla-regensburg.de/"], "hinweis": "nur eine Quelle (Betreiber)" },
+    { "angabe": "Seit 1962 neue Büsten in Abständen von fünf bis sieben Jahren; Auswahl durch den Bayerischen Ministerrat nach Prüfung durch die Bayerische Akademie der Wissenschaften", "quellen": ["https://www.walhalla-regensburg.de/", "https://de.wikipedia.org/wiki/Walhalla"] },
+    { "angabe": "Stand 2026: 132 Büsten und 65 Gedenktafeln", "quellen": ["https://de.wikipedia.org/wiki/Walhalla"], "hinweis": "nur eine Quelle" }
+  ]
+}
