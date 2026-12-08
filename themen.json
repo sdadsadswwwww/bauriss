@@ -30,7 +30,7 @@
   {"name": "Hoover-Staumauer", "art": "Staudamm", "region": "Welt", "post": "026-hoover-staumauer"},
   {"name": "Flughafen Berlin Brandenburg", "art": "Verkehrsbau", "region": "DACH", "post": "020-flughafen-ber"},
   {"name": "Semmeringbahn", "art": "Bahn", "region": "DACH", "post": "031-semmeringbahn"},
-  {"name": "Petersdom", "art": "Kirche", "region": "Europa"},
+  {"name": "Petersdom", "art": "Kirche", "region": "Europa", "post": "051-petersdom"},
   {"name": "Sydney Opera House", "art": "Kulturbau", "region": "Welt", "post": "022-sydney-opera-house"},
   {"name": "Zeche Zollverein", "art": "Industriebau", "region": "DACH", "post": "041-zeche-zollverein"},
   {"name": "Stephansdom Wien", "art": "Kirche", "region": "DACH", "post": "043-stephansdom-wien"},

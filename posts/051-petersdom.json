@@ -1,0 +1,102 @@
+{
+  "nr": "051",
+  "titel": "Petersdom",
+  "zeichnungen": "petersdom",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Papstkirche im Vatikan in Rom",
+      "zahl": "120",
+      "headline": "Jahre Bauzeit",
+      "aufhaenger": "Auch der <em>Ablass</em> zahlt mit.",
+      "figur": { "fn": "pdAnsicht", "s": 3.5 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1506 · Der Anfang",
+      "headline": "Ein Grab für den Papst",
+      "text": ["Papst Julius&nbsp;II. will ein Monumentalgrab für sich. In der alten Basilika von etwa 324 ist dafür kein Platz. 1506 beginnt ein <em>Neubau</em>."],
+      "figur": { "fn": "pdAnsicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1506 · Das Geld",
+      "headline": "Geld gegen Sündenstrafen",
+      "text": ["Den Bau tragen der Peterspfennig und der Verkauf von <em>Ablässen</em>. Dieser Handel wird ein Anlass der Reformation."],
+      "figur": { "fn": "pdKasten" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1547 · Die Kuppel",
+      "headline": "Michelangelos Kuppel",
+      "text": ["Michelangelo übernimmt 1547 die Bauleitung. Bei seinem Tod 1564 steht erst der Tambour. Giacomo della Porta vollendet die <em>Kuppel</em>."],
+      "figur": { "fn": "pdAnsicht", "akzent": "kuppel", "beschriftung": "kuppel" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Die Kuppel",
+      "headline": "Ein Riese aus Stein",
+      "text": ["Vier Pfeiler, jeder 53&nbsp;m hoch, tragen sie. Bis zur Spitze des Kreuzes sind es <em>133,3&nbsp;m</em>."],
+      "punkte": [
+        { "wert": "14.000 t", "name": "Gewicht der Kuppel", "zusatz": "" },
+        { "wert": "42,34 m", "name": "Durchmesser", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1506–1626 · Die Zeit",
+      "headline": "Weihe nach 120 Jahren",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1495,
+        "bis": 1635,
+        "phasen": [
+          { "von": 1506.3, "bis": 1626.9, "art": "bau", "text": "120 Jahre Bau" }
+        ],
+        "marken": [
+          { "jahr": 1506.3, "label": "1506", "text": "Grundstein am 18. April" },
+          { "jahr": 1517.8, "label": "1517", "text": "Luthers 95 Thesen" },
+          { "jahr": 1547, "label": "1547", "text": "Michelangelo übernimmt" },
+          { "jahr": 1626.9, "label": "1626", "text": "Weihe am 18. November" }
+        ]
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Pointe",
+      "headline": "Die Fassade verdeckt die Kuppel",
+      "text": ["Carlo Maderno setzt eine fast 46&nbsp;m hohe Fassade davor. Vom Petersplatz aus nimmt sie den Blick auf Michelangelos <em>Kuppel</em>."],
+      "figur": { "fn": "pdAnsicht", "akzent": "fassade", "beschriftung": "fassade" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Die Papstkirche über dem Petrusgrab in Rom.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "pdAnsicht" } },
+    "zeichnung": { "zahl": "133", "aussage": "Meter bis zur Kreuzspitze", "figur": { "fn": "pdAnsicht" } },
+    "antwort": { "zahl": "1517", "einheit": "Luthers Thesen", "antwort": "Die <em>Gläubigen</em>.", "zusatz": "Mit Ablässen, gegen die Luther 1517 protestiert." }
+  },
+  "quellen": ["Wikipedia: Petersdom", "SRF: 400 Jahre Petersdom", "Planet Wissen: Petersdom", "Abruf 12/2026"],
+  "caption": [
+    "Am 18. April 1506 begann in Rom der Neubau des Petersdoms. Geweiht wurde er erst 1626, nach 120 Jahren Bauzeit.",
+    "Bezahlt wurde er auch mit dem Verkauf von Ablässen. Dagegen protestierte 1517 Martin Luther.",
+    "Warst du schon einmal unter der Kuppel?"
+  ],
+  "hashtags": ["petersdom", "petersbasilika", "rom", "kirche", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Bauzeit 120 Jahre: Beginn 1506, weitgehend vollendet und geweiht 1626", "quellen": ["https://de.wikipedia.org/wiki/Petersdom", "https://www.srf.ch/kultur/gesellschaft-religion/glaube-und-groessenwahn-400-jahre-petersdom-ein-meisterwerk-zwischen-licht-und-schatten"], "hinweis": "SRF: über 120 Jahre, von 1506 bis zur Weihe 1626" },
+    { "angabe": "Finanziert durch Peterspfennig und Verkauf von Ablässen; Anlass der Reformation", "quellen": ["https://de.wikipedia.org/wiki/Petersdom", "https://www.srf.ch/kultur/gesellschaft-religion/glaube-und-groessenwahn-400-jahre-petersdom-ein-meisterwerk-zwischen-licht-und-schatten", "https://www.planet-wissen.de/kultur/religion/petersdom_kathedrale_der_christenheit/index.html"], "hinweis": "Kein Gesamtbetrag der Baukosten gefunden, daher keiner im Post. Spenden spanischer Eroberer nur Wikipedia." },
+    { "angabe": "Grundstein am 18. April 1506; Luthers 95 Thesen 1517 gegen den Ablasshandel; Michelangelo übernimmt 1547 die Bauleitung", "quellen": ["https://www.planet-wissen.de/kultur/religion/petersdom_kathedrale_der_christenheit/index.html"], "hinweis": "nur eine Quelle; 1506 auch Wikipedia" },
+    { "angabe": "Weihe am 18. November 1626", "quellen": ["https://www.vatican.va/various/basiliche/san_pietro/index_it.htm"], "hinweis": "Basilika-Seite des Vatikans: 400. Jahrestag der Weihe am 18.11.2026; Jahr 1626 auch Wikipedia und SRF" },
+    { "angabe": "Julius II. wollte ein Monumentalgrab für sich, Alt-St. Peter um 324 von Konstantin errichtet, Neubau statt Erweiterung", "quellen": ["https://de.wikipedia.org/wiki/Petersdom", "https://www.planet-wissen.de/kultur/religion/petersdom_kathedrale_der_christenheit/index.html"] },
+    { "angabe": "Michelangelo stirbt 1564, die Arbeiten sind erst bis zum Tambour gediehen; Giacomo della Porta vollendet die Kuppel", "quellen": ["https://de.wikipedia.org/wiki/Petersdom", "https://www.planet-wissen.de/kultur/religion/petersdom_kathedrale_der_christenheit/index.html"], "hinweis": "Jahr der Vollendung abweichend (1591 bzw. 1593), daher ohne Jahr" },
+    { "angabe": "Gesamthöhe bis zur Kreuzspitze 133,30 m", "quellen": ["https://de.wikipedia.org/wiki/Petersdom", "https://www.srf.ch/kultur/gesellschaft-religion/glaube-und-groessenwahn-400-jahre-petersdom-ein-meisterwerk-zwischen-licht-und-schatten"] },
+    { "angabe": "Kuppel 14.000 t schwer", "quellen": ["https://de.wikipedia.org/wiki/Petersdom", "https://www.srf.ch/kultur/gesellschaft-religion/glaube-und-groessenwahn-400-jahre-petersdom-ein-meisterwerk-zwischen-licht-und-schatten"], "hinweis": "SRF: 14'000 Tonnen" },
+    { "angabe": "Kuppel 42,34 m Durchmesser; Vierungspfeiler 53 m hoch; Laterne 16,6 m", "quellen": ["https://de.wikipedia.org/wiki/Petersdom"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Fassade von Carlo Maderno, 115 m breit, fast 46 m hoch, verdeckt vom Petersplatz den Blick auf Michelangelos Kuppel", "quellen": ["https://de.wikipedia.org/wiki/Petersdom"], "hinweis": "nur eine Quelle" }
+  ]
+}
