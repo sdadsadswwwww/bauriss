@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-07T06:38",
+  "stand": "2026-12-08T06:26",
   "konto": {
     "follower": 7,
-    "beitraege": 56
+    "beitraege": 59
   },
   "medien": [
     {
@@ -494,7 +494,7 @@
       "reichweite": 18,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 22,
+      "aufrufe": 23,
       "interaktionen": 0
     },
     {
@@ -503,10 +503,10 @@
       "datum": "2026-12-04",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 3,
+      "reichweite": 4,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 9,
+      "aufrufe": 10,
       "interaktionen": 0
     },
     {
@@ -515,10 +515,10 @@
       "datum": "2026-12-05",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 29,
+      "reichweite": 31,
       "gespeichert": 0,
       "geteilt": 6,
-      "aufrufe": 40,
+      "aufrufe": 43,
       "interaktionen": 6
     },
     {
@@ -539,10 +539,10 @@
       "datum": "2026-12-06",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 104,
+      "reichweite": 105,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 114,
+      "aufrufe": 117,
       "interaktionen": 0
     },
     {
@@ -551,11 +551,35 @@
       "datum": "2026-12-06",
       "likes": 2,
       "kommentare": 1,
-      "reichweite": 2,
+      "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 7,
-      "aufrufe": 4,
+      "aufrufe": 6,
       "interaktionen": 10
+    },
+    {
+      "post": "025-notre-dame-de-paris",
+      "art": "reel",
+      "datum": "2026-12-07",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 41,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 46,
+      "interaktionen": 0
+    },
+    {
+      "post": "025-notre-dame-de-paris",
+      "art": "carousel",
+      "datum": "2026-12-07",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 3,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 5,
+      "interaktionen": 0
     }
   ]
 }
