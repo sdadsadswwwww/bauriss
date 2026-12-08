@@ -1,0 +1,89 @@
+{
+  "nr": "052",
+  "titel": "Landwasserviadukt",
+  "zeichnungen": "landwasser",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Brücke der Rhätischen Bahn bei Filisur",
+      "zahl": "65",
+      "headline": "Meter hoch",
+      "aufhaenger": "Die Pfeiler wachsen <em>ohne Gerüst</em>.",
+      "figur": { "fn": "lwAnsicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Albulabahn · Die Lage",
+      "headline": "Aus der Kurve in den Fels",
+      "text": ["Das Viadukt liegt in einer Kurve mit 100&nbsp;m Radius und steigt um 20&nbsp;Promille. Am Ende fahren die Züge direkt in einen <em>Tunnel</em>."],
+      "figur": { "fn": "lwDraufsicht" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1901 · Das Problem",
+      "headline": "Kein Gerüst in der Schlucht",
+      "text": ["Ein großes Gerüst wäre teuer und bei Hochwasser der Landwasser in Gefahr. Die drei Hauptpfeiler entstehen deshalb <em>ohne Gerüst</em>."],
+      "figur": { "fn": "lwAnsicht", "akzent": "pfeiler", "beschriftung": "pfeiler" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1901–1902 · Die Methode",
+      "headline": "Ein Eisenturm im Pfeiler",
+      "text": ["In jedem Hauptpfeiler steht ein eiserner Turm. Daran hängt ein Kran, der die Steine hebt. Der Turm wächst mit und wird <em>eingemauert</em>."],
+      "figur": { "fn": "lwPfeiler", "stand": "bau" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1902 · Die Bögen",
+      "headline": "Erst jetzt kommt Holz",
+      "text": ["Stehen die Pfeiler, kommen Lehrgerüste aus Holz. Darauf entstehen sechs gemauerte Bögen mit je 20&nbsp;m <em>Spannweite</em>."],
+      "figur": { "fn": "lwAnsicht", "akzent": "boegen", "beschriftung": "boegen" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Das Viadukt",
+      "headline": "Stein aus dem Tal",
+      "text": ["Der Kalkstein kommt aus einem Steinbruch flussabwärts. Eine <em>Feldbahn</em> bringt ihn zur Baustelle."],
+      "punkte": [
+        { "wert": "65 m", "name": "Höhe", "zusatz": "" },
+        { "wert": "136 m", "name": "Länge", "zusatz": "mit Anschluss bis 142 m" },
+        { "wert": "9200 m³", "name": "Mauerwerk", "zusatz": "rund" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Pointe",
+      "headline": "Das Gerüst steckt noch drin",
+      "text": ["Die eisernen Türme bleiben für immer im Mauerwerk. Oben an den Pfeilern sind ihre <em>Eisenträger</em> bis heute zu sehen."],
+      "figur": { "fn": "lwPfeiler", "stand": "fertig" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Eine Bahnbrücke in Graubünden, 65 m hoch.", "frage": "Wie baut man so hoch?", "figur": { "fn": "lwAnsicht" } },
+    "zeichnung": { "zahl": "100", "aussage": "Meter Radius, dann ein Tunnel", "figur": { "fn": "lwDraufsicht" } },
+    "antwort": { "kicker": "Wie ging das?", "zahl": "3", "einheit": "Pfeiler ohne Gerüst", "antwort": "Mit <em>Eisentürmen</em> innen.", "zusatz": "Sie stecken bis heute im Mauerwerk." }
+  },
+  "quellen": ["Wikipedia: Landwasserviadukt", "ingenieur.de", "graubuenden.ch", "Abruf 12/2026"],
+  "caption": [
+    "Das Landwasserviadukt bei Filisur ist 65 Meter hoch. Gebaut wurde es 1901 und 1902, die drei Hauptpfeiler ohne Gerüst.",
+    "In jedem steckt ein eiserner Turm, an dem ein Kran die Steine hob. Er wurde mit eingemauert.",
+    "Bist du schon einmal darübergefahren?"
+  ],
+  "hashtags": ["landwasserviadukt", "albulabahn", "filisur", "viadukt", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "65 m hoch", "quellen": ["https://de.wikipedia.org/wiki/Landwasserviadukt", "https://www.ingenieur.de/technik/fachbereiche/bau/wie-ingenieure-den-landwasserviadukt-in-den-fels-setzten/", "https://www.graubuenden.ch/de/sehenswuerdigkeiten/bauwerke/landwasserviadukt"] },
+    { "angabe": "Drei Hauptpfeiler ohne Gerüst gemauert, wegen Kosten und Hochwassergefahr; in jedem ein eiserner Turm mit Kranbrücke und Winde, der mit eingemauert wurde", "quellen": ["https://de.wikipedia.org/wiki/Landwasserviadukt", "https://www.ingenieur.de/technik/fachbereiche/bau/wie-ingenieure-den-landwasserviadukt-in-den-fels-setzten/", "https://www.graubuenden.ch/de/sehenswuerdigkeiten/bauwerke/landwasserviadukt"], "hinweis": "Baukosten 280.000 Franken nur bei Wikipedia im Wortlaut gefunden, daher nicht im Post" },
+    { "angabe": "Bögen erst nach den Pfeilern auf hölzernen Lehrgerüsten; sechs Bögen mit je 20 m Spannweite", "quellen": ["https://de.wikipedia.org/wiki/Landwasserviadukt", "https://www.ingenieur.de/technik/fachbereiche/bau/wie-ingenieure-den-landwasserviadukt-in-den-fels-setzten/", "https://www.graubuenden.ch/de/sehenswuerdigkeiten/bauwerke/landwasserviadukt"] },
+    { "angabe": "Eisenträger oben an den Pfeilern bis heute sichtbar; Türme verblieben dauerhaft", "quellen": ["https://www.graubuenden.ch/de/sehenswuerdigkeiten/bauwerke/landwasserviadukt", "https://www.ingenieur.de/technik/fachbereiche/bau/wie-ingenieure-den-landwasserviadukt-in-den-fels-setzten/"] },
+    { "angabe": "Kurve mit 100 m Radius, 20 Promille Steigung, Ende direkt im Landwassertunnel", "quellen": ["https://de.wikipedia.org/wiki/Landwasserviadukt", "https://www.ingenieur.de/technik/fachbereiche/bau/wie-ingenieure-den-landwasserviadukt-in-den-fels-setzten/"] },
+    { "angabe": "Bau 1901 bis 1902 (Beginn März 1901, erste Züge Oktober 1902)", "quellen": ["https://de.wikipedia.org/wiki/Landwasserviadukt", "https://www.ingenieur.de/technik/fachbereiche/bau/wie-ingenieure-den-landwasserviadukt-in-den-fels-setzten/"] },
+    { "angabe": "Länge 136 m; mit anschließendem Bauwerk bis 142 m", "quellen": ["https://de.wikipedia.org/wiki/Landwasserviadukt", "https://www.ingenieur.de/technik/fachbereiche/bau/wie-ingenieure-den-landwasserviadukt-in-den-fels-setzten/", "https://www.graubuenden.ch/de/sehenswuerdigkeiten/bauwerke/landwasserviadukt"], "hinweis": "graubuenden.ch nennt 142 m, ingenieur.de 136 m für die Steinbogenbrücke ohne Anschluss" },
+    { "angabe": "Mauerwerk rund 9200 m³; Kalkstein aus einem Steinbruch etwa 500 m flussabwärts, Feldbahn zur Baustelle", "quellen": ["https://de.wikipedia.org/wiki/Landwasserviadukt"], "hinweis": "nur eine Quelle; Schienentransport auch graubuenden.ch" }
+  ]
+}

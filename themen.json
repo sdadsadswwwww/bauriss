@@ -49,7 +49,7 @@
   {"name": "Kuppel des Doms von Florenz", "art": "Kirche", "region": "Europa"},
   {"name": "Chinesische Mauer", "art": "Grenzanlage", "region": "Welt"},
   {"name": "Wartburg", "art": "Burg", "region": "DACH", "post": "033-wartburg"},
-  {"name": "Landwasserviadukt", "art": "Brücke", "region": "DACH"},
+  {"name": "Landwasserviadukt", "art": "Brücke", "region": "DACH", "post": "052-landwasserviadukt"},
   {"name": "Schloss Versailles", "art": "Schloss", "region": "Europa", "post": "045-schloss-versailles"},
   {"name": "Suezkanal", "art": "Kanal", "region": "Welt"},
   {"name": "Stuttgarter Fernsehturm", "art": "Turm", "region": "DACH", "post": "048-stuttgarter-fernsehturm"},
