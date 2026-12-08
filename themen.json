@@ -55,7 +55,7 @@
   {"name": "Stuttgarter Fernsehturm", "art": "Turm", "region": "DACH", "post": "048-stuttgarter-fernsehturm"},
   {"name": "Semperoper", "art": "Kulturbau", "region": "DACH", "post": "038-semperoper"},
   {"name": "Pantheon in Rom", "art": "Antike", "region": "Europa"},
-  {"name": "Taj Mahal", "art": "Grabmal", "region": "Welt"},
+  {"name": "Taj Mahal", "art": "Grabmal", "region": "Welt", "post": "050-taj-mahal"},
   {"name": "Allianz Arena", "art": "Stadion", "region": "DACH", "post": "037-allianz-arena"},
   {"name": "Aachener Dom", "art": "Kirche", "region": "DACH"},
   {"name": "Forth Bridge", "art": "Brücke", "region": "Europa"},

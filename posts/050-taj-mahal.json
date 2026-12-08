@@ -1,0 +1,110 @@
+{
+  "nr": "050",
+  "titel": "Taj Mahal",
+  "zeichnungen": "tajmahal",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Grabmal am Fluss Yamuna in Agra",
+      "vorsatz": "über",
+      "zahl": "20",
+      "headline": "Tausend Handwerker",
+      "aufhaenger": "Ein Kaiser baut es für <em>seine Frau</em>.",
+      "figur": { "fn": "tmAnsicht", "s": 5.5 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1631 · Der Anlass",
+      "headline": "Ein Grab für seine Frau",
+      "text": ["Mumtaz Mahal, die Frau des Großmoguls Shah Jahan, stirbt 1631 nach der Geburt ihres 14.&nbsp;Kindes. Er lässt ihr ein <em>Grabmal</em> bauen."],
+      "figur": { "fn": "tmGrab", "zeige": "sie" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1632 · Der Bau",
+      "headline": "Ziegel unter Marmor",
+      "text": ["Kern, Kuppel und Minarette sind aus Ziegeln, vor Ort gebrannt. Außen und innen verkleiden sie <em>weiße Marmorplatten</em>."],
+      "figur": { "fn": "tmAnsicht", "beschriftung": "hoehe" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Kuppel",
+      "headline": "Eine Kuppel mit Bauch",
+      "text": ["Die äußere Kuppel ist knapp 30&nbsp;m hoch und bis 26,65&nbsp;m breit. Sie ruht auf einem Tambour, darunter liegt eine <em>innere</em> Kuppel."],
+      "figur": { "fn": "tmAnsicht", "akzent": "kuppel", "beschriftung": "kuppel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Minarette",
+      "headline": "Türme, die sich wegneigen",
+      "text": ["Vier Minarette stehen an den Ecken. Sie neigen sich leicht nach außen, damit sie bei einem Erdbeben nicht auf das <em>Grabmal</em> stürzen."],
+      "figur": { "fn": "tmAnsicht", "akzent": "minarette", "beschriftung": "minarette" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1632–1648 · Die Leute",
+      "headline": "Ein Heer für ein Grab",
+      "text": ["Das Material kommt aus Indien und anderen Teilen Asiens. <em>Elefanten</em> schleppen es heran."],
+      "punkte": [
+        { "wert": "20.000", "name": "Handwerker", "zusatz": "mindestens" },
+        { "wert": "1000", "name": "Elefanten", "zusatz": "ungefähr" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1632–1666 · Die Zeit",
+      "headline": "Am Ende liegt er bei ihr",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1625,
+        "bis": 1672,
+        "phasen": [
+          { "von": 1632, "bis": 1648, "art": "bau", "text": "Bauzeit" }
+        ],
+        "marken": [
+          { "jahr": 1632, "label": "1632", "text": "Baubeginn" },
+          { "jahr": 1648, "label": "1648", "text": "Fertig laut Inschrift" },
+          { "jahr": 1658, "label": "1658", "text": "Sein Sohn setzt ihn ab" },
+          { "jahr": 1666, "label": "1666", "text": "Shah Jahan stirbt" }
+        ]
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Pointe",
+      "headline": "Er liegt nicht in der Mitte",
+      "text": ["Ihr Grabmal steht genau in der Mitte des Raums. Seines kommt erst später dazu und steht <em>daneben</em>."],
+      "figur": { "fn": "tmGrab", "zeige": "er" }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Ein Grabmal aus weißem Marmor in Agra.", "frage": "Wer hat es gebaut?", "figur": { "fn": "tmAnsicht" } },
+    "zeichnung": { "zahl": "1000", "aussage": "Elefanten schleppen Material", "figur": { "fn": "tmAnsicht" } },
+    "antwort": { "kicker": "Wer hat gebaut?", "vorsatz": "über", "zahl": "20", "einheit": "Tausend Handwerker", "antwort": "Aus <em>vielen Ländern</em>.", "zusatz": "Bauherr ist der Großmogul Shah Jahan." }
+  },
+  "quellen": ["Wikipedia: Taj Mahal", "HISTORY: Taj Mahal", "Abruf 12/2026"],
+  "caption": [
+    "Großmogul Shah Jahan ließ den Taj Mahal ab 1632 in Agra für seine verstorbene Frau Mumtaz Mahal bauen. Mehr als 20.000 Handwerker und rund 1000 Elefanten waren beteiligt.",
+    "Als Shah Jahan 1666 starb, wurde er neben ihr beigesetzt.",
+    "Warst du schon einmal dort?"
+  ],
+  "hashtags": ["tajmahal", "tadschmahal", "agra", "mausoleum", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Über 20.000 Handwerker aus vielen Ländern am Bau beteiligt", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal", "https://www.history.com/articles/taj-mahal"], "hinweis": "Wikipedia: über 20.000 Handwerker aus Süd- und Zentralasien; HISTORY: more than 20,000 workers aus Indien, Persien, Europa und dem Osmanischen Reich. Baukosten (oft 32 Mio. Rupien) nur in Wikipedia-Ablegern gefunden, daher nicht im Post." },
+    { "angabe": "Rund 1000 Elefanten brachten Baumaterial", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal", "https://www.history.com/articles/taj-mahal"], "hinweis": "Wikipedia: ca. 1000, Material aus Indien und anderen Teilen Asiens; HISTORY: some 1,000" },
+    { "angabe": "Bauherr Großmogul Shah Jahan, für seine 1631 gestorbene Frau Mumtaz Mahal; Tod nach der Geburt des 14. Kindes", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal", "https://www.history.com/articles/taj-mahal"], "hinweis": "14. Kind nur HISTORY" },
+    { "angabe": "Baubeginn 1632; Inschrift über dem Haupteingang nennt 1648 als Fertigstellung", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal", "https://www.history.com/articles/taj-mahal"], "hinweis": "Inschrift nur Wikipedia; HISTORY: Bau rund zwei Jahrzehnte" },
+    { "angabe": "1658 setzt Sohn Aurangzeb Shah Jahan ab; Shah Jahan stirbt 1666 und wird neben ihr beigesetzt", "quellen": ["https://www.history.com/articles/taj-mahal"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Kern, Kuppel und Minarette aus vor Ort gebrannten Ziegeln, außen und innen mit weißem Marmor verkleidet", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Außenkuppel knapp 30 m hoch, bis 26,65 m breit, auf einem Tambour; darunter eine Innenkuppel; Unterbau etwa 5 m hoch", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Mittelkuppel 73 m (240 Fuß) hoch", "quellen": ["https://www.history.com/articles/taj-mahal"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Minarette leicht nach außen geneigt, damit sie bei einem Erdbeben nicht auf das Hauptgebäude stürzen", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal"], "hinweis": "nur eine Quelle" },
+    { "angabe": "Grabmal Mumtaz Mahals genau in der Mitte des Raums, das Shah Jahans nachträglich und asymmetrisch daneben", "quellen": ["https://de.wikipedia.org/wiki/Taj_Mahal"], "hinweis": "nur eine Quelle" }
+  ]
+}
