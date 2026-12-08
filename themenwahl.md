@@ -3,21 +3,17 @@
 <!-- ideen-pool anfang: wird von ideen.py geschrieben, nicht von Hand ändern -->
 ## Reihenfolge aus dem Ideen-Pool
 
-Stand 07.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
-
-**Feste Tage** (an diesem Tag dieses Thema):
-
-- 31.12.2026: **Panamakanal**. 1999 an Panama übergeben: Was der Bau gekostet hat, an Geld und an Menschenleben
+Stand 08.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
 
 **Als Nächstes, in dieser Reihenfolge** (für freie Tage ohne festes Thema):
 
-1. **Schloss Versailles**: Der Sonnenkönig baute ein Schloss für Tausende Menschen: Was hat es gekostet, und wer hat es bezahlt?
-2. **Lötschberg-Basistunnel**: Mit 34,6 Kilometern einer der längsten Eisenbahntunnel der Welt: Was hat er gekostet, und wer hat bezahlt?
-3. **Taj Mahal**: Über 20 Jahre Bauzeit für ein Grabmal: Wer hat es bezahlt, und wie viele haben daran gebaut?
-4. **Petronas Towers**: Zwei Türme, die 1998 die höchsten der Welt waren: Wer hat sie bezahlt, und wie wurden sie gebaut?
-5. **Stuttgarter Fernsehturm**: Der erste Fernsehturm der Welt aus Stahlbeton: Warum hat man ihn gebaut, und was hat er gekostet?
-6. **Petersdom**: Der Ablasshandel für den Bau des Petersdoms: Wie wurde die größte Kirche der Christenheit bezahlt?
-7. **Walhalla**: Ein Tempel über der Donau, den ein König bauen ließ: Was hat er gekostet?
+1. **Taj Mahal**: Über 20 Jahre Bauzeit für ein Grabmal: Wer hat es bezahlt, und wie viele haben daran gebaut?
+2. **Petersdom**: Der Ablasshandel für den Bau des Petersdoms: Wie wurde die größte Kirche der Christenheit bezahlt?
+3. **Landwasserviadukt**: Ein Viadukt der Rhätischen Bahn, 1902 ohne Gerüst aus Stein hochgemauert: Wie ging das, und was hat es gekostet?
+4. **Walhalla**: Ein Tempel über der Donau, den ein König bauen ließ: Was hat er gekostet?
+5. **Alhambra**: Die Festung der Nasriden über Granada: Wer hat sie gebaut, und wer hat sie bezahlt?
+6. **Chrysler Building**: 1930 für kurze Zeit das höchste Gebäude der Welt: Wer hat es bezahlt, und wer hat das Rennen um die Höhe gewonnen?
+7. **Völklinger Hütte**: Ein stillgelegtes Eisenwerk als Welterbe: Wie wurde aus Rost ein Kulturerbe?
 8. **Suezkanal**: 1869 eröffnet, 2021 von einem einzigen Schiff blockiert: Wer hat den Kanal bezahlt?
 
 **Jetzt nicht nehmen** (auch nicht, wenn die Liste sie vorschlägt):
