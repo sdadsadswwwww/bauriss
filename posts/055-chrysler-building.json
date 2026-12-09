@@ -1,0 +1,103 @@
+{
+  "nr": "055",
+  "titel": "Chrysler Building",
+  "zeichnungen": "chrysler",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Wolkenkratzer in Manhattan, New York",
+      "zahl": "319",
+      "headline": "Meter hoch",
+      "aufhaenger": "Bezahlt hat <em>Chrysler privat</em>.",
+      "figur": { "fn": "crVergleich" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1928 · Der Bauherr",
+      "headline": "Ein Turm für die Söhne",
+      "text": ["Walter P. Chrysler übernimmt 1928 Bauplatz und Pläne eines anderen Bauherrn. Er zahlt selbst, nicht sein Konzern, und lässt <em>höher</em> planen."],
+      "figur": { "fn": "crVergleich", "links": "plan", "beschriftung": "mass", "akzent": false, "s": 1.45 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1929 · Der Wettlauf",
+      "headline": "Ohne Spitze einen Meter zu klein",
+      "text": ["Der Turm der Bank of Manhattan erreicht 283&nbsp;Meter. Das Dach des Chrysler Building liegt bei 282&nbsp;Metern. Den Ausschlag gibt <em>die Spitze</em>."],
+      "figur": { "fn": "crVergleich", "beschriftung": "mass", "s": 1.45 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kniff",
+      "headline": "Eine Nadel im Turm",
+      "text": ["Architekt William Van Alen lässt die 56&nbsp;Meter lange Spitze heimlich in der Krone montieren. Dann wird sie in <em>90&nbsp;Minuten</em> hochgezogen."],
+      "figur": { "fn": "crSpitze" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1928–1930 · Das Tempo",
+      "headline": "Schnell gebaut",
+      "text": ["Für die Zeit ist das Tempo ein <em>Rekord</em>."],
+      "punkte": [
+        { "wert": "4", "name": "Stockwerke pro Woche", "zusatz": "im Schnitt" },
+        { "wert": "77", "name": "Stockwerke", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1928–1931 · Die Zeit",
+      "headline": "Nur kurz das höchste Haus",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1928,
+        "bis": 1932,
+        "phasen": [
+          { "von": 1928.72, "bis": 1930.4, "art": "bau", "text": "Bauzeit" }
+        ],
+        "marken": [
+          { "jahr": 1928.72, "label": "1928", "text": "Grundstein am 19. September" },
+          { "jahr": 1930.4, "label": "1930", "text": "Eröffnung am 27. Mai" },
+          { "jahr": 1931.33, "label": "1931", "text": "Empire State Building: 381 m" }
+        ]
+      }
+    },
+    {
+      "typ": "balken",
+      "kicker": "2008–2019 · Die Pointe",
+      "headline": "800 Millionen, dann 150",
+      "text": ["Ein Staatsfonds aus Abu Dhabi zahlt 2008 für 90&nbsp;Prozent. 2019 drückt die steigende <em>Bodenpacht</em> den Preis."],
+      "balken": [
+        { "wert": 800, "anzeige": "800 Mio. $", "name": "Kauf 2008", "zusatz": "" },
+        { "wert": 150, "anzeige": "150 Mio. $", "name": "Verkauf 2019", "zusatz": "", "akzent": true }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Ein Wolkenkratzer mit geheimer Spitze.", "frage": "Wie kam die Spitze hoch?", "figur": { "fn": "crVergleich" } },
+    "zeichnung": { "zahl": "319", "aussage": "Meter bis zur Nadelspitze", "figur": { "fn": "crSpitze" } },
+    "antwort": { "kicker": "Wie kam die Spitze hoch?", "zahl": "90", "einheit": "Minuten", "antwort": "Von innen <em>hochgezogen</em>.", "zusatz": "Montiert wurde sie heimlich in der Krone." }
+  },
+  "quellen": ["Wikipedia: Chrysler Building", "The Skyscraper Museum: Chrysler Building", "PBS Building Big: Chrysler Building", "Old Cars Weekly: The Chrysler Building", "Bisnow: Chrysler Building Is Changing Hands", "Abruf 12/2026"],
+  "caption": [
+    "Walter P. Chrysler ließ den Turm in Manhattan ab 1928 auf eigene Rechnung bauen, nicht sein Konzern. Eine 56 Meter lange Spitze, heimlich in der Krone montiert, brachte ihn 1930 auf 319 Meter.",
+    "Ein Jahr später war das Empire State Building höher.",
+    "Kennst du jemanden, der in New York wohnt?"
+  ],
+  "hashtags": ["chryslerbuilding", "artdeco", "newyork", "manhattan", "wolkenkratzer", "architektur", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Höhe 319 m (318,8 m, 1046 Fuß) mit Spitze; bei der Eröffnung höchstes Gebäude der Welt; 77 Stockwerke", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building", "https://skyscraper.org/tallest-towers/chrysler-building/", "https://www.pbs.org/wgbh/buildingbig//wonder/structure/chrysler.html"], "hinweis": "77 Stockwerke bei Skyscraper Museum und PBS" },
+    { "angabe": "Walter P. Chrysler baute privat, nicht die Chrysler Corporation; für seine Söhne bzw. Kinder", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building", "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/chrysler.php", "https://www.oldcarsweekly.com/features/chrysler-building"], "hinweis": "Wikipedia: privat, an seine Kinder; Old Cars Weekly: personal venture for sons; Skyscraper Museum: personal project, not company headquarters. Baukosten (PBS: 20 Mio. Dollar) nur in einer Quelle gefunden, daher nicht im Post" },
+    { "angabe": "Projekt ab 1927 als Reynolds Building geplant, 67 Stockwerke und 808 Fuß (rund 246 m); Oktober 1928 übernimmt Chrysler Pacht und Pläne", "quellen": ["https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/chrysler.php"], "hinweis": "nur eine Quelle; 808 Fuß = 246,3 m gerundet" },
+    { "angabe": "Grundstein 19. September 1928; Eröffnung 27. Mai 1930", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building", "https://skyscraper.org/tallest-towers/chrysler-building/"], "hinweis": "Eröffnungstag nur Wikipedia" },
+    { "angabe": "Wettlauf mit dem Turm der Bank of Manhattan (40 Wall Street), 283 m (927 Fuß); Dach des Chrysler Building bei 282 m", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building", "https://skyscraper.org/tallest-towers/chrysler-building/"], "hinweis": "Dachhöhe 282 m nur Wikipedia" },
+    { "angabe": "Spitze 56 m (185 Fuß), heimlich im Inneren montiert, in 90 Minuten hochgezogen; Architekt William Van Alen", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building", "https://skyscraper.org/tallest-towers/chrysler-building/", "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/chrysler.php"], "hinweis": "Wikipedia: weniger als 1½ Stunden; Datum des Hochziehens in den Quellen verschieden, daher nicht genannt; Gewicht 27 bzw. 30 t, daher nicht genannt" },
+    { "angabe": "Im Schnitt vier Stockwerke pro Woche, für die Zeit ein Rekord", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building"], "hinweis": "nur eine Quelle" },
+    { "angabe": "1931 Empire State Building mit 381 m fertig, Chrysler Building nur kurz höchstes Gebäude", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building", "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/chrysler.php"] },
+    { "angabe": "2008 kauft der Abu Dhabi Investment Council 90 Prozent für 800 Mio. Dollar; 2019 Verkauf für rund 150 Mio. Dollar; Anstieg der Bodenpacht als Grund", "quellen": ["https://de.wikipedia.org/wiki/Chrysler_Building", "https://www.bisnow.com/news/new-york/capital-markets/rfr-set-to-buy-chrysler-sellers-taking-big-loss-97894"], "hinweis": "Bisnow: just over $150M; Wikipedia: 150 Millionen; Höhe der Pacht je nach Quelle verschieden, daher ohne Zahl" }
+  ]
+}

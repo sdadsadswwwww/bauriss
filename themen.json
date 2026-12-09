@@ -87,7 +87,7 @@
   {"name": "AVUS Berlin", "art": "Straße", "region": "DACH"},
   {"name": "Rappbodetalsperre", "art": "Staudamm", "region": "DACH"},
   {"name": "Centre Pompidou", "art": "Kulturbau", "region": "Europa"},
-  {"name": "Chrysler Building", "art": "Hochhaus", "region": "Welt"},
+  {"name": "Chrysler Building", "art": "Hochhaus", "region": "Welt", "post": "055-chrysler-building"},
   {"name": "Burg Eltz", "art": "Burg", "region": "DACH"},
   {"name": "Arlbergtunnel", "art": "Tunnel", "region": "DACH"},
   {"name": "Kettenbrücke Budapest", "art": "Brücke", "region": "Europa"},
