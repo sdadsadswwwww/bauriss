@@ -1,0 +1,103 @@
+{
+  "nr": "057",
+  "titel": "Suezkanal",
+  "zeichnungen": "suez",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Vom Mittelmeer zum Roten Meer",
+      "zahl": "4",
+      "headline": "Millionen Pfund",
+      "aufhaenger": "London kauft Ägyptens Anteil <em>auf Pump</em>.",
+      "figur": { "fn": "szQuerschnitt" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1854–1858 · Die Idee",
+      "headline": "Ein Diplomat gräbt sich durch",
+      "text": ["Ferdinand de Lesseps erhält vom Vizekönig die Konzession und gründet 1858 die Kanalgesellschaft, gegen <em>britischen Widerstand</em>."],
+      "figur": { "fn": "szKarte" }
+    },
+    {
+      "typ": "balken",
+      "kicker": "1858 · Das Geld",
+      "headline": "Die Aktien bleiben liegen",
+      "text": ["Gut die Hälfte der Aktien kaufen Anleger, vor allem in Frankreich. Den Rest muss <em>der Vizekönig</em> übernehmen."],
+      "balken": [
+        { "wert": 56, "name": "Anleger", "zusatz": "vor allem aus Frankreich" },
+        { "wert": 44, "name": "Vizekönig von Ägypten", "zusatz": "", "akzent": true }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1859–1869 · Der Bau",
+      "headline": "Gegraben, auch unter Zwang",
+      "text": ["Ab 1859 graben Arbeiter durch die Wüste. Bis 1864 müssen auch ägyptische <em>Zwangsarbeiter</em> mitgraben, danach nur noch freie Arbeiter."],
+      "figur": { "fn": "szKarte" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1869 und heute · Die Tiefe",
+      "headline": "Von 8 auf 24 Meter",
+      "text": ["Bei der Eröffnung ist der Kanal 8&nbsp;Meter tief. Seit 2010 sind es <em>24&nbsp;Meter</em>."],
+      "figur": { "fn": "szQuerschnitt", "beschriftung": "mass" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1856–1875 · Die Zeit",
+      "headline": "Zehn Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1855,
+        "bis": 1880,
+        "phasen": [
+          { "von": 1859.3, "bis": 1869.88, "art": "bau", "text": "Bauzeit" }
+        ],
+        "marken": [
+          { "jahr": 1856, "label": "1856", "text": "Konzession am 5. Januar" },
+          { "jahr": 1859.3, "label": "1859", "text": "Baubeginn am 25. April" },
+          { "jahr": 1869.88, "label": "1869", "text": "Eröffnung am 17. November" },
+          { "jahr": 1875.9, "label": "1875", "text": "London kauft die Aktien" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1875 · Wer hat bezahlt?",
+      "headline": "Ägypten muss verkaufen",
+      "text": ["Der Khedive ist bankrott. Großbritannien kauft seine Aktien, das Geld leiht es bei <em>Rothschild</em>."],
+      "punkte": [
+        { "wert": "4 Mio. £", "name": "Kaufpreis", "zusatz": "geliehen bei Rothschild" },
+        { "wert": "176.602", "name": "Aktien", "zusatz": "fast die Hälfte" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Seit 1869 vom Mittelmeer zum Roten Meer.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "szKarte" } },
+    "zeichnung": { "zahl": "164", "aussage": "Kilometer lang im Jahr 1869", "figur": { "fn": "szKarte" } },
+    "antwort": { "zahl": "44", "einheit": "Prozent der Aktien", "antwort": "Ägyptens <em>Vizekönig</em>.", "zusatz": "1875 kauft Großbritannien den Anteil." }
+  },
+  "quellen": ["Wikipedia: Suezkanal", "legislation.gov.uk: Suez Canal (Shares) Act 1876", "Victorian Web: Disraeli, Suez Canal Shares", "Abruf 12/2026"],
+  "caption": [
+    "Der Suezkanal wurde 1869 eröffnet, gebaut von einer Gesellschaft unter Ferdinand de Lesseps. Fast die Hälfte ihrer Aktien gehörte dem ägyptischen Vizekönig.",
+    "1875 kaufte Großbritannien diesen Anteil für 4 Millionen Pfund, geliehen bei den Rothschilds.",
+    "Bist du schon einmal durch den Kanal gefahren?"
+  ],
+  "hashtags": ["suezkanal", "suezcanal", "aegypten", "kanal", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "1875 kauft Großbritannien die Aktien des Khedive für 4 Millionen Pfund, vorgestreckt von Rothschild", "quellen": ["https://legislation.gov.uk/ukpga/1876/67/pdfs/ukpga_18760067_en.pdf", "https://victorianweb.org/history/polspeech/suez.html", "https://de.wikipedia.org/wiki/Suezkanal"], "hinweis": "Gesetz: 4,000,000l. sterling, abzüglich des Werts von 1.040 Aktien; Wikipedia nennt den Kauf ohne Betrag" },
+    { "angabe": "176.602 Aktien (statt angenommen 177.642); fast die Hälfte aller Aktien", "quellen": ["https://legislation.gov.uk/ukpga/1876/67/pdfs/ukpga_18760067_en.pdf", "https://victorianweb.org/history/polspeech/suez.html"] },
+    { "angabe": "Aktienausgabe 1858: knapp 56 % gezeichnet, überwiegend von französischen Anlegern; die restlichen 44 % übernimmt der Vizekönig", "quellen": ["https://de.wikipedia.org/wiki/Suezkanal", "https://victorianweb.org/history/polspeech/suez.html"], "hinweis": "Prozentwerte nur Wikipedia; Victorian Web bestätigt die Größenordnung (nearly half the total shares beim Khedive); Grundkapital 200 Mio. Francs und Baukosten 416 bzw. 426 Mio. Francs nur Wikipedia, daher nicht im Post" },
+    { "angabe": "Khedive Ismail bankrott; Ägypten vor dem Bankrott", "quellen": ["https://victorianweb.org/history/polspeech/suez.html", "https://de.wikipedia.org/wiki/Suezkanal"] },
+    { "angabe": "Konzession von Said Pascha an Ferdinand de Lesseps, zweite Konzession am 5. Januar 1856; Gesellschaft am 15. Dezember 1858 gegründet; britischer Widerstand", "quellen": ["https://de.wikipedia.org/wiki/Suezkanal"], "hinweis": "nur eine Quelle (Nebenangaben)" },
+    { "angabe": "Baubeginn 25. April 1859 bei Port Said; Eröffnung 17. November 1869; Länge 164 km", "quellen": ["https://de.wikipedia.org/wiki/Suezkanal"], "hinweis": "nur eine Quelle (Nebenangaben)" },
+    { "angabe": "Ägyptische Zwangsarbeiter bis 1864, danach nur freie Arbeiter", "quellen": ["https://de.wikipedia.org/wiki/Suezkanal"], "hinweis": "nur eine Quelle; Zahlen zu Toten sind laut Wikipedia unbelegt, daher nicht im Post" },
+    { "angabe": "Wassertiefe 1869 acht Meter, seit 2010 24 Meter; Verlauf über Timsahsee (Ismailia) und Bitterseen nach Suez", "quellen": ["https://de.wikipedia.org/wiki/Suezkanal"], "hinweis": "nur eine Quelle (Nebenangaben)" }
+  ]
+}

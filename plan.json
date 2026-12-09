@@ -58,6 +58,7 @@
     { "datum": "2027-01-04", "post": "053-walhalla", "freigabe": true, "erstellt": "2026-12-08T05:28" },
     { "datum": "2027-01-05", "post": "054-alhambra", "freigabe": true, "erstellt": "2026-12-08T05:32" },
     { "datum": "2027-01-06", "post": "055-chrysler-building", "freigabe": true, "erstellt": "2026-12-09T05:13" },
-    { "datum": "2027-01-07", "post": "056-voelklinger-huette", "freigabe": true, "erstellt": "2026-12-09T05:18" }
+    { "datum": "2027-01-07", "post": "056-voelklinger-huette", "freigabe": true, "erstellt": "2026-12-09T05:18" },
+    { "datum": "2027-01-08", "post": "057-suezkanal", "freigabe": true, "erstellt": "2026-12-09T05:22" }
   ]
 }
