@@ -61,7 +61,7 @@
   {"name": "Forth Bridge", "art": "Brücke", "region": "Europa"},
   {"name": "Drei-Schluchten-Talsperre", "art": "Staudamm", "region": "Welt"},
   {"name": "Wiener Riesenrad", "art": "Turm", "region": "DACH"},
-  {"name": "Humboldt Forum (Berliner Schloss)", "art": "Schloss", "region": "DACH"},
+  {"name": "Humboldt Forum (Berliner Schloss)", "art": "Schloss", "region": "DACH", "post": "059-berliner-schloss"},
   {"name": "Notre-Dame de Paris", "art": "Kirche", "region": "Europa", "post": "025-notre-dame-de-paris"},
   {"name": "Petronas Towers", "art": "Hochhaus", "region": "Welt", "post": "047-petronas-towers"},
   {"name": "Köhlbrandbrücke", "art": "Brücke", "region": "DACH"},

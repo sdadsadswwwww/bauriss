@@ -1,0 +1,94 @@
+{
+  "nr": "059",
+  "titel": "Berliner Schloss",
+  "zeichnungen": "schloss",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Heute Humboldt Forum, Berlin-Mitte",
+      "vorsatz": "über",
+      "zahl": "100",
+      "headline": "Millionen Spenden",
+      "aufhaenger": "Die Barockfassade zahlen <em>Spender</em>.",
+      "figur": { "fn": "hfAnsicht", "s": 4.2 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1443–1950 · Das alte Schloss",
+      "headline": "Gesprengt nach dem Krieg",
+      "text": ["1443 wird der Grundstein gelegt, ab 1698 baut Andreas Schlüter barock um. 1950 lässt die SED die Ruine <em>sprengen</em>."],
+      "figur": { "fn": "hfAnsicht", "weg": true }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2002–2008 · Der Plan",
+      "headline": "Außen Barock, innen modern",
+      "text": ["Der Bundestag beschließt 2002 den Wiederaufbau. Franco Stella baut drei Barockfassaden nach, die Spreeseite wird <em>modern</em>."],
+      "figur": { "fn": "hfGrundriss" }
+    },
+    {
+      "typ": "balken",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Der Bund trägt den Großteil",
+      "text": ["Finanzplan von 2015, Obergrenze 595&nbsp;Millionen Euro. Die Fassaden sollen aus <em>Spenden</em> kommen."],
+      "balken": [
+        { "wert": 483, "anzeige": "483 Mio. €", "name": "Bund", "zusatz": "" },
+        { "wert": 80, "anzeige": "80 Mio. €", "name": "Spenden", "zusatz": "", "akzent": true },
+        { "wert": 32, "anzeige": "32 Mio. €", "name": "Land Berlin", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Kuppel",
+      "headline": "Spender zahlen mehr",
+      "text": ["Auch die Kuppel kommt aus Spenden. Bis 2022 sammelt der Förderverein Berliner Schloss <em>117&nbsp;Millionen</em> Euro."],
+      "figur": { "fn": "hfAnsicht", "akzent": "kuppel" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "2002–2020 · Die Zeit",
+      "headline": "Sieben Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 2000,
+        "bis": 2022,
+        "phasen": [
+          { "von": 2013.45, "bis": 2020.96, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 2002.5, "label": "2002", "text": "Bundestag beschließt Bau" },
+          { "jahr": 2008.9, "label": "2008", "text": "Entwurf von Franco Stella" },
+          { "jahr": 2013.45, "label": "2013", "text": "Grundstein am 12. Juni" },
+          { "jahr": 2015.45, "label": "2015", "text": "Richtfest" },
+          { "jahr": 2020.96, "label": "2020", "text": "Eröffnung, zuerst digital" }
+        ]
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Neu gebaut bis 2020, heute Humboldt Forum.", "frage": "Wer zahlt die Fassade?", "figur": { "fn": "hfAnsicht" } },
+    "zeichnung": { "zahl": "70", "aussage": "Meter hoch ist die Kuppel", "figur": { "fn": "hfAnsicht", "akzent": "kuppel" } },
+    "antwort": { "kicker": "Wer zahlt die Fassade?", "vorsatz": "über", "zahl": "100", "einheit": "Millionen Euro", "antwort": "Private <em>Spender</em>.", "zusatz": "Gesammelt hat sie ein Förderverein." }
+  },
+  "quellen": ["Wikipedia: Berliner Schloss, Wiederaufbau des Berliner Schlosses", "Bundesregierung: Bericht zum Bau des Humboldt Forums (Stand 09/2015)", "Deutscher Bundestag: hib 41/2022", "Abruf 12/2026"],
+  "caption": [
+    "1950 ließ die SED das kriegsbeschädigte Berliner Schloss sprengen. Von 2013 bis 2020 entstand es neu, außen zum großen Teil barock, innen als Humboldt Forum.",
+    "Den Großteil zahlte der Bund. Für Fassaden und Kuppel sammelte ein Förderverein über 100 Millionen Euro.",
+    "Warst du schon im Schlüterhof?"
+  ],
+  "hashtags": ["berlinerschloss", "humboldtforum", "berlin", "schloss", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Spenden für den Wiederaufbau über 100 Mio. Euro: Förderverein hat 117 Mio. Euro eingeworben (Stand 2022); Spenden von über 120 Mio. Euro", "quellen": ["https://www.bundestag.de/presse/hib/kurzmeldungen-880160", "https://de.wikipedia.org/wiki/Wiederaufbau_des_Berliner_Schlosses"], "hinweis": "auf „über 100 Millionen“ gerundet, weil die Quellen 117 bzw. über 120 Mio. nennen" },
+    { "angabe": "Historische Fassaden aus Spenden zu finanzieren; Bundestag beschloss den Wiederaufbau unter der Auflage der Spendenfinanzierung der Fassade", "quellen": ["https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Archiv/schloss_humboldt_forum_bericht_bf.pdf", "https://de.wikipedia.org/wiki/Wiederaufbau_des_Berliner_Schlosses"] },
+    { "angabe": "Finanzplan nach Beschlüssen von 2011 und 2015: Bund 483 Mio. Euro, Spenden 80 Mio. Euro, Land Berlin 32 Mio. Euro, Kostenobergrenze 595 Mio. Euro", "quellen": ["https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Archiv/schloss_humboldt_forum_bericht_bf.pdf"], "hinweis": "nur eine Quelle (Behörde, Bericht der Bundesregierung, Stand 09/2015); Wikipedia nennt 590 Mio. Obergrenze 2011 und 80 Mio. Spendenziel; Gesamtkosten rund 682 Mio. nur Wikipedia, daher nicht im Post" },
+    { "angabe": "Kuppel aus zusätzlichen Spenden (Option vollständige Rekonstruktion Kuppel und Innenportale 25,5 Mio. Euro; anonymer Großspender)", "quellen": ["https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Archiv/schloss_humboldt_forum_bericht_bf.pdf", "https://de.wikipedia.org/wiki/Wiederaufbau_des_Berliner_Schlosses"] },
+    { "angabe": "Grundstein 1443; Umbau durch Andreas Schlüter ab 1698; 1950 auf Beschluss der SED gesprengt; Kuppel 70 m hoch", "quellen": ["https://de.wikipedia.org/wiki/Berliner_Schloss"], "hinweis": "nur eine Quelle (Nebenangaben)" },
+    { "angabe": "Bundestagsbeschluss 2002; Wettbewerb 2008, Entwurf Franco Stella; drei barocke Fassaden, Spreeseite modern; Grundstein 12. Juni 2013; Richtfest 12. Juni 2015; Eröffnung 16. Dezember 2020 digital", "quellen": ["https://de.wikipedia.org/wiki/Wiederaufbau_des_Berliner_Schlosses", "https://de.wikipedia.org/wiki/Humboldt_Forum"], "hinweis": "nur Wikipedia (Nebenangaben); Bundestagsbeschluss 2007 zur Umsetzung auch im Bericht der Bundesregierung" }
+  ]
+}
