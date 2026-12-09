@@ -80,7 +80,7 @@
   {"name": "Kapellbrücke Luzern", "art": "Brücke", "region": "DACH"},
   {"name": "Atomium", "art": "Denkmal", "region": "Europa"},
   {"name": "Shinkansen-Strecke Tokio–Osaka", "art": "Bahn", "region": "Welt"},
-  {"name": "Völklinger Hütte", "art": "Industriebau", "region": "DACH"},
+  {"name": "Völklinger Hütte", "art": "Industriebau", "region": "DACH", "post": "056-voelklinger-huette"},
   {"name": "Berliner Dom", "art": "Kirche", "region": "DACH"},
   {"name": "Themsetunnel von Brunel", "art": "Tunnel", "region": "Europa"},
   {"name": "Cristo Redentor", "art": "Denkmal", "region": "Welt"},

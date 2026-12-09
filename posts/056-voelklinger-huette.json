@@ -1,0 +1,107 @@
+{
+  "nr": "056",
+  "titel": "Völklinger Hütte",
+  "zeichnungen": "voelklingen",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Eisenwerk in Völklingen an der Saar",
+      "zahl": "6",
+      "headline": "Hochöfen",
+      "aufhaenger": "Getragen wird das Erbe <em>vom Saarland</em>.",
+      "figur": { "fn": "vhReihe" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1873–1883 · Der Anfang",
+      "headline": "Ein Fehlstart an der Saar",
+      "text": ["Julius Buch gründet 1873 ein Walzwerk. Gegen billiges Eisen aus Großbritannien kommt er nicht an. Carl Röchling kauft die Anlage und setzt auf <em>Roheisen</em>."],
+      "figur": { "fn": "vhReihe", "akzent": false, "s": 10 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1911 · Der Kniff",
+      "headline": "Erz und Koks fahren durch die Luft",
+      "text": ["Hängebahnwagen wie bei der Wuppertaler Schwebebahn bringen den Rohstoff zu den Öfen. Ein Schrägaufzug zieht sie <em>am Seil</em> hinauf zur Gicht."],
+      "figur": { "fn": "vhAnlage" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Hochofen",
+      "headline": "Heißer Wind von unten",
+      "text": ["Winderhitzer heizen die Luft für den Ofen auf bis zu 1200&nbsp;°C. Oben kommen Koks und Erz hinein, unten fließt <em>Roheisen</em> heraus."],
+      "figur": { "fn": "vhOfen" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1915–1944 · Zwangsarbeit",
+      "headline": "Arbeit unter Zwang",
+      "text": ["In beiden Weltkriegen müssen Gefangene und Zwangsarbeiter hier arbeiten, unter <em>unmenschlichen</em> Bedingungen."],
+      "punkte": [
+        { "wert": "12.393", "name": "1942 bis 1944", "zusatz": "Männer und Frauen" },
+        { "wert": "261", "name": "Tote", "zusatz": "im Zweiten Weltkrieg" },
+        { "wert": "1446", "name": "1915 bis 1918", "zusatz": "bis zu" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1873–1994 · Die Zeit",
+      "headline": "Über 100 Jahre Roheisen",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1870,
+        "bis": 2000,
+        "phasen": [
+          { "von": 1883, "bis": 1986, "art": "bau", "text": "Roheisen" }
+        ],
+        "marken": [
+          { "jahr": 1873, "label": "1873", "text": "Julius Buch gründet das Werk" },
+          { "jahr": 1883, "label": "1883", "text": "Erster Hochofen angeblasen" },
+          { "jahr": 1965, "label": "1965", "text": "Über 17.000 Beschäftigte" },
+          { "jahr": 1986, "label": "1986", "text": "Die Hochöfen gehen aus" },
+          { "jahr": 1994, "label": "1994", "text": "Welterbe der UNESCO" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Seit 1999 · Die Pointe",
+      "headline": "Vom Eisenwerk zum Welterbe",
+      "text": ["Das Saarland gründet 1999 eine Trägergesellschaft und ist ihr <em>Gesellschafter</em>."],
+      "punkte": [
+        { "wert": "4,5 Mio.", "name": "Besucher", "zusatz": "seit 1999" },
+        { "wert": "7,46 ha", "name": "Welterbe", "zusatz": "vom Werksgelände" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Ein Eisenwerk an der Saar, heute Welterbe.", "frage": "Wer trägt es heute?", "figur": { "fn": "vhReihe" } },
+    "zeichnung": { "zahl": "27", "aussage": "Meter hoch liegt die Gicht", "figur": { "fn": "vhAnlage" } },
+    "antwort": { "kicker": "Wer trägt es heute?", "zahl": "1994", "einheit": "Welterbe der UNESCO", "antwort": "Getragen <em>vom Saarland</em>.", "zusatz": "Das Land gründet 1999 die Trägergesellschaft." }
+  },
+  "quellen": ["Wikipedia: Völklinger Hütte", "Weltkulturerbe Völklinger Hütte: Geschichte, Zwangsarbeit, Unternehmensstruktur", "Abruf 12/2026"],
+  "caption": [
+    "Ab 1883 erzeugte die Völklinger Hütte über hundert Jahre lang Roheisen, in beiden Weltkriegen auch mit Zwangsarbeitern. 1986 gingen die Hochöfen aus.",
+    "1994 wurde das Eisenwerk Welterbe der UNESCO. Getragen wird es von einer Gesellschaft des Saarlandes.",
+    "Warst du schon einmal dort?"
+  ],
+  "hashtags": ["voelklingerhuette", "weltkulturerbe", "voelklingen", "industriekultur", "saarland", "ingenieurbau", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Sechs Hochöfen, alle von der Hängebahnanlage versorgt", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte", "https://voelklinger-huette.org/de/weltkulturerbe/geschichte/"] },
+    { "angabe": "Trägerorganisation 1999 vom Saarland gegründet; Gesellschafter ist das Saarland", "quellen": ["https://voelklinger-huette.org/de/weltkulturerbe/geschichte/", "https://voelklinger-huette.org/de/ueber-uns/die-unternehmensstruktur/", "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"], "hinweis": "Wikipedia: Trägergesellschaft löst 1999 die Stiftung ab, das Saarland beruft den Generaldirektor; Gesellschafter nur auf der Seite des Betreibers; Kosten des Erhalts nicht gefunden" },
+    { "angabe": "1873 gründet Julius Buch ein Puddel- und Walzwerk; nach sechs Jahren geschlossen wegen billiger Importe britischen Roheisens", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte", "https://voelklinger-huette.org/de/weltkulturerbe/geschichte/"] },
+    { "angabe": "Carl Röchling kauft die stillgelegte Anlage (1881) und setzt auf Roheisen; erster Hochofen 1883", "quellen": ["https://voelklinger-huette.org/de/weltkulturerbe/geschichte/", "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"], "hinweis": "Jahr 1883 nur beim Betreiber, Wikipedia: wenig später nach 1881" },
+    { "angabe": "Hängebahnanlage ab 1911 (1911–1914), Hängebahnwagen wie die Wuppertaler Schwebebahn, Schrägaufzug mit Kabel zur Gichtbühne", "quellen": ["https://voelklinger-huette.org/de/weltkulturerbe/geschichte/", "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"] },
+    { "angabe": "Gichtbühne auf 27 m; Hochofen 27 m hoch; Winderhitzer erhitzen die Luft auf bis zu 1200 °C; Koks und Erz von oben, Roheisen-Abstich unten", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"], "hinweis": "nur eine Quelle (Nebenangaben)" },
+    { "angabe": "Zwangsarbeit: 1915–1918 bis zu 1446 laut Firmenchronik; 1942 bis November 1944 12.393 Männer und Frauen; 261 Tote; unmenschliche Bedingungen", "quellen": ["https://voelklinger-huette.org/de/weltkulturerbe/zwangsarbeit/", "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"], "hinweis": "12.393 nur Wikipedia; 1446 und 261 in beiden Quellen" },
+    { "angabe": "1965 über 17.000 Beschäftigte; 1986 Roheisenphase stillgelegt; 1994 Welterbe der UNESCO", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte", "https://voelklinger-huette.org/de/weltkulturerbe/geschichte/"] },
+    { "angabe": "Seit 1999 mehr als 4,5 Millionen Besucher", "quellen": ["https://voelklinger-huette.org/de/weltkulturerbe/geschichte/"], "hinweis": "nur eine Quelle (Betreiber)" },
+    { "angabe": "Welterbe 7,46 Hektar von rund 260 Hektar Werksgelände", "quellen": ["https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"], "hinweis": "nur eine Quelle" }
+  ]
+}
