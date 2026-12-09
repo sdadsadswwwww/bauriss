@@ -3,18 +3,18 @@
 <!-- ideen-pool anfang: wird von ideen.py geschrieben, nicht von Hand ändern -->
 ## Reihenfolge aus dem Ideen-Pool
 
-Stand 08.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
+Stand 09.12.2026 04:22. Quelle: Blatt „Ideen-Pool“ im Unternehmens-Playbook (Bewertung und Begründung je Idee, mein Votum als Inhaber). Dieser Abschnitt geht der übrigen Themenliste vor (bei Bauriss auch dem Vorschlag aus `stand`); die Regeln für Recherche, Quellen, Belege und Abstand gelten weiter. Scheitert ein Thema an ihnen, das nächste nehmen und den Grund im Bericht nennen. Ein Jahrestag oder eine neue amtliche Zahl genau am Tag geht weiterhin vor. Der Wochenbericht ändert diesen Abschnitt nicht; er wird bei jedem Abgleich neu geschrieben.
 
 **Als Nächstes, in dieser Reihenfolge** (für freie Tage ohne festes Thema):
 
-1. **Taj Mahal**: Über 20 Jahre Bauzeit für ein Grabmal: Wer hat es bezahlt, und wie viele haben daran gebaut?
-2. **Petersdom**: Der Ablasshandel für den Bau des Petersdoms: Wie wurde die größte Kirche der Christenheit bezahlt?
-3. **Landwasserviadukt**: Ein Viadukt der Rhätischen Bahn, 1902 ohne Gerüst aus Stein hochgemauert: Wie ging das, und was hat es gekostet?
-4. **Walhalla**: Ein Tempel über der Donau, den ein König bauen ließ: Was hat er gekostet?
-5. **Alhambra**: Die Festung der Nasriden über Granada: Wer hat sie gebaut, und wer hat sie bezahlt?
-6. **Chrysler Building**: 1930 für kurze Zeit das höchste Gebäude der Welt: Wer hat es bezahlt, und wer hat das Rennen um die Höhe gewonnen?
-7. **Völklinger Hütte**: Ein stillgelegtes Eisenwerk als Welterbe: Wie wurde aus Rost ein Kulturerbe?
-8. **Suezkanal**: 1869 eröffnet, 2021 von einem einzigen Schiff blockiert: Wer hat den Kanal bezahlt?
+1. **Chrysler Building**: 1930 für kurze Zeit das höchste Gebäude der Welt: Wer hat es bezahlt, und wer hat das Rennen um die Höhe gewonnen?
+2. **Völklinger Hütte**: Ein stillgelegtes Eisenwerk als Welterbe: Wie wurde aus Rost ein Kulturerbe?
+3. **Suezkanal**: 1869 eröffnet, 2021 von einem einzigen Schiff blockiert: Wer hat den Kanal bezahlt?
+4. **Rendsburger Hochbrücke**: 1913 über den Nord-Ostsee-Kanal gebaut, mit einer Schwebefähre darunter: Was hat die Brücke gekostet, und wer hat sie bezahlt?
+5. **Humboldt Forum (Berliner Schloss)**: Das Berliner Schloss als Neubau: Wer hat die barocke Fassade bezahlt, und was kostete der Rest?
+6. **Kraftwerk Kaprun**: Hochgebirgsstauseen in den Hohen Tauern, 1938 begonnen und 1955 fertig: Wer hat gebaut, und wer hat bezahlt?
+7. **Aachener Dom**: Die Pfalzkapelle Karls des Großen, 1978 das erste deutsche Welterbe: Wie wurde der Bau über 1.200 Jahre bezahlt?
+8. **Leipziger Hauptbahnhof**: 1915 eröffnet, einer der größten Kopfbahnhöfe Europas: Warum bauten zwei Staatsbahnen ihn gemeinsam?
 
 **Jetzt nicht nehmen** (auch nicht, wenn die Liste sie vorschlägt):
 
