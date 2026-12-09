@@ -37,7 +37,7 @@
   {"name": "Öresundbrücke", "art": "Brücke", "region": "Europa", "post": "044-oeresundbruecke"},
   {"name": "Cheops-Pyramide", "art": "Antike", "region": "Welt"},
   {"name": "Völkerschlachtdenkmal", "art": "Denkmal", "region": "DACH", "post": "029-voelkerschlachtdenkmal"},
-  {"name": "Rendsburger Hochbrücke", "art": "Brücke", "region": "DACH"},
+  {"name": "Rendsburger Hochbrücke", "art": "Brücke", "region": "DACH", "post": "058-rendsburger-hochbruecke"},
   {"name": "Schiefer Turm von Pisa", "art": "Turm", "region": "Europa"},
   {"name": "Großglockner-Hochalpenstraße", "art": "Straße", "region": "DACH", "post": "028-grossglockner-hochalpenstrasse"},
   {"name": "Brooklyn Bridge", "art": "Brücke", "region": "Welt"},

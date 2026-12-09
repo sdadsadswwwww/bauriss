@@ -1,0 +1,110 @@
+{
+  "nr": "058",
+  "titel": "Rendsburger Hochbrücke",
+  "zeichnungen": "rendsburg",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Bahnbrücke über den Nord-Ostsee-Kanal",
+      "vorsatz": "rund",
+      "zahl": "170",
+      "headline": "Millionen Euro",
+      "aufhaenger": "Die Bahn zahlt <em>21 Jahre Sanierung</em>.",
+      "figur": { "fn": "rbAnsicht", "s": 2.6 }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1911 · Das Problem",
+      "headline": "Hoch genug für Kriegsschiffe",
+      "text": ["Schiffe brauchen 42&nbsp;Meter Platz nach oben. Doch der Bahnhof liegt nur wenige hundert Meter vom <em>Kanal</em> entfernt."],
+      "figur": { "fn": "rbAnsicht", "beschriftung": "mass" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kniff",
+      "headline": "Eine Schleife um die Stadt",
+      "text": ["Ingenieur Friedrich Voß führt die Gleise über eine rund 4,5&nbsp;km lange <em>Schleife</em> nach oben. Die Strecke kreuzt sich dabei selbst."],
+      "figur": { "fn": "rbSchleife" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Technik",
+      "headline": "Gebaut ohne Gerüst im Kanal",
+      "text": ["Die Träger wachsen von beiden Ufern aus Stück für Stück zur Mitte. So bleibt der Kanal für die <em>Schiffe</em> frei."],
+      "figur": { "fn": "rbAnsicht", "variante": "bau" }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1911–1913 · Der Bau",
+      "headline": "Stahl in Rekordmenge",
+      "text": ["Rund 350 Arbeiter bauen die Brücke. <em>Sieben</em> von ihnen sterben bei der Montage."],
+      "punkte": [
+        { "wert": "17.700 t", "name": "Stahl", "zusatz": "rund" },
+        { "wert": "2,5 km", "name": "Stahlbau", "zusatz": "mit den Rampen" },
+        { "wert": "7", "name": "Tote", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Seit 1913 · Die Fähre",
+      "headline": "Eine Fähre hängt am Stahl",
+      "text": ["Unter der Brücke hängt eine Schwebefähre. Sie bringt bis zu vier Autos und 100&nbsp;Menschen über den Kanal, <em>kostenlos</em>."],
+      "figur": { "fn": "rbAnsicht", "variante": "faehre" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1993–2022 · Die Zeit",
+      "headline": "21 Jahre Sanierung",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1988,
+        "bis": 2025,
+        "phasen": [
+          { "von": 1993, "bis": 2014.95, "art": "bau", "text": "Sanierung" }
+        ],
+        "marken": [
+          { "jahr": 1993, "label": "1993", "text": "Sanierung beginnt" },
+          { "jahr": 2014.95, "label": "2014", "text": "Wieder zweigleisig" },
+          { "jahr": 2022.2, "label": "2022", "text": "Neue Schwebefähre" }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Die Bahn zahlt die Kur",
+      "text": ["Schon beim Bau übernimmt die Bahnverwaltung Mehrkosten. Die Sanierung bezahlt die <em>Deutsche Bahn</em>."],
+      "punkte": [
+        { "wert": "170 Mio.", "name": "Euro Sanierung", "zusatz": "rund" },
+        { "wert": "21", "name": "Jahre Bauarbeiten", "zusatz": "1993 bis 2014" }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Eisenbahnbrücke über den Nord-Ostsee-Kanal.", "frage": "Wer zahlt die Sanierung?", "figur": { "fn": "rbAnsicht" } },
+    "zeichnung": { "zahl": "42", "aussage": "Meter Platz nach oben", "figur": { "fn": "rbAnsicht" } },
+    "antwort": { "kicker": "Wer zahlt die Sanierung?", "vorsatz": "rund", "zahl": "170", "einheit": "Millionen Euro", "antwort": "Die <em>Deutsche Bahn</em>.", "zusatz": "Von 1993 bis 2014 wird die Brücke erneuert." }
+  },
+  "quellen": ["Wikipedia: Rendsburger Hochbrücke", "ingenieur.de: Rendsburger Hochbrücke", "Abruf 12/2026"],
+  "caption": [
+    "Seit 1913 führt die Rendsburger Hochbrücke die Bahn in 42 Metern Höhe über den Nord-Ostsee-Kanal. Um hinaufzukommen, fahren die Züge eine Schleife um die Stadt.",
+    "Von 1993 bis 2014 sanierte die Deutsche Bahn sie für rund 170 Millionen Euro.",
+    "Kennst du jemanden aus Rendsburg?"
+  ],
+  "hashtags": ["rendsburgerhochbruecke", "schwebefaehre", "rendsburg", "bruecke", "ingenieurbau", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Sanierung 1993 bis 2014 für rund 170 Mio. Euro durch die Deutsche Bahn; Abschluss 14. Dezember 2014, wieder zweigleisig", "quellen": ["https://de.wikipedia.org/wiki/Rendsburger_Hochbr%C3%BCcke", "https://www.ingenieur.de/technik/fachbereiche/bau/rendsburger-hochbruecke-die-geniale-loesung-hinter-der-schleife/"], "hinweis": "Wikipedia: mit rund 170 Mio. Euro veranschlagt; ingenieur.de: investierte die Deutsche Bahn rund 170 Mio. €. Baukosten 13,4 Mio. Goldmark nur bei Wikipedia, daher nicht im Post" },
+    { "angabe": "Lichte Höhe 42 m für die Schiffe, auch große Kriegsschiffe; Bahnhof nur wenige hundert Meter vom Kanal", "quellen": ["https://de.wikipedia.org/wiki/Rendsburger_Hochbr%C3%BCcke", "https://www.ingenieur.de/technik/fachbereiche/bau/rendsburger-hochbruecke-die-geniale-loesung-hinter-der-schleife/"], "hinweis": "Wikipedia: Bahnhof 600 m bzw. knapp ein Kilometer vom Kanal" },
+    { "angabe": "Schleife rund 4,5 km lang, Strecke kreuzt sich selbst; Ingenieur Friedrich Voß", "quellen": ["https://de.wikipedia.org/wiki/Rendsburger_Hochbr%C3%BCcke", "https://www.ingenieur.de/technik/fachbereiche/bau/rendsburger-hochbruecke-die-geniale-loesung-hinter-der-schleife/"], "hinweis": "Selbstkreuzung nur ingenieur.de" },
+    { "angabe": "Hauptbrücke 317 m, Stützweite 140 m; Gerberträger; Freivorbau von beiden Ufern ohne Gerüst im Kanal", "quellen": ["https://de.wikipedia.org/wiki/Rendsburger_Hochbr%C3%BCcke", "https://www.ingenieur.de/technik/fachbereiche/bau/rendsburger-hochbruecke-die-geniale-loesung-hinter-der-schleife/"], "hinweis": "140 m nur Wikipedia" },
+    { "angabe": "Rund 17.700 t Stahl (Wikipedia 17.740 t); Stahlkonstruktion fast 2,5 km lang (Wikipedia 2486 m); rund 350 Arbeiter; sieben Tote", "quellen": ["https://de.wikipedia.org/wiki/Rendsburger_Hochbr%C3%BCcke", "https://www.ingenieur.de/technik/fachbereiche/bau/rendsburger-hochbruecke-die-geniale-loesung-hinter-der-schleife/"], "hinweis": "350 Arbeiter nur Wikipedia; Rekord der schwersten Stahlkonstruktion nicht übernommen" },
+    { "angabe": "Bahn- und Kanalbauverwaltung übernehmen Mehrkosten (Viadukt statt Damm)", "quellen": ["https://de.wikipedia.org/wiki/Rendsburger_Hochbr%C3%BCcke", "https://www.ingenieur.de/technik/fachbereiche/bau/rendsburger-hochbruecke-die-geniale-loesung-hinter-der-schleife/"] },
+    { "angabe": "Schwebefähre: bis zu vier Fahrzeuge und 100 Fußgänger, Übersetzen unentgeltlich; neue Fähre seit 4. März 2022; Eröffnung der Brücke 1. Oktober 1913, Bau ab 1911", "quellen": ["https://de.wikipedia.org/wiki/Rendsburger_Hochbr%C3%BCcke"], "hinweis": "nur eine Quelle (Nebenangaben); ingenieur.de nennt die Schwebefähre ohne diese Zahlen" }
+  ]
+}
