@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-09T06:58",
+  "stand": "2026-12-10T07:05",
   "konto": {
     "follower": 7,
-    "beitraege": 62
+    "beitraege": 65
   },
   "medien": [
     {
@@ -587,10 +587,10 @@
       "datum": "2026-12-08",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 88,
+      "reichweite": 90,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 92,
+      "aufrufe": 94,
       "interaktionen": 0
     },
     {
@@ -602,7 +602,31 @@
       "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 6,
+      "aufrufe": 8,
+      "interaktionen": 0
+    },
+    {
+      "post": "027-empire-state-building",
+      "art": "reel",
+      "datum": "2026-12-09",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 88,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 98,
+      "interaktionen": 0
+    },
+    {
+      "post": "027-empire-state-building",
+      "art": "carousel",
+      "datum": "2026-12-09",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 2,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 3,
       "interaktionen": 0
     }
   ]
