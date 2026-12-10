@@ -96,7 +96,7 @@
   {"name": "Dresdner Zwinger", "art": "Schloss", "region": "DACH"},
   {"name": "Alhambra", "art": "Burg", "region": "Europa", "post": "054-alhambra"},
   {"name": "Angkor Wat", "art": "Tempel", "region": "Welt"},
-  {"name": "Teilchenbeschleuniger LHC am CERN", "art": "Forschungsbau", "region": "DACH"},
+  {"name": "Teilchenbeschleuniger LHC am CERN", "art": "Forschungsbau", "region": "DACH", "post": "063-lhc-cern"},
   {"name": "Hohenzollernbrücke Köln", "art": "Brücke", "region": "DACH"},
   {"name": "Moskauer Metro", "art": "Bahn", "region": "Europa"},
   {"name": "CN Tower", "art": "Turm", "region": "Welt"},

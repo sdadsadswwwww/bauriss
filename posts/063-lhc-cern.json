@@ -1,0 +1,240 @@
+{
+  "nr": "063",
+  "titel": "LHC am CERN",
+  "zeichnungen": "lhc",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Teilchenbeschleuniger bei Genf",
+      "vorsatz": "rund",
+      "zahl": "27",
+      "headline": "Kilometer Ring",
+      "aufhaenger": "Gebaut im Tunnel <em>des Vorgängers</em>.",
+      "figur": {
+        "fn": "lhcRing"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Tunnel",
+      "headline": "Schräg unter der Erde",
+      "text": [
+        "Der LHC liegt im Tunnel des früheren Beschleunigers LEP. Er ist leicht geneigt, damit er <em>unter dem Jura</em> nicht zu tief liegt."
+      ],
+      "figur": {
+        "fn": "lhcTiefe"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Magnete",
+      "headline": "Kälter als das All",
+      "text": [
+        "1232 supraleitende Magnete halten die Teilchen auf ihrer Bahn. Sie werden auf <em>−271&nbsp;°C</em> gekühlt."
+      ],
+      "figur": {
+        "fn": "lhcMagnet"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1994–2008 · Die Zeit",
+      "headline": "14 Jahre bis zum Start",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1994,
+        "bis": 2010.5,
+        "phasen": [
+          {
+            "von": 1996,
+            "bis": 2008.69,
+            "art": "bau"
+          }
+        ],
+        "marken": [
+          {
+            "jahr": 1994.95,
+            "label": "1994",
+            "text": "CERN-Rat stimmt zu"
+          },
+          {
+            "jahr": 1996,
+            "label": "1996",
+            "text": "Bau beginnt"
+          },
+          {
+            "jahr": 2006,
+            "label": "2006",
+            "text": "Alle Hauptmagnete fertig"
+          },
+          {
+            "jahr": 2008.69,
+            "label": "2008",
+            "text": "Start am 10. September"
+          },
+          {
+            "jahr": 2009.89,
+            "label": "2009",
+            "text": "Neustart nach Panne"
+          }
+        ]
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "Was hat er gekostet?",
+      "headline": "Milliarden Franken",
+      "text": [
+        "So viel kostet das Material laut CERN. Ihre Detektoren zahlen die Experimente <em>meist selbst</em>."
+      ],
+      "punkte": [
+        {
+          "wert": "4,3 Mrd.",
+          "name": "Franken gesamt",
+          "zusatz": ""
+        },
+        {
+          "wert": "3,8 Mrd.",
+          "name": "Maschine, Hallen",
+          "zusatz": ""
+        },
+        {
+          "wert": "0,5 Mrd.",
+          "name": "Detektoren",
+          "zusatz": "Anteil des CERN"
+        }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Die Mitgliedstaaten",
+      "text": [
+        "Das CERN lebt von den Beiträgen seiner Mitgliedstaaten. Zum LHC tragen auch <em>Japan, die USA und Indien</em> bei."
+      ],
+      "figur": {
+        "fn": "lhcRing",
+        "akzent": false
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "Teilchenbeschleuniger unter Genf.",
+      "frage": "Wer bezahlt das CERN?",
+      "figur": {
+        "fn": "lhcRing"
+      }
+    },
+    "zeichnung": {
+      "zahl": "27",
+      "aussage": "Kilometer im Kreis",
+      "figur": {
+        "fn": "lhcRing"
+      }
+    },
+    "antwort": {
+      "kicker": "Wer bezahlt das CERN?",
+      "zahl": "1,2",
+      "einheit": "Mrd. Franken im Jahr",
+      "antwort": "<em>Die Mitgliedstaaten</em>.",
+      "zusatz": "So groß ist das Jahresbudget des CERN."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Large Hadron Collider, CERN",
+    "CERN: Facts and figures about the LHC",
+    "SBFI: CERN",
+    "weltmaschine.de",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "Der LHC am CERN bei Genf ist ein rund 27 Kilometer langer Ring, gebaut im Tunnel seines Vorgängers LEP. Im September 2008 umrundete der erste Protonenstrahl den Ring.",
+    "Das Material für den Bau kostete laut CERN rund 4,3 Milliarden Franken. Getragen wird das CERN von seinen Mitgliedstaaten.",
+    "Kennst du jemanden, der am CERN arbeitet?"
+  ],
+  "hashtags": [
+    "lhc",
+    "cern",
+    "genf",
+    "teilchenbeschleuniger",
+    "forschung",
+    "ingenieurbau",
+    "baugeschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "Ring von 26,7 km (Umfang 26.659 m); CERN: 27-kilometre ring",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Large_Hadron_Collider",
+        "https://home.cern/resources/faqs/facts-and-figures-about-lhc"
+      ],
+      "hinweis": "auf „rund 27“ gerundet"
+    },
+    {
+      "angabe": "Im Tunnel des früheren LEP gebaut; Tunnel 50 bis 175 m tief mit 1,4 % Neigung, damit die Tiefe unter dem Jura möglichst gering ist; CERN: Tunnel 100 m unter der Erde",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Large_Hadron_Collider",
+        "https://home.cern/resources/faqs/facts-and-figures-about-lhc",
+        "https://wissenschaft.de/artikel/hoeher-groesser-weiter"
+      ],
+      "hinweis": "Tiefenangaben 50 und 175 m und Neigung nur Wikipedia (Nebenangaben); wissenschaft.de: Tunnel Ende der 1980er-Jahre für ein früheres Experiment gegraben"
+    },
+    {
+      "angabe": "1232 supraleitende Dipolmagnete; Betriebstemperatur 1,9 K (−271,25 °C)",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Large_Hadron_Collider",
+        "https://home.cern/resources/faqs/facts-and-figures-about-lhc",
+        "https://www.weltmaschine.de/cern_und_lhc/lhc/zahlen_und_fakten/"
+      ],
+      "hinweis": "auf −271 °C gerundet; „kälter als das All“ nach CERN (colder than outer space) und weltmaschine.de"
+    },
+    {
+      "angabe": "CERN-Rat genehmigt Bau im Dezember 1994; Bau und Montage 1996–2008; Start 10. September 2008; Neustart nach Defekt 20. November 2009; alle Hauptmagnete 2006 fertig",
+      "quellen": [
+        "https://home.cern/resources/faqs/facts-and-figures-about-lhc",
+        "https://de.wikipedia.org/wiki/Large_Hadron_Collider"
+      ],
+      "hinweis": "Magnete 2006 und Neustart nur Wikipedia (Nebenangaben)"
+    },
+    {
+      "angabe": "Baukosten (Material) laut CERN: insgesamt 4332 Mio. CHF, davon LHC-Maschine und Bereiche 3756 Mio., CERN-Anteil an Detektoren und Detektorbereichen 493 Mio., Computing 83 Mio.; Experimente sind eigenständig und unabhängig vom CERN finanziert, alle Detektoren zusammen etwa 1500 Mio. CHF",
+      "quellen": [
+        "https://home.cern/resources/faqs/facts-and-figures-about-lhc"
+      ],
+      "hinweis": "nur eine Quelle (Betreiber), daher nicht auf dem Titelblatt und nicht im Reel; gerundet auf 4,3 / 3,8 / 0,5 Mrd.; Wikipedia nennt etwa 3 Mrd. Euro ohne Detektoren, wissenschaft.de schätzt etwa 5 Mrd. Euro"
+    },
+    {
+      "angabe": "CERN finanziert sich aus Beiträgen der Mitgliedstaaten; Jahresbudget rund 1,2 Mrd. CHF (Wikipedia: 1,23 Mrd. CHF 2023)",
+      "quellen": [
+        "https://www.sbfi.admin.ch/de/cern-europaeisches-laboratorium-fuer-teilchenphysik",
+        "https://de.wikipedia.org/wiki/CERN"
+      ]
+    },
+    {
+      "angabe": "Beiträge von Japan, den USA, Indien und anderen Nichtmitgliedstaaten zum LHC",
+      "quellen": [
+        "https://home.cern/resources/faqs/facts-and-figures-about-lhc",
+        "https://de.wikipedia.org/wiki/Large_Hadron_Collider"
+      ],
+      "hinweis": "Wikipedia nennt Indien und Kanada"
+    },
+    {
+      "angabe": "Ring unter der Grenze von Frankreich und der Schweiz; Strahlrohre kreuzen sich an vier Punkten; zwei Strahlrohre in einer gemeinsamen Röhre",
+      "quellen": [
+        "https://home.cern/resources/faqs/facts-and-figures-about-lhc",
+        "https://de.wikipedia.org/wiki/Large_Hadron_Collider"
+      ],
+      "hinweis": "Lage der Grenze in der Zeichnung schematisch"
+    }
+  ]
+}
