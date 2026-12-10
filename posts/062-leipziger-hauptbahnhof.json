@@ -1,0 +1,93 @@
+{
+  "nr": "062",
+  "titel": "Leipziger Hauptbahnhof",
+  "zeichnungen": "leipzighbf",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Kopfbahnhof in Leipzig, eröffnet 1915",
+      "zahl": "137",
+      "headline": "Millionen Mark",
+      "aufhaenger": "Bezahlt von <em>zwei Staaten</em> und der Stadt.",
+      "figur": { "fn": "lpzFassade" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1898–1902 · Der Vertrag",
+      "headline": "Ein Bahnhof statt vieler",
+      "text": ["Um 1900 hat Leipzig mehrere Kopfbahnhöfe, alle zu klein. Preußen, Sachsen, Reichspost und Stadt einigen sich bis 1902 auf <em>einen gemeinsamen</em> Neubau."],
+      "figur": { "fn": "lpzFassade", "akzent": "hallen" }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Entwurf",
+      "headline": "Zwei Hälften, zwei Hallen",
+      "text": ["William Lossow und Max Hans Kühne bauen <em>symmetrisch</em>: Eine Hälfte betreiben die preußischen Bahnen, die andere die sächsische Staatsbahn."],
+      "figur": { "fn": "lpzFassade", "akzent": "hallen", "achse": true }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Kopfbahnhof",
+      "headline": "Fast 300 Meter Front",
+      "text": ["Die Fassade zur Innenstadt ist 298&nbsp;Meter breit. Dahinter verbindet ein <em>270&nbsp;Meter</em> langer Querbahnsteig die Gleise."],
+      "figur": { "fn": "lpzPlan" }
+    },
+    {
+      "typ": "balken",
+      "kicker": "Wer hat bezahlt?",
+      "headline": "Fast halbe-halbe",
+      "text": ["Bahnhof und Gleise kosten am Ende 137&nbsp;Millionen Mark. Preußen und Sachsen tragen <em>fast gleich viel</em>."],
+      "balken": [
+        { "wert": 55.66, "anzeige": "55,7 Mio. M", "name": "Preußen", "zusatz": "" },
+        { "wert": 54.5, "anzeige": "54,5 Mio. M", "name": "Sachsen", "zusatz": "", "akzent": true },
+        { "wert": 21.1, "anzeige": "21,1 Mio. M", "name": "Stadt Leipzig", "zusatz": "" }
+      ]
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1909–1915 · Die Zeit",
+      "headline": "Sechs Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1901,
+        "bis": 1917,
+        "phasen": [
+          { "von": 1909.88, "bis": 1915.92, "art": "bau" }
+        ],
+        "marken": [
+          { "jahr": 1902.4, "label": "1902", "text": "Vertrag unterschrieben" },
+          { "jahr": 1909.88, "label": "1909", "text": "Grundstein im November" },
+          { "jahr": 1911.2, "label": "1911", "text": "Streik für höhere Löhne" },
+          { "jahr": 1912.33, "label": "1912", "text": "Erster Zug in der Westhalle" },
+          { "jahr": 1915.92, "label": "1915", "text": "Einweihung am 4. Dezember" }
+        ]
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": ["Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"]
+    }
+  ],
+  "reel": {
+    "frage": { "zeile": "Kopfbahnhof in Leipzig, eröffnet 1915.", "frage": "Wer hat ihn bezahlt?", "figur": { "fn": "lpzFassade" } },
+    "zeichnung": { "zahl": "298", "aussage": "Meter breite Fassade", "figur": { "fn": "lpzFassade", "akzent": "hallen" } },
+    "antwort": { "zahl": "137", "einheit": "Millionen Mark", "antwort": "<em>Zwei Staaten</em> und die Stadt.", "zusatz": "Preußen und Sachsen tragen je rund 55 Millionen." }
+  },
+  "quellen": ["Wikipedia: Leipzig Hauptbahnhof", "Leipziger Internet Zeitung (10/2015, nach H.-H. Heinker)", "Leipziger Industriekultur: Hauptbahnhof", "Abruf 12/2026"],
+  "caption": [
+    "1915 wurde in Leipzig der neue Hauptbahnhof eingeweiht, gebaut bei laufendem Betrieb. Die Fassade zur Innenstadt ist fast 300 Meter breit.",
+    "Die Endabrechnung lag bei 137 Millionen Mark. Preußen und Sachsen trugen je rund 55 Millionen, die Stadt Leipzig 21 Millionen.",
+    "Kennst du jemanden, der in Leipzig oft umsteigt?"
+  ],
+  "hashtags": ["leipzighauptbahnhof", "leipzighbf", "leipzig", "bahnhof", "architektur", "baugeschichte", "geschichte", "bauwerke"],
+  "belege": [
+    { "angabe": "Gesamtsumme für Umbau der Bahnanlagen inkl. Bahnhof 137,05 Mio. Mark; Preußen 55,66 Mio., Sachsen 54,53 Mio. (L-IZ: 54,43 Mio.), Stadt Leipzig 21,1 Mio. Mark", "quellen": ["https://de.wikipedia.org/wiki/Leipzig_Hauptbahnhof", "https://www.l-iz.de/bildung/zeitreise/2015/10/am-1-oktober-1915-nahm-der-komplette-zugbetrieb-im-hauptbahnhof-leipzig-den-betrieb-auf-109804"], "hinweis": "Sachsen auf 54,5 Mio. gerundet, weil die Quellen 54,53 und 54,43 nennen; „je rund 55 Millionen“ gerundet; Anteil der Reichspost (5,76 Mio.) nur Wikipedia, daher nicht im Post" },
+    { "angabe": "Mehrere zu kleine Kopfbahnhöfe vor dem Neubau (Wikipedia: fünf Fernbahnhöfe; L-IZ: 1898 sechs Kopfbahnhöfe); Vertragssystem 1898–1902 zwischen Stadt, Preußen, Sachsen und Reichspost; Hauptvertrag 22. Mai 1902", "quellen": ["https://de.wikipedia.org/wiki/Leipzig_Hauptbahnhof", "https://www.l-iz.de/bildung/zeitreise/2015/10/am-1-oktober-1915-nahm-der-komplette-zugbetrieb-im-hauptbahnhof-leipzig-den-betrieb-auf-109804"], "hinweis": "Zahl der alten Bahnhöfe widersprüchlich, daher „mehrere“" },
+    { "angabe": "Entwurf von William Lossow und Max Hans Kühne; symmetrische Gestaltung mit zwei Bahnhofshälften, eine preußisch, eine sächsisch betrieben; zwei Eingangshallen", "quellen": ["https://de.wikipedia.org/wiki/Leipzig_Hauptbahnhof", "https://leipziger-industriekultur.de/hauptbahnhof/"] },
+    { "angabe": "Fassade 298 m breit (Industriekultur: ca. 300 m langes Empfangsgebäude); Querbahnsteig 270 m", "quellen": ["https://de.wikipedia.org/wiki/Leipzig_Hauptbahnhof", "https://leipziger-industriekultur.de/hauptbahnhof/"], "hinweis": "Querbahnsteig nur Wikipedia" },
+    { "angabe": "Bau unter laufendem Betrieb 1909–1915; Grundstein 16. November 1909; Streik 1911 für höhere Löhne; erster Zug in der Westhalle 1. Mai 1912; Einweihung 4. Dezember 1915", "quellen": ["https://de.wikipedia.org/wiki/Leipzig_Hauptbahnhof", "https://leipziger-industriekultur.de/hauptbahnhof/", "https://www.l-iz.de/bildung/zeitreise/2015/10/am-1-oktober-1915-nahm-der-komplette-zugbetrieb-im-hauptbahnhof-leipzig-den-betrieb-auf-109804"], "hinweis": "Grundstein, Streik und erster Zug nur Wikipedia (Nebenangaben); Einweihung 4. Dezember auch L-IZ" },
+    { "angabe": "Bahnsteighalle aus sechs Hallen (Zeichnung)", "quellen": ["https://de.wikipedia.org/wiki/Leipzig_Hauptbahnhof"], "hinweis": "nur Proportion, ohne Maßzahl" }
+  ]
+}

@@ -72,7 +72,7 @@
   {"name": "Kraftwerk Kaprun", "art": "Staudamm", "region": "DACH", "post": "060-kraftwerk-kaprun"},
   {"name": "Hagia Sophia", "art": "Kirche", "region": "Europa"},
   {"name": "Tempel von Abu Simbel (Versetzung)", "art": "Antike", "region": "Welt"},
-  {"name": "Leipziger Hauptbahnhof", "art": "Verkehrsbau", "region": "DACH"},
+  {"name": "Leipziger Hauptbahnhof", "art": "Verkehrsbau", "region": "DACH", "post": "062-leipziger-hauptbahnhof"},
   {"name": "Schloss Sanssouci", "art": "Schloss", "region": "DACH"},
   {"name": "Pont du Gard", "art": "Antike", "region": "Europa"},
   {"name": "Palm Jumeirah", "art": "Wasserbau", "region": "Welt"},
