@@ -1,0 +1,232 @@
+{
+  "nr": "060",
+  "titel": "Kraftwerk Kaprun",
+  "zeichnungen": "kaprun",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Hochgebirgsstauseen bei Kaprun",
+      "vorsatz": "rund",
+      "zahl": "1,4",
+      "headline": "Milliarden Schilling",
+      "aufhaenger": "Fertig gebaut mit <em>Marshallplan-Geld</em>.",
+      "figur": {
+        "fn": "kaStufen",
+        "beschriftung": "titel"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1938–1945 · Der Anfang",
+      "headline": "Begonnen unter den Nazis",
+      "text": [
+        "1938 greifen die Nationalsozialisten den Plan auf. Zwangsarbeiter bauen Wege und Baracken, Dutzende sterben. Die Limbergsperre wird <em>erst ab 1948</em> betoniert."
+      ],
+      "figur": {
+        "fn": "kaStufen",
+        "beschriftung": "leer",
+        "leer": true
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Ab 1947 · Wer hat bezahlt?",
+      "headline": "Geld aus dem Marshallplan",
+      "text": [
+        "Das US-Programm hilft beim Wiederaufbau Europas. Ab 1947 fördert es den Bau in Kaprun mit <em>1,43&nbsp;Milliarden</em> Schilling."
+      ],
+      "figur": {
+        "fn": "kaStufen",
+        "beschriftung": "titel",
+        "sperren": true
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1948–1951 · Die Limbergsperre",
+      "headline": "Eine Mauer im Bogen",
+      "text": [
+        "Die Limbergsperre ist eine Gewölbemauer, <em>120&nbsp;Meter</em> hoch und 357&nbsp;Meter lang. 1951 ist sie fertig, dahinter staut sich der Wasserfallboden."
+      ],
+      "figur": {
+        "fn": "kaLimberg",
+        "mass": true
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Der Weg des Wassers",
+      "headline": "Zweimal hinab",
+      "text": [
+        "Oben liegt der Mooserboden, gestaut von zwei Mauern über 100&nbsp;Meter. Sein Wasser treibt die Oberstufe, dann im Tal <em>die Hauptstufe</em>."
+      ],
+      "figur": {
+        "fn": "kaStufen",
+        "beschriftung": "stufen"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1938–1955 · Die Zeit",
+      "headline": "17 Jahre Bauzeit",
+      "figur": {
+        "fn": "zeitleiste",
+        "von": 1937.5,
+        "bis": 1956.5,
+        "phasen": [
+          {
+            "von": 1938.4,
+            "bis": 1955.73,
+            "art": "bau"
+          }
+        ],
+        "marken": [
+          {
+            "jahr": 1938.4,
+            "label": "1938",
+            "text": "Spatenstich unter NS-Regime"
+          },
+          {
+            "jahr": 1944.7,
+            "label": "1944",
+            "text": "Erster Strom, provisorisch"
+          },
+          {
+            "jahr": 1947,
+            "label": "1947",
+            "text": "Geld aus dem Marshallplan"
+          },
+          {
+            "jahr": 1951,
+            "label": "1951",
+            "text": "Limbergsperre fertig"
+          },
+          {
+            "jahr": 1955.73,
+            "label": "1955",
+            "text": "Eröffnung im September"
+          }
+        ]
+      }
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "Stauseen hoch über Kaprun, fertig 1955.",
+      "frage": "Wer hat sie bezahlt?",
+      "figur": {
+        "fn": "kaStufen"
+      }
+    },
+    "zeichnung": {
+      "zahl": "120",
+      "aussage": "Meter hohe Limbergsperre",
+      "figur": {
+        "fn": "kaLimberg"
+      }
+    },
+    "antwort": {
+      "vorsatz": "rund",
+      "zahl": "1,4",
+      "einheit": "Mrd. Schilling",
+      "antwort": "Der <em>Marshallplan</em>.",
+      "zusatz": "So viel Fördergeld aus den USA fließt ab 1947."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Kraftwerksgruppe Kaprun, Stausee Wasserfallboden, Stausee Mooserboden",
+    "Austria-Forum: Kaprun",
+    "Verbund: Presseinformation Kaprun 2005",
+    "Salzburgwiki: Tauernkraftwerke Kaprun",
+    "SalzburgerLand Magazin",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "1938 begannen die Nationalsozialisten das Kraftwerk Kaprun, auch mit Zwangsarbeitern. Fertig wurde es erst 1955, nach 17 Jahren Bauzeit.",
+    "Ab 1947 flossen 1,43 Milliarden Schilling aus dem Marshallplan in den Bau. Kaprun wurde zum Symbol des Wiederaufbaus.",
+    "Warst du schon oben am Mooserboden?"
+  ],
+  "hashtags": [
+    "kaprun",
+    "tauernkraftwerke",
+    "mooserboden",
+    "hohetauern",
+    "staumauer",
+    "ingenieurbau",
+    "baugeschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "Marshallplan förderte das Projekt ab 1947 mit 1,43 Mrd. Schilling (Salzburgwiki: 1,4 Mrd. Schilling)",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Kraftwerksgruppe_Kaprun",
+        "https://austria-forum.org/af/Heimatlexikon/Kaprun",
+        "https://wiki.sn.at/wiki/Tauernkraftwerke_Kaprun"
+      ],
+      "hinweis": "auf dem Titelblatt und im Reel auf „rund 1,4 Milliarden“ gerundet"
+    },
+    {
+      "angabe": "Mittel des Marshallplans wurden für die Fertigstellung der Kraftwerksgruppe verwendet; Fertigstellung der Sperren am 23. September 1955 nach 17 Jahren Bauzeit; zwei Sperren je über 100 m hoch",
+      "quellen": [
+        "https://www.verbund.com/en/group/news-press/press-releases/2005/9/19/kaprun",
+        "https://austria-forum.org/af/Heimatlexikon/Kaprun"
+      ],
+      "hinweis": "Austria-Forum nennt als Eröffnung den 24. September 1955; auf dem Blatt nur „September“"
+    },
+    {
+      "angabe": "1938 von den Nationalsozialisten aufgegriffen, Spatenstich zu Propagandazwecken; Zwangsarbeiter (v. a. Kriegsgefangene); bis 1945 56 dokumentierte Todesfälle (Austria-Forum: mindestens 83)",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Kraftwerksgruppe_Kaprun",
+        "https://austria-forum.org/af/Heimatlexikon/Kaprun"
+      ],
+      "hinweis": "Zahlen widersprechen sich, daher auf dem Blatt nur „Dutzende sterben“"
+    },
+    {
+      "angabe": "Wege, Brücken und Baracken in der NS-Zeit; kein Fundament gelegt; Beginn der Betonierung der Limbergsperre 8. September 1948",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Kraftwerksgruppe_Kaprun"
+      ],
+      "hinweis": "nur eine Quelle (Nebenangaben)"
+    },
+    {
+      "angabe": "Erster Maschinensatz der Hauptstufe 1944 provisorisch in Betrieb",
+      "quellen": [
+        "https://www.salzburgerland.com/de/magazin/die-kraft-des-wassers-hochgebirgsstauseen-kaprun",
+        "https://austria-forum.org/af/Heimatlexikon/Kaprun"
+      ]
+    },
+    {
+      "angabe": "Limbergsperre: Gewölbemauer, 120 m hoch, 357 m Kronenlänge, fertig 1951",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Stausee_Wasserfallboden",
+        "https://www.salzburgerland.com/de/magazin/die-kraft-des-wassers-hochgebirgsstauseen-kaprun"
+      ],
+      "hinweis": "Kronenlänge nur Wikipedia"
+    },
+    {
+      "angabe": "Mooserboden 2036 m, Moosersperre 107 m, Drossensperre 112 m; Wasserfallboden 1672 m; Wasser vom Mooserboden durch die Oberstufe in den Wasserfallboden, dann zur Hauptstufe",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Stausee_Mooserboden",
+        "https://de.wikipedia.org/wiki/Kraftwerksgruppe_Kaprun",
+        "https://www.salzburgerland.com/de/magazin/die-kraft-des-wassers-hochgebirgsstauseen-kaprun"
+      ],
+      "hinweis": "Höhen der Seen nur Wikipedia, nur in der Zeichnung (ohne Zahl)"
+    },
+    {
+      "angabe": "Kaprun als Symbol des Wiederaufbaus (Wikipedia: Gründungsmythos der Zweiten Republik)",
+      "quellen": [
+        "https://wiki.sn.at/wiki/Tauernkraftwerke_Kaprun",
+        "https://de.wikipedia.org/wiki/Kraftwerksgruppe_Kaprun"
+      ]
+    }
+  ]
+}

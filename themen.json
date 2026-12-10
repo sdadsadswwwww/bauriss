@@ -69,7 +69,7 @@
   {"name": "Parlamentspalast Bukarest", "art": "Regierungsbau", "region": "Europa"},
   {"name": "Akashi-Kaikyō-Brücke", "art": "Brücke", "region": "Welt"},
   {"name": "Walhalla", "art": "Denkmal", "region": "DACH", "post": "053-walhalla"},
-  {"name": "Kraftwerk Kaprun", "art": "Staudamm", "region": "DACH"},
+  {"name": "Kraftwerk Kaprun", "art": "Staudamm", "region": "DACH", "post": "060-kraftwerk-kaprun"},
   {"name": "Hagia Sophia", "art": "Kirche", "region": "Europa"},
   {"name": "Tempel von Abu Simbel (Versetzung)", "art": "Antike", "region": "Welt"},
   {"name": "Leipziger Hauptbahnhof", "art": "Verkehrsbau", "region": "DACH"},
