@@ -62,6 +62,7 @@
     { "datum": "2027-01-08", "post": "057-suezkanal", "freigabe": true, "erstellt": "2026-12-09T05:22" },
     { "datum": "2027-01-09", "post": "058-rendsburger-hochbruecke", "freigabe": true, "erstellt": "2026-12-09T05:26" },
     { "datum": "2027-01-10", "post": "059-berliner-schloss", "freigabe": true, "erstellt": "2026-12-09T05:30" },
-    { "datum": "2027-01-11", "post": "060-kraftwerk-kaprun", "freigabe": true, "erstellt": "2026-12-10T05:14" }
+    { "datum": "2027-01-11", "post": "060-kraftwerk-kaprun", "freigabe": true, "erstellt": "2026-12-10T05:14" },
+    { "datum": "2027-01-12", "post": "061-aachener-dom", "freigabe": true, "erstellt": "2026-12-10T05:18" }
   ]
 }

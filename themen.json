@@ -57,7 +57,7 @@
   {"name": "Pantheon in Rom", "art": "Antike", "region": "Europa"},
   {"name": "Taj Mahal", "art": "Grabmal", "region": "Welt", "post": "050-taj-mahal"},
   {"name": "Allianz Arena", "art": "Stadion", "region": "DACH", "post": "037-allianz-arena"},
-  {"name": "Aachener Dom", "art": "Kirche", "region": "DACH"},
+  {"name": "Aachener Dom", "art": "Kirche", "region": "DACH", "post": "061-aachener-dom"},
   {"name": "Forth Bridge", "art": "Brücke", "region": "Europa"},
   {"name": "Drei-Schluchten-Talsperre", "art": "Staudamm", "region": "Welt"},
   {"name": "Wiener Riesenrad", "art": "Turm", "region": "DACH"},

@@ -1,0 +1,206 @@
+{
+  "nr": "061",
+  "titel": "Aachener Dom",
+  "zeichnungen": "aachen",
+  "vorlage": "lesbar",
+  "slides": [
+    {
+      "typ": "titel",
+      "unterzeile": "Pfalzkapelle Karls des Großen, Aachen",
+      "vorsatz": "über",
+      "zahl": "35",
+      "headline": "Millionen Euro",
+      "aufhaenger": "Die Sanierung zahlen auch <em>Spender</em>.",
+      "figur": {
+        "fn": "acAnsicht",
+        "k": 0.72
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Um 795–803 · Der Bau",
+      "headline": "Eine Kirche mit acht Ecken",
+      "text": [
+        "Um 795 lässt Karl der Große seine Pfalzkapelle bauen, um 803 ist sie fertig. Vorbild sind Kirchen wie <em>San Vitale</em> in Ravenna."
+      ],
+      "figur": {
+        "fn": "acGrundriss",
+        "akzent": "oktogon"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "Die Kuppel",
+      "headline": "Eisen hält die Kuppel",
+      "text": [
+        "Das Oktogon ist innen 31&nbsp;Meter hoch. Eisenbänder und Holzringe halten die schwere Kuppel zusammen, damit sie die Wände <em>nicht nach außen</em> drückt."
+      ],
+      "figur": {
+        "fn": "acAnsicht",
+        "akzent": "oktogon",
+        "beschriftung": false
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1355–1414 · Die Chorhalle",
+      "headline": "Ein Haus aus Glas",
+      "text": [
+        "Im Osten entsteht eine gotische Chorhalle. Ihre Fenster sind über 25&nbsp;Meter hoch, man nennt sie das <em>Glashaus</em> von Aachen."
+      ],
+      "figur": {
+        "fn": "acAnsicht",
+        "akzent": "chor"
+      }
+    },
+    {
+      "typ": "bild-unten",
+      "kicker": "1847 · Der Karlsverein",
+      "headline": "Bürger sammeln für den Dom",
+      "text": [
+        "Aachener Bürger gründen 1847 den Karlsverein. Er sammelt Spenden, um den Dom wiederherzustellen. Heute heißt er <em>Karlsverein-Dombauverein</em>."
+      ],
+      "figur": {
+        "fn": "acGrundriss",
+        "akzent": "",
+        "beschriftung": false
+      }
+    },
+    {
+      "typ": "punkte",
+      "kicker": "1986–2011 · Wer hat bezahlt?",
+      "headline": "25 Jahre Sanierung",
+      "text": [
+        "Geld geben Bund, Land, Stadt, Bistum, Dombauverein, Stiftungen und <em>Spender</em>."
+      ],
+      "punkte": [
+        {
+          "wert": "35 Mio. €",
+          "name": "Sanierung",
+          "zusatz": "1986 bis 2011"
+        },
+        {
+          "wert": "1978",
+          "name": "Welterbe",
+          "zusatz": "als erstes in Deutschland"
+        }
+      ]
+    },
+    {
+      "typ": "outro",
+      "headline": "Ein Bauwerk pro Tag",
+      "text": [
+        "Wie wurde das gebaut? Was hat es gekostet? Wer hat bezahlt?"
+      ]
+    }
+  ],
+  "reel": {
+    "frage": {
+      "zeile": "Karls Kirche, über 1200 Jahre alt.",
+      "frage": "Wer zahlt den Erhalt?",
+      "figur": {
+        "fn": "acAnsicht"
+      }
+    },
+    "zeichnung": {
+      "zahl": "25",
+      "aussage": "Meter hohe Fenster",
+      "figur": {
+        "fn": "acAnsicht",
+        "akzent": "chor"
+      }
+    },
+    "antwort": {
+      "kicker": "Wer zahlt den Erhalt?",
+      "vorsatz": "über",
+      "zahl": "35",
+      "einheit": "Millionen Euro",
+      "antwort": "Staat, Kirche <em>und Spender</em>.",
+      "zusatz": "So viel kostet die Sanierung seit 1986."
+    }
+  },
+  "quellen": [
+    "Wikipedia: Aachener Dom",
+    "domradio.de: Die Sanierung des Aachener Doms ist abgeschlossen (10/2011)",
+    "BRF: Berichte zur Domsanierung (2011, 2016)",
+    "Abruf 12/2026"
+  ],
+  "caption": [
+    "Um 795 ließ Karl der Große in Aachen seine Pfalzkapelle bauen. 1978 wurde der Dom als erstes deutsches Denkmal Welterbe der UNESCO.",
+    "Die Sanierung ab 1986 kostete bis 2011 rund 35 Millionen Euro. Bezahlt haben Bund, Land, Stadt, Bistum, der Dombauverein und viele Spender.",
+    "Wen nimmst du beim nächsten Besuch in Aachen mit?"
+  ],
+  "hashtags": [
+    "aachenerdom",
+    "pfalzkapelle",
+    "aachen",
+    "kathedrale",
+    "karldergrosse",
+    "architektur",
+    "baugeschichte",
+    "bauwerke"
+  ],
+  "belege": [
+    {
+      "angabe": "Sanierung seit 1986 (bzw. ab 1985/86) bis 2011: rund 35 Mio. Euro; bis 2016 insgesamt 37 Mio. Euro",
+      "quellen": [
+        "https://www.domradio.de/artikel/die-sanierung-des-aachener-doms-ist-abgeschlossen",
+        "https://brf.be/kultur/239546",
+        "https://de.wikipedia.org/wiki/Aachener_Dom",
+        "https://brf.be/regional/984203"
+      ],
+      "hinweis": "auf dem Titelblatt „über 35 Millionen“, weil bis 2016 insgesamt 37 Mio. genannt werden (nur BRF)"
+    },
+    {
+      "angabe": "Geldgeber: Bistum, Stadt Aachen, Land NRW, Bund, Dombauverein, Stiftungen, Spenden und Aktionen; „durch Spenden und staatliche Zuschüsse“",
+      "quellen": [
+        "https://www.domradio.de/artikel/die-sanierung-des-aachener-doms-ist-abgeschlossen",
+        "https://brf.be/regional/994407",
+        "https://brf.be/regional/991965"
+      ],
+      "hinweis": "Anteile (je ein Drittel) nur bei domradio und widersprüchlich zu anderer Angabe, daher nicht im Post"
+    },
+    {
+      "angabe": "Grundsteinlegung um 795, Fertigstellung um 803; Vorbild San Vitale in Ravenna; Oktogon mit sechzehneckigem Umgang",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Aachener_Dom"
+      ],
+      "hinweis": "nur eine Quelle (Nebenangaben)"
+    },
+    {
+      "angabe": "Oktogonhöhe 31,40 m; sechs Eisenbänder und zwei Holzringe als Ringanker halten die Kuppel, damit die Wände nicht nach außen gedrückt werden",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Aachener_Dom"
+      ],
+      "hinweis": "nur eine Quelle (Nebenangaben); auf 31 Meter gerundet"
+    },
+    {
+      "angabe": "Gotische Chorhalle 1355–1414, „Glashaus von Aachen“, Fenster 25,55 m hoch; 25 × 13 m, 32 m hoch",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Aachener_Dom"
+      ],
+      "hinweis": "nur eine Quelle (Nebenangaben); Fensterhöhe auf „über 25 Meter“ bzw. 25 gerundet"
+    },
+    {
+      "angabe": "Karlsverein 1847 von Aachener Bürgern gegründet, Ziel Wiederherstellung des Münsters mit Sammlungen und Spenden; heute Karlsverein-Dombauverein",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Aachener_Dom"
+      ],
+      "hinweis": "nur eine Quelle (Nebenangaben)"
+    },
+    {
+      "angabe": "1978 als erstes deutsches Kulturdenkmal UNESCO-Welterbe",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Aachener_Dom",
+        "https://www.domradio.de/artikel/die-sanierung-des-aachener-doms-ist-abgeschlossen"
+      ]
+    },
+    {
+      "angabe": "Über 1200 Jahre alt",
+      "quellen": [
+        "https://de.wikipedia.org/wiki/Aachener_Dom",
+        "https://brf.be/kultur/239546"
+      ]
+    }
+  ]
+}
