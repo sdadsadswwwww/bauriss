@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-10T07:05",
+  "stand": "2026-12-11T06:59",
   "konto": {
     "follower": 7,
-    "beitraege": 65
+    "beitraege": 68
   },
   "medien": [
     {
@@ -277,9 +277,7 @@
       "kommentare": 0,
       "reichweite": 92,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 111,
-      "interaktionen": 1
+      "geteilt": 0
     },
     {
       "post": "013-golden-gate-bridge",
@@ -611,10 +609,10 @@
       "datum": "2026-12-09",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 88,
+      "reichweite": 90,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 98,
+      "aufrufe": 100,
       "interaktionen": 0
     },
     {
@@ -623,10 +621,34 @@
       "datum": "2026-12-09",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 2,
+      "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 3,
+      "aufrufe": 5,
+      "interaktionen": 0
+    },
+    {
+      "post": "028-grossglockner-hochalpenstrasse",
+      "art": "reel",
+      "datum": "2026-12-10",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 7,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 7,
+      "interaktionen": 0
+    },
+    {
+      "post": "028-grossglockner-hochalpenstrasse",
+      "art": "carousel",
+      "datum": "2026-12-10",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 1,
       "interaktionen": 0
     }
   ]
