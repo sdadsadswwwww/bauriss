@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-11T06:59",
+  "stand": "2026-12-12T06:53",
   "konto": {
     "follower": 7,
-    "beitraege": 68
+    "beitraege": 71
   },
   "medien": [
     {
@@ -277,7 +277,9 @@
       "kommentare": 0,
       "reichweite": 92,
       "gespeichert": 0,
-      "geteilt": 0
+      "geteilt": 0,
+      "aufrufe": 111,
+      "interaktionen": 1
     },
     {
       "post": "013-golden-gate-bridge",
@@ -609,10 +611,10 @@
       "datum": "2026-12-09",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 90,
+      "reichweite": 91,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 100,
+      "aufrufe": 103,
       "interaktionen": 0
     },
     {
@@ -645,10 +647,34 @@
       "datum": "2026-12-10",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 1,
+      "aufrufe": 4,
+      "interaktionen": 0
+    },
+    {
+      "post": "029-voelkerschlachtdenkmal",
+      "art": "reel",
+      "datum": "2026-12-11",
+      "likes": 1,
+      "kommentare": 1,
+      "reichweite": 24,
+      "gespeichert": 0,
+      "geteilt": 6,
+      "aufrufe": 32,
+      "interaktionen": 8
+    },
+    {
+      "post": "029-voelkerschlachtdenkmal",
+      "art": "carousel",
+      "datum": "2026-12-11",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 2,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 6,
       "interaktionen": 0
     }
   ]
