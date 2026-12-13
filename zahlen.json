@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-12T06:53",
+  "stand": "2026-12-13T20:14",
   "konto": {
     "follower": 7,
-    "beitraege": 71
+    "beitraege": 74
   },
   "medien": [
     {
@@ -518,7 +518,7 @@
       "reichweite": 31,
       "gespeichert": 0,
       "geteilt": 6,
-      "aufrufe": 45,
+      "aufrufe": 46,
       "interaktionen": 6
     },
     {
@@ -542,7 +542,7 @@
       "reichweite": 108,
       "gespeichert": 0,
       "geteilt": 4,
-      "aufrufe": 125,
+      "aufrufe": 126,
       "interaktionen": 5
     },
     {
@@ -659,10 +659,10 @@
       "datum": "2026-12-11",
       "likes": 1,
       "kommentare": 1,
-      "reichweite": 24,
+      "reichweite": 28,
       "gespeichert": 0,
       "geteilt": 6,
-      "aufrufe": 32,
+      "aufrufe": 36,
       "interaktionen": 8
     },
     {
@@ -671,10 +671,34 @@
       "datum": "2026-12-11",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 2,
+      "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 6,
+      "aufrufe": 7,
+      "interaktionen": 0
+    },
+    {
+      "post": "030-oosterscheldekering",
+      "art": "reel",
+      "datum": "2026-12-12",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 67,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 74,
+      "interaktionen": 0
+    },
+    {
+      "post": "030-oosterscheldekering",
+      "art": "carousel",
+      "datum": "2026-12-12",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 2,
       "interaktionen": 0
     }
   ]
