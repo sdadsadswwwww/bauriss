@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-13T20:14",
+  "stand": "2026-12-14T22:09",
   "konto": {
     "follower": 7,
     "beitraege": 74
@@ -635,10 +635,10 @@
       "datum": "2026-12-10",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 7,
+      "reichweite": 8,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 7,
+      "aufrufe": 10,
       "interaktionen": 0
     },
     {
@@ -657,13 +657,13 @@
       "post": "029-voelkerschlachtdenkmal",
       "art": "reel",
       "datum": "2026-12-11",
-      "likes": 1,
+      "likes": 2,
       "kommentare": 1,
-      "reichweite": 28,
+      "reichweite": 29,
       "gespeichert": 0,
       "geteilt": 6,
-      "aufrufe": 36,
-      "interaktionen": 8
+      "aufrufe": 47,
+      "interaktionen": 9
     },
     {
       "post": "029-voelkerschlachtdenkmal",
@@ -683,10 +683,10 @@
       "datum": "2026-12-12",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 67,
+      "reichweite": 68,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 74,
+      "aufrufe": 75,
       "interaktionen": 0
     },
     {
@@ -695,7 +695,7 @@
       "datum": "2026-12-12",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 2,
