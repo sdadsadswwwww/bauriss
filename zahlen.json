@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-16T01:31",
+  "stand": "2026-12-16T16:28",
   "konto": {
     "follower": 7,
-    "beitraege": 83
+    "beitraege": 85
   },
   "medien": [
     {
@@ -731,10 +731,10 @@
       "datum": "2026-12-15",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 51,
+      "reichweite": 54,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 56,
+      "aufrufe": 59,
       "interaktionen": 0
     },
     {
@@ -755,10 +755,10 @@
       "datum": "2026-12-15",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 21,
+      "reichweite": 22,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 25,
+      "aufrufe": 26,
       "interaktionen": 0
     },
     {
@@ -770,7 +770,19 @@
       "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 2,
+      "aufrufe": 3,
+      "interaktionen": 0
+    },
+    {
+      "post": "034-walchenseekraftwerk",
+      "art": "reel",
+      "datum": "2026-12-16",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 6,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 6,
       "interaktionen": 0
     }
   ]
