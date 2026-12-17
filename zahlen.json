@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-16T16:28",
+  "stand": "2026-12-17T12:03",
   "konto": {
     "follower": 7,
-    "beitraege": 85
+    "beitraege": 87
   },
   "medien": [
     {
@@ -779,10 +779,22 @@
       "datum": "2026-12-16",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 6,
+      "reichweite": 10,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 6,
+      "aufrufe": 10,
+      "interaktionen": 0
+    },
+    {
+      "post": "034-walchenseekraftwerk",
+      "art": "carousel",
+      "datum": "2026-12-16",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 2,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 5,
       "interaktionen": 0
     }
   ]
