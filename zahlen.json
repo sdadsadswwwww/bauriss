@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-17T12:03",
+  "stand": "2026-12-18T11:38",
   "konto": {
     "follower": 7,
-    "beitraege": 87
+    "beitraege": 91
   },
   "medien": [
     {
@@ -407,7 +407,7 @@
       "datum": "2026-11-30",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 5,
+      "reichweite": 6,
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 13,
@@ -767,10 +767,10 @@
       "datum": "2026-12-15",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 2,
+      "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 3,
+      "aufrufe": 5,
       "interaktionen": 0
     },
     {
@@ -779,16 +779,40 @@
       "datum": "2026-12-16",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 10,
+      "reichweite": 11,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 10,
+      "aufrufe": 11,
       "interaktionen": 0
     },
     {
       "post": "034-walchenseekraftwerk",
       "art": "carousel",
       "datum": "2026-12-16",
+      "likes": 1,
+      "kommentare": 0,
+      "reichweite": 3,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 6,
+      "interaktionen": 1
+    },
+    {
+      "post": "035-schiffshebewerk-niederfinow",
+      "art": "reel",
+      "datum": "2026-12-17",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 27,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 31,
+      "interaktionen": 0
+    },
+    {
+      "post": "035-schiffshebewerk-niederfinow",
+      "art": "carousel",
+      "datum": "2026-12-17",
       "likes": 0,
       "kommentare": 0,
       "reichweite": 2,
