@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-19T11:09",
+  "stand": "2026-12-20T11:14",
   "konto": {
     "follower": 7,
-    "beitraege": 95
+    "beitraege": 99
   },
   "medien": [
     {
@@ -467,10 +467,10 @@
       "datum": "2026-12-03",
       "likes": 1,
       "kommentare": 1,
-      "reichweite": 78,
+      "reichweite": 79,
       "gespeichert": 1,
       "geteilt": 10,
-      "aufrufe": 95,
+      "aufrufe": 98,
       "interaktionen": 13
     },
     {
@@ -515,10 +515,10 @@
       "datum": "2026-12-05",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 31,
+      "reichweite": 32,
       "gespeichert": 0,
       "geteilt": 6,
-      "aufrufe": 46,
+      "aufrufe": 48,
       "interaktionen": 6
     },
     {
@@ -551,10 +551,10 @@
       "datum": "2026-12-06",
       "likes": 2,
       "kommentare": 1,
-      "reichweite": 3,
+      "reichweite": 4,
       "gespeichert": 0,
       "geteilt": 8,
-      "aufrufe": 11,
+      "aufrufe": 12,
       "interaktionen": 11
     },
     {
@@ -843,6 +843,30 @@
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 6,
+      "interaktionen": 0
+    },
+    {
+      "post": "037-allianz-arena",
+      "art": "reel",
+      "datum": "2026-12-19",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 104,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 121,
+      "interaktionen": 0
+    },
+    {
+      "post": "037-allianz-arena",
+      "art": "carousel",
+      "datum": "2026-12-19",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 1,
       "interaktionen": 0
     }
   ]
