@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-20T11:14",
+  "stand": "2026-12-21T12:58",
   "konto": {
-    "follower": 7,
-    "beitraege": 99
+    "follower": 8,
+    "beitraege": 105
   },
   "medien": [
     {
@@ -851,10 +851,10 @@
       "datum": "2026-12-19",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 104,
+      "reichweite": 105,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 121,
+      "aufrufe": 122,
       "interaktionen": 0
     },
     {
@@ -867,6 +867,42 @@
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 1,
+      "interaktionen": 0
+    },
+    {
+      "post": "038-semperoper",
+      "art": "reel",
+      "datum": "2026-12-20",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 14,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 16,
+      "interaktionen": 0
+    },
+    {
+      "post": "038-semperoper",
+      "art": "carousel",
+      "datum": "2026-12-20",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 2,
+      "interaktionen": 0
+    },
+    {
+      "post": "039-grande-dixence",
+      "art": "reel",
+      "datum": "2026-12-21",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 0,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 0,
       "interaktionen": 0
     }
   ]
