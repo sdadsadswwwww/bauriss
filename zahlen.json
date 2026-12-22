@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-21T12:58",
+  "stand": "2026-12-22T12:46",
   "konto": {
     "follower": 8,
-    "beitraege": 105
+    "beitraege": 107
   },
   "medien": [
     {
@@ -887,10 +887,10 @@
       "datum": "2026-12-20",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 2,
+      "aufrufe": 4,
       "interaktionen": 0
     },
     {
@@ -899,10 +899,22 @@
       "datum": "2026-12-21",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 0,
+      "reichweite": 34,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 0,
+      "aufrufe": 39,
+      "interaktionen": 0
+    },
+    {
+      "post": "039-grande-dixence",
+      "art": "carousel",
+      "datum": "2026-12-21",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 4,
       "interaktionen": 0
     }
   ]
