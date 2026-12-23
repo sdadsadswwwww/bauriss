@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-22T12:46",
+  "stand": "2026-12-23T12:38",
   "konto": {
     "follower": 8,
-    "beitraege": 107
+    "beitraege": 109
   },
   "medien": [
     {
@@ -915,6 +915,30 @@
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 4,
+      "interaktionen": 0
+    },
+    {
+      "post": "040-brandenburger-tor",
+      "art": "reel",
+      "datum": "2026-12-22",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 13,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 14,
+      "interaktionen": 0
+    },
+    {
+      "post": "040-brandenburger-tor",
+      "art": "carousel",
+      "datum": "2026-12-22",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 3,
       "interaktionen": 0
     }
   ]
