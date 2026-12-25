@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-24T12:41",
+  "stand": "2026-12-25T12:38",
   "konto": {
     "follower": 8,
-    "beitraege": 111
+    "beitraege": 113
   },
   "medien": [
     {
@@ -963,6 +963,30 @@
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 3,
+      "interaktionen": 0
+    },
+    {
+      "post": "042-berliner-hauptbahnhof",
+      "art": "reel",
+      "datum": "2026-12-24",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 110,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 119,
+      "interaktionen": 0
+    },
+    {
+      "post": "042-berliner-hauptbahnhof",
+      "art": "carousel",
+      "datum": "2026-12-24",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 2,
       "interaktionen": 0
     }
   ]
