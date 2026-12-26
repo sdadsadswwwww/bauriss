@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-25T12:38",
+  "stand": "2026-12-26T12:05",
   "konto": {
     "follower": 8,
-    "beitraege": 113
+    "beitraege": 115
   },
   "medien": [
     {
@@ -987,6 +987,30 @@
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 2,
+      "interaktionen": 0
+    },
+    {
+      "post": "043-stephansdom-wien",
+      "art": "reel",
+      "datum": "2026-12-25",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 97,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 105,
+      "interaktionen": 0
+    },
+    {
+      "post": "043-stephansdom-wien",
+      "art": "carousel",
+      "datum": "2026-12-25",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 0,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 0,
       "interaktionen": 0
     }
   ]
