@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-27T12:15",
+  "stand": "2026-12-28T14:22",
   "konto": {
     "follower": 8,
-    "beitraege": 117
+    "beitraege": 120
   },
   "medien": [
     {
@@ -839,10 +839,10 @@
       "datum": "2026-12-18",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 6,
+      "aufrufe": 8,
       "interaktionen": 0
     },
     {
@@ -851,23 +851,23 @@
       "datum": "2026-12-19",
       "likes": 1,
       "kommentare": 0,
-      "reichweite": 105,
+      "reichweite": 106,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 122,
-      "interaktionen": 1
+      "geteilt": 3,
+      "aufrufe": 126,
+      "interaktionen": 4
     },
     {
       "post": "037-allianz-arena",
       "art": "carousel",
       "datum": "2026-12-19",
-      "likes": 0,
+      "likes": 1,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 3,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 1,
-      "interaktionen": 0
+      "geteilt": 5,
+      "aufrufe": 4,
+      "interaktionen": 6
     },
     {
       "post": "038-semperoper",
@@ -875,7 +875,7 @@
       "datum": "2026-12-20",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 14,
+      "reichweite": 15,
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 16,
@@ -911,7 +911,7 @@
       "datum": "2026-12-21",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 5,
@@ -923,11 +923,11 @@
       "datum": "2026-12-22",
       "likes": 1,
       "kommentare": 0,
-      "reichweite": 13,
+      "reichweite": 15,
       "gespeichert": 0,
-      "geteilt": 0,
-      "aufrufe": 14,
-      "interaktionen": 1
+      "geteilt": 4,
+      "aufrufe": 18,
+      "interaktionen": 5
     },
     {
       "post": "040-brandenburger-tor",
@@ -935,11 +935,11 @@
       "datum": "2026-12-22",
       "likes": 1,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
-      "geteilt": 0,
+      "geteilt": 5,
       "aufrufe": 4,
-      "interaktionen": 1
+      "interaktionen": 6
     },
     {
       "post": "041-zeche-zollverein",
@@ -1031,10 +1031,46 @@
       "datum": "2026-12-26",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 0,
+      "reichweite": 1,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 0,
+      "aufrufe": 1,
+      "interaktionen": 0
+    },
+    {
+      "post": "045-schloss-versailles",
+      "art": "reel",
+      "datum": "2026-12-27",
+      "likes": 1,
+      "kommentare": 0,
+      "reichweite": 84,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 83,
+      "interaktionen": 1
+    },
+    {
+      "post": "045-schloss-versailles",
+      "art": "carousel",
+      "datum": "2026-12-27",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 4,
+      "interaktionen": 0
+    },
+    {
+      "post": "046-loetschberg-basistunnel",
+      "art": "reel",
+      "datum": "2026-12-28",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 64,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 67,
       "interaktionen": 0
     }
   ]
