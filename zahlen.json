@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-28T14:22",
+  "stand": "2026-12-29T13:47",
   "konto": {
     "follower": 8,
-    "beitraege": 120
+    "beitraege": 122
   },
   "medien": [
     {
@@ -827,10 +827,10 @@
       "datum": "2026-12-18",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 8,
+      "reichweite": 9,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 8,
+      "aufrufe": 9,
       "interaktionen": 0
     },
     {
@@ -887,10 +887,10 @@
       "datum": "2026-12-20",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 2,
+      "reichweite": 3,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 4,
+      "aufrufe": 5,
       "interaktionen": 0
     },
     {
@@ -957,13 +957,13 @@
       "post": "041-zeche-zollverein",
       "art": "carousel",
       "datum": "2026-12-23",
-      "likes": 0,
+      "likes": 1,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 3,
-      "interaktionen": 0
+      "aufrufe": 4,
+      "interaktionen": 1
     },
     {
       "post": "042-berliner-hauptbahnhof",
@@ -1031,10 +1031,10 @@
       "datum": "2026-12-26",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 1,
+      "aufrufe": 2,
       "interaktionen": 0
     },
     {
@@ -1055,10 +1055,10 @@
       "datum": "2026-12-27",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 4,
+      "aufrufe": 5,
       "interaktionen": 0
     },
     {
@@ -1067,10 +1067,34 @@
       "datum": "2026-12-28",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 64,
+      "reichweite": 80,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 67,
+      "aufrufe": 84,
+      "interaktionen": 0
+    },
+    {
+      "post": "046-loetschberg-basistunnel",
+      "art": "carousel",
+      "datum": "2026-12-28",
+      "likes": 1,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 2,
+      "interaktionen": 1
+    },
+    {
+      "post": "047-petronas-towers",
+      "art": "reel",
+      "datum": "2026-12-29",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 29,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 47,
       "interaktionen": 0
     }
   ]
