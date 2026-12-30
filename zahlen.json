@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-29T13:47",
+  "stand": "2026-12-30T12:59",
   "konto": {
     "follower": 8,
-    "beitraege": 122
+    "beitraege": 124
   },
   "medien": [
     {
@@ -1079,10 +1079,10 @@
       "datum": "2026-12-28",
       "likes": 1,
       "kommentare": 0,
-      "reichweite": 1,
+      "reichweite": 2,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 2,
+      "aufrufe": 3,
       "interaktionen": 1
     },
     {
@@ -1091,10 +1091,34 @@
       "datum": "2026-12-29",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 29,
+      "reichweite": 58,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 47,
+      "aufrufe": 61,
+      "interaktionen": 0
+    },
+    {
+      "post": "047-petronas-towers",
+      "art": "carousel",
+      "datum": "2026-12-29",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 0,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 0,
+      "interaktionen": 0
+    },
+    {
+      "post": "048-stuttgarter-fernsehturm",
+      "art": "reel",
+      "datum": "2026-12-30",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 0,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 0,
       "interaktionen": 0
     }
   ]
