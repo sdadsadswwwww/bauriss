@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-30T12:59",
+  "stand": "2026-12-31T13:28",
   "konto": {
     "follower": 8,
-    "beitraege": 124
+    "beitraege": 126
   },
   "medien": [
     {
@@ -1115,10 +1115,34 @@
       "datum": "2026-12-30",
       "likes": 0,
       "kommentare": 0,
+      "reichweite": 39,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 42,
+      "interaktionen": 0
+    },
+    {
+      "post": "048-stuttgarter-fernsehturm",
+      "art": "carousel",
+      "datum": "2026-12-30",
+      "likes": 0,
+      "kommentare": 0,
       "reichweite": 0,
       "gespeichert": 0,
       "geteilt": 0,
       "aufrufe": 0,
+      "interaktionen": 0
+    },
+    {
+      "post": "049-panamakanal",
+      "art": "reel",
+      "datum": "2026-12-31",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 0,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 34,
       "interaktionen": 0
     }
   ]
