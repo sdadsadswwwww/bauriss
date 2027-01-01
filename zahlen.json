@@ -1,8 +1,8 @@
 {
-  "stand": "2026-12-31T13:28",
+  "stand": "2027-01-01T13:56",
   "konto": {
     "follower": 8,
-    "beitraege": 126
+    "beitraege": 128
   },
   "medien": [
     {
@@ -995,10 +995,10 @@
       "datum": "2026-12-25",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 98,
+      "reichweite": 99,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 105,
+      "aufrufe": 106,
       "interaktionen": 0
     },
     {
@@ -1139,10 +1139,34 @@
       "datum": "2026-12-31",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 0,
+      "reichweite": 57,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 34,
+      "aufrufe": 70,
+      "interaktionen": 0
+    },
+    {
+      "post": "049-panamakanal",
+      "art": "carousel",
+      "datum": "2026-12-31",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 1,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 1,
+      "interaktionen": 0
+    },
+    {
+      "post": "050-taj-mahal",
+      "art": "reel",
+      "datum": "2027-01-01",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 13,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 14,
       "interaktionen": 0
     }
   ]
