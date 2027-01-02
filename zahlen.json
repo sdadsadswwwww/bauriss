@@ -1,8 +1,8 @@
 {
-  "stand": "2027-01-01T13:56",
+  "stand": "2027-01-02T12:36",
   "konto": {
     "follower": 8,
-    "beitraege": 128
+    "beitraege": 129
   },
   "medien": [
     {
@@ -1163,10 +1163,22 @@
       "datum": "2027-01-01",
       "likes": 0,
       "kommentare": 0,
-      "reichweite": 13,
+      "reichweite": 28,
       "gespeichert": 0,
       "geteilt": 0,
-      "aufrufe": 14,
+      "aufrufe": 28,
+      "interaktionen": 0
+    },
+    {
+      "post": "050-taj-mahal",
+      "art": "carousel",
+      "datum": "2027-01-01",
+      "likes": 0,
+      "kommentare": 0,
+      "reichweite": 0,
+      "gespeichert": 0,
+      "geteilt": 0,
+      "aufrufe": 0,
       "interaktionen": 0
     }
   ]
